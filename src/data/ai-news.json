@@ -1,27 +1,49 @@
 {
-  "updatedAt": "2026-11-28T09:26:42.710Z",
+  "updatedAt": "2026-11-29T09:26:15.652Z",
   "items": [
     {
-      "date": "2026-11-27",
-      "title": "Michael Nielsen took down his book on neural nets",
-      "summary": "via neuralnetworksanddeeplearning.com",
-      "url": "https://neuralnetworksanddeeplearning.com/",
+      "date": "2026-11-28",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "summary": "via xinyadu.github.io",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 528
+      "score": 964
     },
     {
-      "date": "2026-11-27",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "summary": "via research.google",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "date": "2026-11-28",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 376
+      "score": 826
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "summary": "via emailfa.st",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 419
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "summary": "via spectrum.ieee.org",
+      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 54
     },
     {
       "date": "2026-11-25",
@@ -102,6 +124,39 @@
       "url": "https://arxiv.org/abs/2611.34894v1",
       "tags": [],
       "source": "arXiv"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Optimizing Rustc's next trait solver",
+      "summary": "via donsz.nl",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 110
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Michael Nielsen took down his book on neural nets",
+      "summary": "via neuralnetworksanddeeplearning.com",
+      "url": "https://neuralnetworksanddeeplearning.com/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 528
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "summary": "via research.google",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 376
     },
     {
       "date": "2026-11-25",
@@ -427,46 +482,6 @@
       "title": "Let Vision-Language Models Generate Images through Their Representations",
       "summary": "Recent unified multimodal models aim to combine visual understanding and generation within a single model, yet effectively integrating the two capabilities remains challenging. Leveraging pretrained v",
       "url": "https://arxiv.org/abs/2611.31237v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "TowerBridge: Bridging the Dual-Encoder Modality Gap via Weight-Space Programming",
-      "summary": "CLIP-style dual encoders map images and text through two separate towers into a shared embedding space, where the two modalities occupy distinct regions separated by a modality gap. Retrieval fails wh",
-      "url": "https://arxiv.org/abs/2611.31233v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ",
-      "summary": "Prompting language models to verbalize stepwise numerical confidence during generation is an increasingly popular approach for triggering backtracking and error correction in agentic reasoning. This s",
-      "url": "https://arxiv.org/abs/2611.31228v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling",
-      "summary": "Understanding how genetic perturbations affect cellular behaviour is essential for studying gene function and regulatory mechanisms. Large-scale CRISPR screens measure these effects across thousands o",
-      "url": "https://arxiv.org/abs/2611.31227v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "Self-Supervised Dataset Distillation via Mutual Information Maximization",
-      "summary": "Dataset distillation (DD) aims to compress a large dataset into a small synthetic one that remains effective for training neural networks. Despite its success in supervised learning, DD remains undere",
-      "url": "https://arxiv.org/abs/2611.31225v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "Agentic AI for Intent Management and Control in Autonomous Communication Networks",
-      "summary": "Artificial intelligence (AI)-driven automation will help future mobile networks translate high-level network intents into concrete network optimization or control actions. However, existing approaches",
-      "url": "https://arxiv.org/abs/2611.31223v1",
       "tags": [],
       "source": "arXiv"
     }
