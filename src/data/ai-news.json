@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-11-29T09:26:15.652Z",
+  "updatedAt": "2026-11-30T10:35:17.993Z",
   "items": [
+    {
+      "date": "2026-11-29",
+      "title": "Why I can't sell you a €1 email inbox",
+      "summary": "via www.jannis.io",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 856
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 451
+    },
+    {
+      "date": "2026-11-29",
+      "title": "If you want failover to work well, use it often",
+      "summary": "via bencane.com",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 421
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Claude and I found a dwarf planet candidate",
+      "summary": "via www.joshuawolk.com",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 379
+    },
+    {
+      "date": "2026-11-27",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for",
+      "url": "https://arxiv.org/abs/2611.37957v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require plann",
+      "url": "https://arxiv.org/abs/2611.37955v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+      "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different gran",
+      "url": "https://arxiv.org/abs/2611.37953v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Native Position Reindexing for Sparse Attention",
+      "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodi",
+      "url": "https://arxiv.org/abs/2611.37952v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling",
+      "url": "https://arxiv.org/abs/2611.37948v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Agnostic Online Learning with Reliable Abstention",
+      "summary": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversa",
+      "url": "https://arxiv.org/abs/2611.37947v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+      "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR rese",
+      "url": "https://arxiv.org/abs/2611.37942v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangeme",
+      "url": "https://arxiv.org/abs/2611.37941v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
+      "summary": "It is easy to record the loss or weight norm at each step of neural network training. Can one such time series reveal what is changing inside the network? For a scalar quantity $x$ recorded over time,",
+      "url": "https://arxiv.org/abs/2611.37938v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that",
+      "url": "https://arxiv.org/abs/2611.37936v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "summary": "via www.governor.ny.gov",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 165
+    },
     {
       "date": "2026-11-28",
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
@@ -341,147 +476,6 @@
       "title": "CoT-Proxy: Cross-Format Transfer for Distilling Long-Horizon Policies",
       "summary": "Reasoning models become long-horizon agents through reinforcement learning or, more cheaply, through fine-tuning on a stronger teacher's trajectories, which contain the teacher's chain-of-thought as w",
       "url": "https://arxiv.org/abs/2611.33148v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction",
-      "summary": "World-action models (WAMs) build policies on pretrained video-generation models, on the premise that predicting how a scene evolves helps determine how to act. However, generating future scenes is exp",
-      "url": "https://arxiv.org/abs/2611.33141v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "BriConstrain: Geometrically Constrained Decoding for Autoregressive Brick Assembly Generation",
-      "summary": "Language models can generate LEGO$^\\circledR$ assemblies from text, but their builds often contain parts that collide or attach to nothing. The usual approach of rejecting and resampling invalid place",
-      "url": "https://arxiv.org/abs/2611.33135v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit",
-      "summary": "Qwen3.5-0.8B rarely finishes reasoning in thinking mode: at a 4,096-token budget only 1 or 2 of 500 MATH-500 answers close their think block (two seeds), and accuracy is 15.4%. A recent demonstration ",
-      "url": "https://arxiv.org/abs/2611.33133v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Exploratory Midtraining for Robot Policies",
-      "summary": "Robot policies predominantly learn from human-collected data emphasizing competent behavior, limiting coverage of the low-level behaviors needed to support autonomous improvement. We study how a form ",
-      "url": "https://arxiv.org/abs/2611.33130v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "SAG-Mem-1.0 Technical Report",
-      "summary": "Long-term conversational memory requires retrieving complementary facts scattered across dialogue sessions, including intermediate evidence with limited similarity to the original question. Existing a",
-      "url": "https://arxiv.org/abs/2611.33124v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "MetaFORGE: A Meta-Learning Framework for Harness Optimization in Automated Code Generation for Parallel Computing",
-      "summary": "Large language models (LLMs) can generate parallel programs, but their correctness and performance depend strongly on the instructions that guide generation. We present \\textsc{MetaFORGE}, an executio",
-      "url": "https://arxiv.org/abs/2611.33119v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Ternary Bonsai 2.5 27B",
-      "summary": "via prismml.com",
-      "url": "https://prismml.com/news/bonsai-2-5-27b",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 451
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
-      "summary": "Basically the title.Anthropic is accusing me and my company of using their API for distillation. We are not. We do not train our own models.Our ",
-      "url": "https://news.ycombinator.com/item?id=50630809",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 289
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Active intrusion campaign against Check Point security management servers",
-      "summary": "via www.greynoise.io",
-      "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 284
-    },
-    {
-      "date": "2026-11-24",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "via openai.com",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 267
-    },
-    {
-      "date": "2026-11-24",
-      "title": "LLM agents work for their parent companies, not for you",
-      "summary": "via michaelharley.net",
-      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 493
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Anthropic is below its IPO price",
-      "summary": "via www.msn.com",
-      "url": "https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-AA2i7rqa",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 90
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Declare is a UI language for you and your AI",
-      "summary": "via davidtemkin.github.io",
-      "url": "https://davidtemkin.github.io/declarelang/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 86
-    },
-    {
-      "date": "2026-11-23",
-      "title": "Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action",
-      "summary": "Reasoning vision-language-action (VLA) models for autonomous driving use chain-of-thought (CoT) reasoning to guide action generation, but incur substantial memory and computational costs. We study str",
-      "url": "https://arxiv.org/abs/2611.31240v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "Let Vision-Language Models Generate Images through Their Representations",
-      "summary": "Recent unified multimodal models aim to combine visual understanding and generation within a single model, yet effectively integrating the two capabilities remains challenging. Leveraging pretrained v",
-      "url": "https://arxiv.org/abs/2611.31237v1",
       "tags": [],
       "source": "arXiv"
     }
