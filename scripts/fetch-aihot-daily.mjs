@@ -25,19 +25,19 @@ const SITE_DIR = join(__dirname, '..');
 const AIHOT_BASE = 'https://aihot.news';
 const FETCH_TIMEOUT_MS = 10000;
 
-// /api/public/* 有 UA 黑名单，且 v1 要求标识调用方；统一带上浏览器 UA + skill 标识
-const AIHOT_UA =
-  'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 ' +
-  '(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 aihot-skill/0.3.0';
+// AIHOT 2.0（2026-11-30 起）：旧 aihot-skill/0.3.0 UA 已停用返回 410，
+// 程序化同步必须用 aihot-api/2.0.0；接口只接受压缩响应（Node fetch 默认带 gzip）。
+const AIHOT_UA = 'aihot-api/2.0.0';
 
-// 北京时间日期
+// 北京时间日期，支持传入日期参数做补发：node scripts/fetch-aihot-daily.mjs 2026-11-23
+const dateArg = (process.argv[2] || '').trim();
 const now = new Date();
 const beijingOffset = 8 * 60 * 60 * 1000;
 const beijingNow = new Date(now.getTime() + beijingOffset);
 const YYYY = beijingNow.getUTCFullYear();
 const MM = String(beijingNow.getUTCMonth() + 1).padStart(2, '0');
 const DD = String(beijingNow.getUTCDate()).padStart(2, '0');
-const todayStr = `${YYYY}-${MM}-${DD}`;
+const todayStr = /^\d{4}-\d{2}-\d{2}$/.test(dateArg) ? dateArg : `${YYYY}-${MM}-${DD}`;
 const filename = `daily-ai-${todayStr}.md`;
 const filepath = join(BLOG_DIR, filename);
 
@@ -79,8 +79,11 @@ async function fetchWithTimeout(url, options = {}, timeoutMs = FETCH_TIMEOUT_MS)
 
 // 主力：v1 latest daily API
 async function fetchDaily() {
-  console.log('📡 尝试 AIHOT v1 daily API...');
-  const res = await fetchWithTimeout(`${AIHOT_BASE}/api/v1/dailies/latest`);
+  const dailyUrl = dateArg
+    ? `${AIHOT_BASE}/api/v1/dailies/${todayStr}`
+    : `${AIHOT_BASE}/api/v1/dailies/latest`;
+  console.log(`📡 尝试 AIHOT daily API（${todayStr}）...`);
+  const res = await fetchWithTimeout(dailyUrl);
   if (!res.ok) throw new Error(`daily API HTTP ${res.status}`);
   const data = await res.json();
   const report = data.report;
@@ -221,9 +224,16 @@ function gitPush() {
       execSync('git push origin main', { cwd: SITE_DIR, encoding: 'utf-8', timeout: 30000 });
       console.log('📤 已推送到 GitHub');
     } catch (e) {
-      console.log('🔄 push 失败，尝试 pull --rebase...');
-      execSync('git pull --rebase origin main', { cwd: SITE_DIR, encoding: 'utf-8', timeout: 30000 });
-      execSync('git push origin main', { cwd: SITE_DIR, encoding: 'utf-8', timeout: 30000 });
+      console.log('🔄 push 失败，尝试 fetch + rebase...');
+      try {
+        execSync('git fetch origin', { cwd: SITE_DIR, encoding: 'utf-8', timeout: 60000 });
+        execSync('git rebase origin/main', { cwd: SITE_DIR, encoding: 'utf-8', timeout: 60000 });
+      } catch (e2) {
+        // 清掉半途的 rebase，避免下次 push 永远卡在 rebase-merge 状态
+        try { execSync('git rebase --abort', { cwd: SITE_DIR, stdio: 'pipe' }); } catch {}
+        throw e2;
+      }
+      execSync('git push origin main', { cwd: SITE_DIR, encoding: 'utf-8', timeout: 60000 });
       console.log('📤 rebase 后推送成功');
     }
   } catch (e) {
