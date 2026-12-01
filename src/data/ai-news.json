@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-01T04:30:36.183Z",
+  "updatedAt": "2026-12-01T18:04:31.248Z",
   "items": [
+    {
+      "date": "2026-12-01",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "summary": "via blog.cloudflare.com",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 262
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Anthropic suspended us in the most critical time of the year",
+      "summary": "via weli.dev",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 167
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "summary": "via draftmux.raine.dev",
+      "url": "https://draftmux.raine.dev/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 159
+    },
+    {
+      "date": "2026-11-30",
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. ",
+      "url": "https://arxiv.org/abs/2611.41910v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. W",
+      "url": "https://arxiv.org/abs/2611.41908v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive.",
+      "url": "https://arxiv.org/abs/2611.41906v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more diffic",
+      "url": "https://arxiv.org/abs/2611.41901v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+      "summary": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that ",
+      "url": "https://arxiv.org/abs/2611.41894v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+      "summary": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to",
+      "url": "https://arxiv.org/abs/2611.41893v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "The Emergence of Action Spaces in Reinforcement Learning",
+      "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces t",
+      "url": "https://arxiv.org/abs/2611.41888v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
+      "summary": "Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer progr",
+      "url": "https://arxiv.org/abs/2611.41887v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+      "summary": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluatin",
+      "url": "https://arxiv.org/abs/2611.41884v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+      "summary": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an a",
+      "url": "https://arxiv.org/abs/2611.41883v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "summary": "via cirg.org",
+      "url": "https://cirg.org/statements/1/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 774
+    },
+    {
+      "date": "2026-11-28",
+      "title": "'Big fat lady' hawk who ate too many chickens to fly soars free once again",
+      "summary": "via www.cbc.ca",
+      "url": "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 142
+    },
     {
       "date": "2026-11-30",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
@@ -11,17 +146,6 @@
       ],
       "source": "HN",
       "score": 493
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-      "summary": "via cirg.org",
-      "url": "https://cirg.org/statements/1/?dedupe",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 412
     },
     {
       "date": "2026-11-30",
@@ -333,133 +457,6 @@
       "url": "https://arxiv.org/abs/2611.34942v1",
       "tags": [],
       "source": "arXiv"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Tokenisation is not in APX",
-      "summary": "In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX c",
-      "url": "https://arxiv.org/abs/2611.34938v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Can image generation help visual reasoning? An empirical study",
-      "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and the",
-      "url": "https://arxiv.org/abs/2611.34935v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Attack Policy Selection can Mislead Monitor Evaluators",
-      "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We ev",
-      "url": "https://arxiv.org/abs/2611.34934v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "A gene informed benchmark for BioScoring of pathology foundation models",
-      "summary": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no ins",
-      "url": "https://arxiv.org/abs/2611.34930v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
-      "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare unde",
-      "url": "https://arxiv.org/abs/2611.34928v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Mixture-of-Loops Transformer",
-      "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism conne",
-      "url": "https://arxiv.org/abs/2611.34923v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-      "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when partic",
-      "url": "https://arxiv.org/abs/2611.34920v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Enhancing Maritime Domain Awareness using Latent Space Representations",
-      "summary": "This work presents a novel application of Earth Observation (EO) embeddings for Maritime Domain Awareness (MDA) from the perspective of the geospatial foundation model TerraMind. By operating directly",
-      "url": "https://arxiv.org/abs/2611.34899v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video",
-      "summary": "How an object deforms when it hits the ground reveals what it is made of. From a single real video of a drop, we estimate a deformable object's density-normalized stiffness $E/ρ$, and its yield stress",
-      "url": "https://arxiv.org/abs/2611.34894v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Optimizing Rustc's next trait solver",
-      "summary": "via donsz.nl",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 110
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Michael Nielsen took down his book on neural nets",
-      "summary": "via neuralnetworksanddeeplearning.com",
-      "url": "https://neuralnetworksanddeeplearning.com/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 528
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "summary": "via research.google",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 376
-    },
-    {
-      "date": "2026-11-25",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "summary": "via generativehistory.substack.com",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 439
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "summary": "via news.cornell.edu",
-      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 98
     }
   ]
 }
