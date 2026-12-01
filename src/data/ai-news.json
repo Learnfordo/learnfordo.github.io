@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-11-30T14:25:12.333Z",
+  "updatedAt": "2026-12-01T04:30:36.183Z",
   "items": [
+    {
+      "date": "2026-11-30",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "summary": "via weights-as-code.pages.dev",
+      "url": "https://weights-as-code.pages.dev/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 493
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "summary": "via cirg.org",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 412
+    },
+    {
+      "date": "2026-11-30",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "summary": "via www.crowdgpt.net",
+      "url": "https://www.crowdgpt.net/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 363
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Best Buy will officially sell physical media in stores again",
+      "summary": "via media4k.pages.dev",
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 265
+    },
+    {
+      "date": "2026-11-30",
+      "title": "A Visual Guide to Agent Harnesses",
+      "summary": "via newsletter.maartengrootendorst.com",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 211
+    },
+    {
+      "date": "2026-11-29",
+      "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
+      "summary": "Dexterous robots usually learn deformable, contact-rich tasks from teleoperated demonstrations, and the resulting policy works only where the data reached. Robot agents built on large language models ",
+      "url": "https://arxiv.org/abs/2611.39251v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "OEIS-Equiv: Evaluating Code Reasoning in Large Language Models via Equivalence Proofs",
+      "summary": "Large language models (LLMs) are increasingly used to turn natural language into code. But does this mean LLMs can reason about code? Existing evaluations can hardly tell, because most use familiar co",
+      "url": "https://arxiv.org/abs/2611.39250v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks",
+      "summary": "Evaluating computer-use agents in realistic environments is challenging, particularly in healthcare, where access to proprietary applications is often restricted. Screen recordings offer a practical a",
+      "url": "https://arxiv.org/abs/2611.39246v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Constructing Multiscale Pattern Dictionaries for Financial Time Series with a Regularized Procrustes -- DTW Divergence",
+      "summary": "Financial time series exhibit recurring local shapes that differ in duration and amplitude. We propose normProDTW, a divergence that combines amplitude normalization, dynamic time warping (DTW), verti",
+      "url": "https://arxiv.org/abs/2611.39245v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Towards Control of High-Frequency Instabilities in Sequential-in-Time Neural PDE Solvers",
+      "summary": "Uncontrolled growth of high-frequency modes obstructs the numerical evolution of ill-posed differential equations, including those arising in effective field theories and extensions to General Relativ",
+      "url": "https://arxiv.org/abs/2611.39241v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Dynamic Hybrid Sparse Pruning via Fine-grained Sensitivity Allocation for Large Language Models",
+      "summary": "The parameter scale of large language models (LLMs) makes compression a prerequisite for deployment. Semi-structured pruning is a practical route, but existing methods decide sparsity at a coarse laye",
+      "url": "https://arxiv.org/abs/2611.39240v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Look buddy, it's transient, shifting like water: Learning Dimensions for Punctuated Equilibria",
+      "summary": "VC dimension counts the questions a hypothesis class can answer in every possible way when they are posed all at once, and governs learning when examples are drawn i.i.d. from a fixed distribution; Li",
+      "url": "https://arxiv.org/abs/2611.39238v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "JetFUEL: A physics-informed recipe for particle cloud generation with flow matching",
+      "summary": "Deep generative models are increasingly used across scientific domains to model natural data distributions efficiently. In high-energy physics, previous work has successfully trained generative models",
+      "url": "https://arxiv.org/abs/2611.39235v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Where to Decompose: Expert Composition and Structured Prediction for Electrodiagnostic Interpretation",
+      "summary": "Disease-specific specialization may improve medical interpretation, but simply combining specialized models does not necessarily improve a strong domain-adapted model. We study when specialization hel",
+      "url": "https://arxiv.org/abs/2611.39223v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Omokage: Understanding How Agents Develop and Optimize HPC Kernels on GPUs",
+      "summary": "Coding agents are becoming a part of performance engineering. However, existing evaluations mostly report end-to-end speedups under fixed budgets rather than examining how agents optimize code. In thi",
+      "url": "https://arxiv.org/abs/2611.39217v1",
+      "tags": [],
+      "source": "arXiv"
+    },
     {
       "date": "2026-11-30",
       "title": "People report Claude sabotages any ML-related projects/tasks",
@@ -325,162 +460,6 @@
       ],
       "source": "HN",
       "score": 98
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
-      "summary": "via www.guitarworld.com",
-      "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 85
-    },
-    {
-      "date": "2026-11-27",
-      "title": "The group chat where your AI talks behind your back",
-      "summary": "via construct22.com",
-      "url": "https://construct22.com/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 232
-    },
-    {
-      "date": "2026-11-26",
-      "title": "AI made self-hosting fun again",
-      "summary": "via janlukas.blog",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 702
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "summary": "via techstackups.com",
-      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 330
-    },
-    {
-      "date": "2026-11-26",
-      "title": "An algebraic quantization of gravity from the null cone",
-      "summary": "via arxiv.org",
-      "url": "https://arxiv.org/abs/2611.34924",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 241
-    },
-    {
-      "date": "2026-11-25",
-      "title": "The USAID Files",
-      "summary": "via reclaimthenet.org",
-      "url": "https://reclaimthenet.org/usaid-files",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 256
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Tell HN: Lots of Ask HNs again",
-      "summary": "There have been questions about why the &#x2F;ask page (https:&#x2F;&#x2F;news.ycombinator.c",
-      "url": "https://news.ycombinator.com/item?id=50649864",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 265
-    },
-    {
-      "date": "2026-11-26",
-      "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 247
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Much shorter version of GRH Lean verification from Anthropic",
-      "summary": "via github.com",
-      "url": "https://github.com/lsernau/grh-lean",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 455
-    },
-    {
-      "date": "2026-11-25",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "summary": "via www.theverge.com",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 385
-    },
-    {
-      "date": "2026-11-22",
-      "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-      "summary": "via bjin.github.io",
-      "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 375
-    },
-    {
-      "date": "2026-11-25",
-      "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
-      "summary": "via greydanus.github.io",
-      "url": "https://greydanus.github.io/2026/11/12/pengpt/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 258
-    },
-    {
-      "date": "2026-11-24",
-      "title": "OmniAct: One Policy, One Million Embodiments",
-      "summary": "A single policy that controls diverse robots must not only transfer task knowledge across embodiments, but also adapt its behavior to each robot's capabilities. Existing approaches facilitate transfer",
-      "url": "https://arxiv.org/abs/2611.33158v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "DiaCap: Jointly Learning Who Speaks When for Audiovisual Dialogue Captioning",
-      "summary": "We present DiaCap, an audiovisual LLM for comprehensive dialogue captioning, which produces the transcript, timestamps, and a visual description of the speaker for every utterance in a video. Consider",
-      "url": "https://arxiv.org/abs/2611.33153v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "BioLoom: Scaling Biomedical Vision-Language Models by Learning from the Structure of Scientific Articles",
-      "summary": "The development of biomedical vision-language models (VLMs) with contrastive image-text pretraining has been driven by scaling to increasingly large and diverse image-text datasets. Beyond scaling, fu",
-      "url": "https://arxiv.org/abs/2611.33151v1",
-      "tags": [],
-      "source": "arXiv"
     }
   ]
 }
