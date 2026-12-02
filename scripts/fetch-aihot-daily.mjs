@@ -62,19 +62,41 @@ const SECTION_ORDER = ['模型发布/更新', '产品发布/更新', '行业动�
 
 // ============ 数据获取 ============
 
-async function fetchWithTimeout(url, options = {}, timeoutMs = FETCH_TIMEOUT_MS) {
+// 网络层失败（DNS 抖动、连接被重置）多为瞬时故障。2026-12-02 12:30 那次定时
+// 就是 296ms 内两次 fetch 全挂（fetch failed）直接退出码 1，白白空跑一天。
+// 因此这里对瞬时故障重试两次，把「不可达」的判定留给真正的持续故障。
+const FETCH_ATTEMPTS = 3;
+const FETCH_RETRY_DELAY_MS = 1500;
+
+async function fetchOnce(url, options, timeoutMs) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
-    const res = await fetch(url, {
+    return await fetch(url, {
       ...options,
       headers: { 'User-Agent': AIHOT_UA, Accept: 'application/json', ...(options.headers || {}) },
       signal: controller.signal,
     });
-    return res;
   } finally {
     clearTimeout(timer);
   }
+}
+
+async function fetchWithTimeout(url, options = {}, timeoutMs = FETCH_TIMEOUT_MS) {
+  let lastErr;
+  for (let attempt = 1; attempt <= FETCH_ATTEMPTS; attempt += 1) {
+    try {
+      return await fetchOnce(url, options, timeoutMs);
+    } catch (e) {
+      lastErr = e;
+      if (attempt < FETCH_ATTEMPTS) {
+        const delay = FETCH_RETRY_DELAY_MS * attempt;
+        console.log(`   ↳ 第 ${attempt} 次请求失败（${e.message}），${delay}ms 后重试...`);
+        await new Promise((r) => setTimeout(r, delay));
+      }
+    }
+  }
+  throw lastErr;
 }
 
 // 主力：v1 latest daily API
@@ -211,35 +233,76 @@ function formatBlog(sections, sourceType) {
 
 // ============ Git 推送 ============
 
+// push 走的是 remote.origin.pushurl（SSH），但 fetch 走的是 url（HTTPS）。
+// 本机 HTTPS fetch 会报 "Error in the HTTP2 framing layer" 甚至长时间挂死，
+// 于是旧代码的「push 失败 → git fetch origin」恢复路径根本跑不通。
+// 这里优先用已知可用的 SSH 显式 fetch，再退回 HTTPS + HTTP/1.1。
+const PUSH_SSH_URL = 'git@github.com:Learnfordo/learnfordo.github.io.git';
+const PUSH_MAX_ATTEMPTS = 3;
+
+function fetchRemoteMain() {
+  const strategies = [
+    `git fetch "${PUSH_SSH_URL}" main:refs/remotes/origin/main`,
+    'git -c http.version=HTTP/1.1 fetch origin main:refs/remotes/origin/main',
+  ];
+  let lastErr;
+  for (const cmd of strategies) {
+    try {
+      execSync(cmd, { cwd: SITE_DIR, encoding: 'utf-8', timeout: 45000, stdio: 'pipe' });
+      return;
+    } catch (e) {
+      lastErr = e;
+    }
+  }
+  throw lastErr;
+}
+
 function gitPush() {
+  // ---- 1. 有新增内容就提交 ----
   try {
     execSync(`git add "${filepath}"`, { cwd: SITE_DIR, stdio: 'pipe' });
-    const status = execSync('git diff --cached --shortstat 2>&1', { cwd: SITE_DIR, encoding: 'utf-8' });
-    if (!status.trim()) {
-      console.log('✅ 没有变更需要提交');
-      return;
+    const staged = execSync('git diff --cached --shortstat 2>&1', { cwd: SITE_DIR, encoding: 'utf-8' });
+    if (staged.trim()) {
+      execSync(`git commit -m "daily: AI 每日快讯 ${todayStr}"`, { cwd: SITE_DIR, stdio: 'pipe' });
+      console.log(`📦 已提交: ${filename}`);
+    } else {
+      console.log('ℹ️ 没有新变更需要提交');
     }
-    execSync(`git commit -m "daily: AI 每日快讯 ${todayStr}"`, { cwd: SITE_DIR, stdio: 'pipe' });
+  } catch (e) {
+    console.error('❌ Git 提交失败:', e.message.split('\n')[0]);
+    process.exit(1);
+  }
+
+  // ---- 2. 推送：本地可能还留着上次写完却没推上去的提交 ----
+  for (let attempt = 1; attempt <= PUSH_MAX_ATTEMPTS; attempt += 1) {
     try {
-      execSync('git push origin main', { cwd: SITE_DIR, encoding: 'utf-8', timeout: 30000 });
-      console.log('📤 已推送到 GitHub');
+      const out = execSync('git push origin main', {
+        cwd: SITE_DIR,
+        encoding: 'utf-8',
+        timeout: 60000,
+      });
+      if (/Everything up-to-date/i.test(out)) {
+        console.log('✅ 远端已是最新，无需推送');
+      } else {
+        console.log(attempt === 1 ? '📤 已推送到 GitHub' : `📤 rebase 后推送成功（第 ${attempt} 次）`);
+      }
+      return;
     } catch (e) {
-      console.log('🔄 push 失败，尝试 fetch + rebase...');
+      console.error(`🔄 推送第 ${attempt}/${PUSH_MAX_ATTEMPTS} 次失败: ${e.message.split('\n')[0]}`);
       try {
-        execSync('git fetch origin', { cwd: SITE_DIR, encoding: 'utf-8', timeout: 60000 });
-        execSync('git rebase origin/main', { cwd: SITE_DIR, encoding: 'utf-8', timeout: 60000 });
+        fetchRemoteMain();
+        execSync('git rebase origin/main', { cwd: SITE_DIR, encoding: 'utf-8', timeout: 60000, stdio: 'pipe' });
       } catch (e2) {
         // 清掉半途的 rebase，避免下次 push 永远卡在 rebase-merge 状态
         try { execSync('git rebase --abort', { cwd: SITE_DIR, stdio: 'pipe' }); } catch {}
-        throw e2;
+        console.error(`❌ fetch/rebase 失败: ${e2.message.split('\n')[0]}`);
       }
-      execSync('git push origin main', { cwd: SITE_DIR, encoding: 'utf-8', timeout: 60000 });
-      console.log('📤 rebase 后推送成功');
     }
-  } catch (e) {
-    console.error('❌ Git 推送失败:', e.message);
-    // 不 throw，文件已写入，下次再推
   }
+
+  // 不再静默：文章已落盘但没推上 GitHub，必须让定时任务标记失败
+  console.error('❌ Git 推送失败：文章已在本地生成但未推送到 GitHub');
+  process.exit(1);
 }
 
 // ============ 主流程 ============
@@ -249,7 +312,9 @@ async function main() {
 
   // 检查今天是否已有文章
   if (existsSync(filepath)) {
-    console.log(`✅ 今天文章已存在: ${filename}，跳过`);
+    console.log(`✅ 今天文章已存在: ${filename}，跳过生成`);
+    // 上次可能写完却没推上去，补一次幂等推送，避免整天漏发
+    gitPush();
     process.exit(0);
   }
 
