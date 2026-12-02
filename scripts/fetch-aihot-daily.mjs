@@ -233,10 +233,10 @@ function formatBlog(sections, sourceType) {
 
 // ============ Git 推送 ============
 
-// push 走的是 remote.origin.pushurl（SSH），但 fetch 走的是 url（HTTPS）。
+// push 走的是 remote.origin.pushurl（SSH），但旧配置的 fetch 走 HTTPS。
 // 本机 HTTPS fetch 会报 "Error in the HTTP2 framing layer" 甚至长时间挂死，
-// 于是旧代码的「push 失败 → git fetch origin」恢复路径根本跑不通。
-// 这里优先用已知可用的 SSH 显式 fetch，再退回 HTTPS + HTTP/1.1。
+// 导致旧代码的「push 失败 → git fetch origin」恢复路径根本跑不通。
+// 除了在 git config 里把 origin 改成 SSH，脚本自身也保留 SSH 优先策略作抵消底。
 const PUSH_SSH_URL = 'git@github.com:Learnfordo/learnfordo.github.io.git';
 const PUSH_MAX_ATTEMPTS = 3;
 
@@ -248,7 +248,7 @@ function fetchRemoteMain() {
   let lastErr;
   for (const cmd of strategies) {
     try {
-      execSync(cmd, { cwd: SITE_DIR, encoding: 'utf-8', timeout: 45000, stdio: 'pipe' });
+      execSync(cmd, { cwd: SITE_DIR, encoding: 'utf-8', timeout: 60000, stdio: 'pipe' });
       return;
     } catch (e) {
       lastErr = e;
@@ -291,12 +291,15 @@ function gitPush() {
       console.error(`🔄 推送第 ${attempt}/${PUSH_MAX_ATTEMPTS} 次失败: ${e.message.split('\n')[0]}`);
       try {
         fetchRemoteMain();
-        execSync('git rebase origin/main', { cwd: SITE_DIR, encoding: 'utf-8', timeout: 60000, stdio: 'pipe' });
+        // partial clone（blob:none）需要懒加载对象，rebase 可能比普通仓库慢
+        execSync('git rebase origin/main', { cwd: SITE_DIR, encoding: 'utf-8', timeout: 120000, stdio: 'pipe' });
       } catch (e2) {
         // 清掉半途的 rebase，避免下次 push 永远卡在 rebase-merge 状态
         try { execSync('git rebase --abort', { cwd: SITE_DIR, stdio: 'pipe' }); } catch {}
         console.error(`❌ fetch/rebase 失败: ${e2.message.split('\n')[0]}`);
       }
+      // 避免连续建 SSH 连接被限流
+      if (attempt < PUSH_MAX_ATTEMPTS) execSync('sleep 2', { cwd: SITE_DIR, stdio: 'pipe' });
     }
   }
 
