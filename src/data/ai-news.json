@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-02T04:49:50.649Z",
+  "updatedAt": "2026-12-02T23:21:48.057Z",
   "items": [
+    {
+      "date": "2026-12-02",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "summary": "via deepmind.google",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 559
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "summary": "via www.dwarkesh.com",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 385
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "summary": "via lists.zx2c4.com",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 264
+    },
+    {
+      "date": "2026-12-02",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "summary": "via gamemaker.io",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 186
+    },
+    {
+      "date": "2026-12-02",
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "summary": "via www.cbc.ca",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 119
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures aft",
+      "url": "https://arxiv.org/abs/2612.02456v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "summary": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level,",
+      "url": "https://arxiv.org/abs/2612.02448v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "WASD: Writing Agents Steer Dreams",
+      "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution st",
+      "url": "https://arxiv.org/abs/2612.02446v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large",
+      "url": "https://arxiv.org/abs/2612.02447v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne",
+      "url": "https://arxiv.org/abs/2612.02442v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "summary": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whos",
+      "url": "https://arxiv.org/abs/2612.02437v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+      "summary": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appe",
+      "url": "https://arxiv.org/abs/2612.02436v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-",
+      "url": "https://arxiv.org/abs/2612.02432v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+      "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistent",
+      "url": "https://arxiv.org/abs/2612.02431v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+      "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a vi",
+      "url": "https://arxiv.org/abs/2612.02428v1",
+      "tags": [],
+      "source": "arXiv"
+    },
     {
       "date": "2026-12-01",
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
@@ -323,141 +458,6 @@
       "title": "Omokage: Understanding How Agents Develop and Optimize HPC Kernels on GPUs",
       "summary": "Coding agents are becoming a part of performance engineering. However, existing evaluations mostly report end-to-end speedups under fixed budgets rather than examining how agents optimize code. In thi",
       "url": "https://arxiv.org/abs/2611.39217v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "summary": "via www.reddit.com",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 332
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Why I can't sell you a €1 email inbox",
-      "summary": "via www.jannis.io",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 917
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 534
-    },
-    {
-      "date": "2026-11-29",
-      "title": "If you want failover to work well, use it often",
-      "summary": "via bencane.com",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 476
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Claude and I found a dwarf planet candidate",
-      "summary": "via www.joshuawolk.com",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 433
-    },
-    {
-      "date": "2026-11-27",
-      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-      "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for",
-      "url": "https://arxiv.org/abs/2611.37957v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-      "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require plann",
-      "url": "https://arxiv.org/abs/2611.37955v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
-      "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different gran",
-      "url": "https://arxiv.org/abs/2611.37953v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Native Position Reindexing for Sparse Attention",
-      "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodi",
-      "url": "https://arxiv.org/abs/2611.37952v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-      "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling",
-      "url": "https://arxiv.org/abs/2611.37948v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Agnostic Online Learning with Reliable Abstention",
-      "summary": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversa",
-      "url": "https://arxiv.org/abs/2611.37947v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
-      "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR rese",
-      "url": "https://arxiv.org/abs/2611.37942v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
-      "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangeme",
-      "url": "https://arxiv.org/abs/2611.37941v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
-      "summary": "It is easy to record the loss or weight norm at each step of neural network training. Can one such time series reveal what is changing inside the network? For a scalar quantity $x$ recorded over time,",
-      "url": "https://arxiv.org/abs/2611.37938v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
-      "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that",
-      "url": "https://arxiv.org/abs/2611.37936v1",
       "tags": [],
       "source": "arXiv"
     }
