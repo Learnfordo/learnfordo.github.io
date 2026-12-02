@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-01T18:04:31.248Z",
+  "updatedAt": "2026-12-02T04:34:12.701Z",
   "items": [
+    {
+      "date": "2026-12-02",
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "summary": "via shubs.io",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 118
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "summary": "via www.aboutamazon.com",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1166
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "summary": "via www.requesty.ai",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 355
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "summary": "via www.quantamagazine.org",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 134
+    },
+    {
+      "date": "2026-11-29",
+      "title": "TCP/IP over the air with LinHT",
+      "summary": "via m17project.org",
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 134
+    },
     {
       "date": "2026-12-01",
       "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
@@ -405,58 +460,6 @@
       ],
       "source": "HN",
       "score": 165
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "summary": "via xinyadu.github.io",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 964
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 826
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "summary": "via emailfa.st",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 419
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-      "summary": "via spectrum.ieee.org",
-      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 54
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
-      "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter an",
-      "url": "https://arxiv.org/abs/2611.34942v1",
-      "tags": [],
-      "source": "arXiv"
     }
   ]
 }
