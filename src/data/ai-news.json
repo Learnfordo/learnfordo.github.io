@@ -1,17 +1,6 @@
 {
-  "updatedAt": "2026-12-02T04:34:12.701Z",
+  "updatedAt": "2026-12-02T04:44:58.179Z",
   "items": [
-    {
-      "date": "2026-12-02",
-      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-      "summary": "via shubs.io",
-      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 118
-    },
     {
       "date": "2026-12-01",
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
@@ -21,7 +10,18 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 1166
+      "score": 1177
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Michael Caine has died",
+      "summary": "via deadline.com",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 630
     },
     {
       "date": "2026-12-01",
@@ -43,7 +43,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 134
+      "score": 135
     },
     {
       "date": "2026-11-29",
@@ -55,6 +55,17 @@
       ],
       "source": "HN",
       "score": 134
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "summary": "via shubs.io",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 118
     },
     {
       "date": "2026-12-01",
@@ -449,17 +460,6 @@
       "url": "https://arxiv.org/abs/2611.37936v1",
       "tags": [],
       "source": "arXiv"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "New York Ban AI Chatbot Toys for 5 Years",
-      "summary": "via www.governor.ny.gov",
-      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 165
     }
   ]
 }
