@@ -1,16 +1,85 @@
 {
-  "updatedAt": "2026-12-02T23:21:48.057Z",
+  "updatedAt": "2026-12-03T04:30:40.723Z",
   "items": [
     {
       "date": "2026-12-02",
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "summary": "via deepmind.google",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 559
+      "title": "Dynamic Subsidy Allocation with Budget-Feasible Stochastic Policies and Reliable Reinforcement Learning",
+      "summary": "Online marketplaces increasingly rely on subsidy allocation as a key mechanism to regulate marketplace dynamics, stimulate participation, and improve service efficiency. In ride-hailing platforms, all",
+      "url": "https://arxiv.org/abs/2612.03654v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "AutoCache: Agentic Search for LLM Prefix Cache Compression",
+      "summary": "Storing and reusing computed states allows LLM serving systems to avoid redundant prefill computation for shared prefixes, reducing time to first token. As context lengths and the number of reusable p",
+      "url": "https://arxiv.org/abs/2612.03651v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "PaRDi: Learning to Preserve and Revise with Discrete Diffusion",
+      "summary": "Existing discrete diffusion methods for image editing often encode the source as a reference sequence and generate a separate target from a fully masked canvas---a paradigm we call reference-based reg",
+      "url": "https://arxiv.org/abs/2612.03638v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Learning the Myopic Policy in Restless Bandits with Unknown Markovian Dynamics",
+      "summary": "We study the restless multi-armed bandit (RMAB) problem, where at each time a player chooses one of K arms, observes its state, and receives a reward, while all arms evolve according to unknown Markov",
+      "url": "https://arxiv.org/abs/2612.03635v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours",
+      "summary": "As commercial lunar deliveries increase opportunities for missions to the Moon, expectations are growing for low-cost missions that exploit solar-perturbed lunar flybys. A tour of such flybys chains M",
+      "url": "https://arxiv.org/abs/2612.03631v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Counter with peace! Persona-guided Discrete Stochastic Processes for Conditioned Counterspeech Generation",
+      "summary": "How might peace advocates such as Mahatma Gandhi and Nelson Mandela respond to hate speech online? Existing counterspeech generators often produce generic responses or condition on broad socio-pragmat",
+      "url": "https://arxiv.org/abs/2612.03629v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Making Scientific Decisions Explicit in Agent-Driven Bioinformatics",
+      "summary": "Reliable agent-driven bioinformatics requires analytical choices that fit the scientific question and corrective actions that preserve the intended analysis. Overall task scores reveal little about wh",
+      "url": "https://arxiv.org/abs/2612.03627v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "KPG: Kalman Policy Gradient",
+      "summary": "We introduce \\textbf{Kalman Policy Gradient (KPG)}, a novel policy optimization algorithm that formulates policy updates as a recursive state estimation problem. By leveraging the Kalman filtering rec",
+      "url": "https://arxiv.org/abs/2612.03626v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Gaia Data Release 4: A neural network's view on organising 100 million variable sources using photometry and spectroscopy",
+      "summary": "Gaia Data Release 4 (Gaia DR4) provides epoch photometry, low resolution BP/RP mean spectra, and RVS mean spectra for millions of variable sources. Combining these heterogeneous data products is not s",
+      "url": "https://arxiv.org/abs/2612.03624v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Web-to-Table: A Comparison of RAG Pipelines for Web-based Table Completion",
+      "summary": "Tables that describe entities by their attributes are a common way to collect and compare information, but the values needed to fill such tables are often spread over web pages that differ in format, ",
+      "url": "https://arxiv.org/abs/2612.03623v1",
+      "tags": [],
+      "source": "arXiv"
     },
     {
       "date": "2026-12-02",
@@ -21,7 +90,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 385
+      "score": 620
     },
     {
       "date": "2026-12-02",
@@ -32,7 +101,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 264
+      "score": 555
     },
     {
       "date": "2026-12-02",
@@ -43,7 +112,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 186
+      "score": 215
     },
     {
       "date": "2026-12-02",
@@ -54,7 +123,29 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 119
+      "score": 171
+    },
+    {
+      "date": "2026-12-02",
+      "title": "AI adoption is an org design problem",
+      "summary": "via cottageindustry.ai",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 140
+    },
+    {
+      "date": "2026-12-02",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "summary": "via deepmind.google",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 559
     },
     {
       "date": "2026-12-01",
@@ -369,97 +460,6 @@
       ],
       "source": "HN",
       "score": 265
-    },
-    {
-      "date": "2026-11-30",
-      "title": "A Visual Guide to Agent Harnesses",
-      "summary": "via newsletter.maartengrootendorst.com",
-      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 211
-    },
-    {
-      "date": "2026-11-29",
-      "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
-      "summary": "Dexterous robots usually learn deformable, contact-rich tasks from teleoperated demonstrations, and the resulting policy works only where the data reached. Robot agents built on large language models ",
-      "url": "https://arxiv.org/abs/2611.39251v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "OEIS-Equiv: Evaluating Code Reasoning in Large Language Models via Equivalence Proofs",
-      "summary": "Large language models (LLMs) are increasingly used to turn natural language into code. But does this mean LLMs can reason about code? Existing evaluations can hardly tell, because most use familiar co",
-      "url": "https://arxiv.org/abs/2611.39250v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks",
-      "summary": "Evaluating computer-use agents in realistic environments is challenging, particularly in healthcare, where access to proprietary applications is often restricted. Screen recordings offer a practical a",
-      "url": "https://arxiv.org/abs/2611.39246v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Constructing Multiscale Pattern Dictionaries for Financial Time Series with a Regularized Procrustes -- DTW Divergence",
-      "summary": "Financial time series exhibit recurring local shapes that differ in duration and amplitude. We propose normProDTW, a divergence that combines amplitude normalization, dynamic time warping (DTW), verti",
-      "url": "https://arxiv.org/abs/2611.39245v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Towards Control of High-Frequency Instabilities in Sequential-in-Time Neural PDE Solvers",
-      "summary": "Uncontrolled growth of high-frequency modes obstructs the numerical evolution of ill-posed differential equations, including those arising in effective field theories and extensions to General Relativ",
-      "url": "https://arxiv.org/abs/2611.39241v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Dynamic Hybrid Sparse Pruning via Fine-grained Sensitivity Allocation for Large Language Models",
-      "summary": "The parameter scale of large language models (LLMs) makes compression a prerequisite for deployment. Semi-structured pruning is a practical route, but existing methods decide sparsity at a coarse laye",
-      "url": "https://arxiv.org/abs/2611.39240v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Look buddy, it's transient, shifting like water: Learning Dimensions for Punctuated Equilibria",
-      "summary": "VC dimension counts the questions a hypothesis class can answer in every possible way when they are posed all at once, and governs learning when examples are drawn i.i.d. from a fixed distribution; Li",
-      "url": "https://arxiv.org/abs/2611.39238v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "JetFUEL: A physics-informed recipe for particle cloud generation with flow matching",
-      "summary": "Deep generative models are increasingly used across scientific domains to model natural data distributions efficiently. In high-energy physics, previous work has successfully trained generative models",
-      "url": "https://arxiv.org/abs/2611.39235v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Where to Decompose: Expert Composition and Structured Prediction for Electrodiagnostic Interpretation",
-      "summary": "Disease-specific specialization may improve medical interpretation, but simply combining specialized models does not necessarily improve a strong domain-adapted model. We study when specialization hel",
-      "url": "https://arxiv.org/abs/2611.39223v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Omokage: Understanding How Agents Develop and Optimize HPC Kernels on GPUs",
-      "summary": "Coding agents are becoming a part of performance engineering. However, existing evaluations mostly report end-to-end speedups under fixed budgets rather than examining how agents optimize code. In thi",
-      "url": "https://arxiv.org/abs/2611.39217v1",
-      "tags": [],
-      "source": "arXiv"
     }
   ]
 }
