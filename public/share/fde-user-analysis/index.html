@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FDE前沿部署工程师 · 灵思用户数据分析报告</title>
+<style>
+  :root{
+    --paper:#f4f6f8; --card:#ffffff; --ink:#1a2b38; --ink2:#51667a; --ink3:#8296a8;
+    --line:#dde5ec; --accent:#0e7490; --accent-soft:#e0f2f6;
+    --ok:#15803d; --ok-soft:#e8f5ec; --warn:#b45309; --warn-soft:#fdf1e0;
+    --risk:#b91c1c; --risk-soft:#fdeaea; --mute:#64748b; --mute-soft:#eef2f6;
+    --serif:"Songti SC","Noto Serif SC","STSong",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.65}
+  .wrap{max-width:1080px;margin:0 auto;padding:32px 24px 64px}
+  header{border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:28px}
+  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase;margin-bottom:10px}
+  h1{font-family:var(--serif);font-size:34px;font-weight:700;line-height:1.3}
+  h1 .tenant{color:var(--accent)}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .chip{font-size:12px;color:var(--ink2);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+  .chip b{color:var(--ink);font-family:var(--mono);font-weight:600}
+  section{margin-top:40px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:18px;margin-bottom:16px}
+  .sec-no{font-family:var(--mono);font-size:13px;color:var(--accent);font-weight:600}
+  h2{font-family:var(--serif);font-size:22px;font-weight:700}
+  .sec-sub{font-size:12.5px;color:var(--ink3);margin-left:auto}
+  .kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 14px 12px}
+  .kpi .lab{font-size:12px;color:var(--ink2)}
+  .kpi .val{font-family:var(--mono);font-size:28px;font-weight:700;margin:2px 0;font-variant-numeric:tabular-nums}
+  .kpi .note{font-size:11.5px;color:var(--ink3)}
+  .kpi.good .val{color:var(--ok)} .kpi.warn .val{color:var(--warn)} .kpi.risk .val{color:var(--risk)} .kpi.acc .val{color:var(--accent)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .grid32{display:grid;grid-template-columns:3fr 2fr;gap:14px}
+  .insight{border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 8px 8px 0;padding:10px 14px;font-size:13px;margin-top:12px;color:#0c4a5e}
+  .insight.warn{border-color:var(--warn);background:var(--warn-soft);color:#7c3a06}
+  .insight.risk{border-color:var(--risk);background:var(--risk-soft);color:#7f1d1d}
+  .insight b{font-weight:700}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th{font-size:12px;color:var(--ink2);text-align:left;font-weight:600;border-bottom:1.5px solid var(--line);padding:7px 8px;white-space:nowrap}
+  td{border-bottom:1px solid var(--line);padding:7px 8px;vertical-align:middle}
+  tr:last-child td{border-bottom:none}
+  .num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+  .badge{display:inline-block;font-size:11px;border-radius:4px;padding:1px 7px;white-space:nowrap;font-weight:600}
+  .b-ok{background:var(--ok-soft);color:var(--ok)} .b-acc{background:var(--accent-soft);color:var(--accent)}
+  .b-warn{background:var(--warn-soft);color:var(--warn)} .b-risk{background:var(--risk-soft);color:var(--risk)}
+  .b-mute{background:var(--mute-soft);color:var(--mute)}
+  .bar-row{display:grid;grid-template-columns:170px 1fr 110px;align-items:center;gap:10px;margin:9px 0}
+  .bar-lab{font-size:12.5px;color:var(--ink2);text-align:right}
+  .bar-track{background:var(--mute-soft);border-radius:5px;height:20px;overflow:hidden}
+  .bar-fill{height:100%;border-radius:5px}
+  .bar-val{font-family:var(--mono);font-size:12.5px;color:var(--ink)}
+  svg text{font-family:var(--mono)}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin-top:10px}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+  .funnel-step{display:grid;grid-template-columns:150px 1fr 150px;gap:10px;align-items:center;margin:8px 0}
+  .funnel-bar{height:26px;border-radius:5px;background:var(--accent);opacity:.9}
+  .donut-box{display:flex;align-items:center;gap:22px}
+  .donut{width:150px;height:150px;border-radius:50%;position:relative;flex:none}
+  .donut::after{content:"";position:absolute;inset:26px;background:var(--card);border-radius:50%}
+  .donut-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:1}
+  .donut-center .n{font-family:var(--mono);font-size:24px;font-weight:700}
+  .donut-center .t{font-size:11px;color:var(--ink3)}
+  .rec-list{list-style:none}
+  .rec-list li{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+  .rec-list li:last-child{border-bottom:none}
+  .rec-pri{flex:none;font-family:var(--mono);font-size:11px;font-weight:700;border-radius:4px;padding:2px 8px;height:fit-content;margin-top:2px}
+  .p0{background:var(--risk-soft);color:var(--risk)} .p1{background:var(--warn-soft);color:var(--warn)} .p2{background:var(--accent-soft);color:var(--accent)}
+  .rec-body b{display:block;font-size:13.5px;margin-bottom:2px}
+  .rec-body span{font-size:12.5px;color:var(--ink2)}
+  .toolbar{display:flex;gap:10px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+  .toolbar input{flex:1;min-width:200px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:13px;font-family:var(--sans);background:var(--paper)}
+  .toolbar input:focus{outline:2px solid var(--accent);border-color:transparent}
+  .toolbar .hint{font-size:12px;color:var(--ink3)}
+  th.sortable{cursor:pointer;user-select:none}
+  th.sortable:hover{color:var(--accent)}
+  th .arrow{font-size:10px;color:var(--accent)}
+  .table-scroll{overflow-x:auto}
+  footer{margin-top:48px;border-top:3px solid var(--ink);padding-top:16px;font-size:12px;color:var(--ink3)}
+  footer b{color:var(--ink2)}
+  footer ul{margin:8px 0 0 18px}
+  footer li{margin:3px 0}
+  .tag-src{font-family:var(--mono);font-size:11px;color:var(--ink3)}
+  @media (max-width:860px){.kpis{grid-template-columns:repeat(3,1fr)}.grid2,.grid32{grid-template-columns:1fr}.bar-row{grid-template-columns:110px 1fr 90px}.funnel-step{grid-template-columns:100px 1fr 110px}}
+  @media print{body{background:#fff}.card,.kpi{border-color:#ccc}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Lingsi Operations · Tenant User Analytics</div>
+  <h1><span class="tenant">「FDE前沿部署工程师」</span>租户<br>灵思用户数据分析报告</h1>
+  <div class="meta">
+    <span class="chip">数据源 <b>lingsi.commind.com/console/app-users</b>（租户筛选）</span>
+    <span class="chip">快照 <b>2026-12-03 ≈14:40</b>（Asia/Shanghai）</span>
+    <span class="chip">样本 <b>52 / 52</b> 全量</span>
+    <span class="chip">口径 <b>最近登录时间</b> 活跃分层</span>
+    <span class="chip">公开版 · <b>手机号已脱敏</b></span>
+  </div>
+</header>
+
+<section>
+  <div class="sec-head"><span class="sec-no">01</span><h2>核心指标</h2><span class="sec-sub">截至 2026-12-03</span></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="insight risk" style="margin-top:14px">
+    <b>一句话结论：</b>账号开通基本完成（注册转化 96.2%），但使用深度不足——超过一半用户（28 人，53.8%）最近登录停留在 11 月 15–18 日，其中 19 人停在 11-15 集中启用当天，此后 18 天未再登录；近 7 日活跃仅 13 人（25.0%）。当前主要矛盾是「装上了、没在用」，运营重心应从开通转向唤醒与场景落地。
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-no">02</span><h2>注册与活跃漏斗</h2><span class="sec-sub">预创建 → 注册 → 曾登录 → 近7日 → 今日</span></div>
+  <div class="card">
+    <div id="funnel"></div>
+    <div class="insight">
+      预创建 52 人中 <b>50 人完成注册并登录</b>（详情抽样显示注册时间≈首次登录时间，账号在首次登录时落地），转化 96.2%。未注册的 2 人（郑佳鑫、徐心怡）均为 9077xx 批量预创建段，需确认客户端安装与账号下发是否到位。漏斗末端收窄明显：曾登录 50 → 近7日 13 → 今日 4。
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-no">03</span><h2>活跃分层（按最近登录距今天数）</h2><span class="sec-sub">快照日 2026-12-03</span></div>
+  <div class="grid32">
+    <div class="card">
+      <div id="segBars"></div>
+      <div class="legend">
+        <span><i style="background:var(--ok)"></i>今日活跃</span>
+        <span><i style="background:var(--accent)"></i>近7日活跃</span>
+        <span><i style="background:var(--warn)"></i>8–14天前</span>
+        <span><i style="background:var(--risk)"></i>15天以上沉默</span>
+        <span><i style="background:var(--mute)"></i>从未登录</span>
+      </div>
+    </div>
+    <div class="card">
+      <table id="segTable"></table>
+      <div class="insight warn" style="margin-top:12px">
+        <b>53.8%</b> 的用户落入「15 天以上沉默」层，且高度集中在 11-15~11-18 四天——这不是自然衰减，而是<b>集中启用后未形成使用习惯</b>的典型形态。
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-no">04</span><h2>最近登录日期分布</h2><span class="sec-sub">2026-11-15 ~ 2026-12-03 · 19 天</span></div>
+  <div class="card">
+    <div id="dailyChart"></div>
+    <div class="insight warn">
+      分布呈<b>双峰</b>：11-15（周日）单日 19 人，登录时段 08:48–15:04，符合统一部署/培训日特征；12-01~12-03 回升至 9 人，其中 8 人集中在上午 08:36–11:00（仅忻之承 19:06 为晚间），说明留存用户已把灵思纳入上午工作流。11-21~11-24、11-29~11-30 无任何最后登录记录，周末与空档期使用基本为零。
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-no">05</span><h2>登录时段画像</h2><span class="sec-sub">按最近一次登录的小时统计</span></div>
+  <div class="grid2">
+    <div class="card"><div id="hourChart"></div></div>
+    <div class="card">
+      <table id="hourTable"></table>
+      <div class="insight" style="margin-top:12px">
+        登录高度集中在<b>工作时段（8–18 点，46/50）</b>：上午 8–11 点占 52%，单小时峰值在 14 点（8 人）。4 次非工作时间登录值得留意：王力 00:25、忻之承 19:06、汪淑慧 19:25、张渊凯 20:14——可能是加班/深度使用场景，可作为标杆案例挖掘。
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-no">06</span><h2>账号结构：租户重叠与 ID 来源</h2><span class="sec-sub">跨租户复用 · 批量预创建痕迹</span></div>
+  <div class="grid2">
+    <div class="card">
+      <div class="donut-box">
+        <div class="donut" id="tenantDonut"><div class="donut-center"><span class="n">52</span><span class="t">全部用户</span></div></div>
+        <div>
+          <table id="tenantTable"></table>
+          <div class="insight" style="margin-top:10px">没有任何用户只属于 FDE 单一租户：<b>27 人跨 3 租户、25 人跨 2 租户</b>。做活跃/用量统计时注意跨租户去重与配额归属口径。</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div id="idBars"></div>
+      <div class="insight" style="margin-top:10px">
+        ID 分段与租户数强相关：<b>2018 段（24 人）中 23 人跨 3 租户</b>，应为既有组织账号体系同步而来；<b>9077xx 连续段（19 人）中 18 人为 2 租户</b>、904xxx 段（5 人）全部 2 租户，呈批量预创建特征（907726–907748 连续编号）。仅 2 个例外：王力（2018 段却只跨 2 租户）、朱光铨（9077xx 段却跨 3 租户）。两批账号来源不同，运营动作宜分别设计。
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-no">07</span><h2>风险与机会名单</h2><span class="sec-sub">可直接执行的跟进清单</span></div>
+  <div class="grid2">
+    <div class="card">
+      <h3 style="font-size:14px;margin-bottom:8px">🔴 15 天以上沉默 · 28 人（按沉默天数降序）</h3>
+      <div class="table-scroll" style="max-height:340px;overflow-y:auto"><table id="riskTable"></table></div>
+    </div>
+    <div>
+      <div class="card" style="margin-bottom:14px">
+        <h3 style="font-size:14px;margin-bottom:8px">⚪ 未注册 · 2 人</h3>
+        <table id="unregTable"></table>
+      </div>
+      <div class="card" style="margin-bottom:14px">
+        <h3 style="font-size:14px;margin-bottom:8px">🟢 今日活跃 · 4 人（标杆候选）</h3>
+        <table id="todayTable"></table>
+      </div>
+      <div class="card">
+        <h3 style="font-size:14px;margin-bottom:8px">🌙 非工作时间登录 · 4 人</h3>
+        <table id="offTable"></table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-no">08</span><h2>运营建议</h2><span class="sec-sub">按优先级排序</span></div>
+  <div class="card">
+    <ul class="rec-list">
+      <li><span class="rec-pri p0">P0</span><div class="rec-body"><b>沉默唤醒：28 名 15 天+未登录用户</b><span>优先覆盖 19 名「11-15 集中启用后未回归」用户，由 FDE 现场回访 + 按岗位场景做二次培训（而非再发一次安装包）。目标：两周内近 7 日活跃率从 25% 提升到 40%+。名单见第 07 节。</span></div></li>
+      <li><span class="rec-pri p0">P0</span><div class="rec-body"><b>激活 2 名未注册用户</b><span>郑佳鑫（907746）、徐心怡（907747）：核对账号下发、客户端安装与登录引导是否到位，一周内闭环。</span></div></li>
+      <li><span class="rec-pri p1">P1</span><div class="rec-body"><b>建立用户组，替代全员「默认」</b><span>52 人全部在默认组，无法按项目/角色做配额、权限与内容运营。建议按部署项目或岗位建组，并把今日活跃的 4 人设为种子用户。</span></div></li>
+      <li><span class="rec-pri p1">P1</span><div class="rec-body"><b>接入真实运营数据看板</b><span>后台「用户统计 / 模型调用 / 工具调用 / 用户反馈」目前均为演示数据，无法支撑用量与留存分析。建议接入真实埋点（登录频次、会话时长、模型/工具调用量），建立周度活跃通报。</span></div></li>
+      <li><span class="rec-pri p2">P2</span><div class="rec-body"><b>跨租户账号治理</b><span>27 人跨 3 租户、25 人跨 2 租户，且 ID 来源分两批。统一统计口径（按人去重）、明确配额归属，避免重复计数与额度争用。</span></div></li>
+      <li><span class="rec-pri p2">P2</span><div class="rec-body"><b>挖掘深度使用案例</b><span>4 名非工作时间登录用户与 12 月以来上午登录的 8 人是天然标杆，采集其使用场景做成案例，反哺沉默用户唤醒。</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-no">09</span><h2>全量用户明细（52 人）</h2><span class="sec-sub">点击列头排序 · 支持搜索</span></div>
+  <div class="card">
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="搜索昵称 / 外部 ID / 脱敏手机号…">
+      <span class="hint" id="countHint"></span>
+    </div>
+    <div class="table-scroll"><table id="fullTable"></table></div>
+  </div>
+</section>
+
+<footer>
+  <b>数据口径与局限</b>
+  <ul>
+    <li>数据来自灵思运营系统「用户管理」页，租户筛选 = FDE前沿部署工程师，全量 52/52 条，快照时间 2026-12-03 约 14:40（Asia/Shanghai）。</li>
+    <li>列表仅提供「最近登录时间」，无法统计登录频次、使用时长、模型/工具调用量；活跃分层为基于最近登录的保守估计（真实活跃可能略高）。</li>
+    <li>「运营数据」模块（用户统计、模型调用统计、工具调用统计、用户反馈）当前展示为演示数据，未纳入本报告。</li>
+    <li>用户详情抽样显示：注册时间≈首次登录时间（账号资料在显式登录时落地），故以「已注册」视同「曾登录」。</li>
+    <li>所属租户数取自列表「+N」标记；用户组、状态为列表原值（全员「默认」组、全员启用）。</li>
+    <li>本页为公开分享版，联系方式已脱敏（仅保留前 3 位与后 4 位）；完整数据仅保留在运营内部。</li>
+  </ul>
+  <p style="margin-top:10px" class="tag-src">report generated 2026-12-03 · lingsi console · tenant: FDE前沿部署工程师</p>
+</footer>
+
+</div>
+<script>
+const RAW = [
+["忻之承","2018259837","135****0544",3,1,"2026-12-02 19:06:12"],
+["郑佳鑫","907746","191****7950",2,0,null],
+["陈明婕","907780","137****3007",2,1,"2026-11-19 10:03:05"],
+["余文涛","907734","159****8419",2,1,"2026-11-15 14:32:21"],
+["许世闻","904377","157****4580",2,1,"2026-11-15 14:09:11"],
+["吴玟瑶","2018271981","183****8241",3,1,"2026-11-15 14:42:31"],
+["徐超","2018263858","189****3193",3,1,"2026-11-26 08:11:37"],
+["胡晨露","2018279415","157****0920",3,1,"2026-11-15 14:21:27"],
+["李宁杰","907735","151****4756",2,1,"2026-11-17 14:18:17"],
+["王力","2018256778","139****2336",2,1,"2026-11-26 00:25:34"],
+["徐帆","2018250348","188****6169",3,1,"2026-11-15 13:19:04"],
+["张康威","906898","130****0960",2,1,"2026-11-15 14:05:05"],
+["徐心怡","907747","180****4038",2,0,null],
+["江儒斌","2018279762","157****7768",3,1,"2026-11-27 09:04:46"],
+["楚彦","907727","180****0512",2,1,"2026-11-27 16:50:58"],
+["夏昌灏","4008063","173****3386",3,1,"2026-11-15 13:33:57"],
+["俞琦勇","900533","152****8311",3,1,"2026-12-03 09:08:53"],
+["王翎子","907728","188****2959",2,1,"2026-11-19 08:36:47"],
+["楼祉妍","2018267940","187****9766",3,1,"2026-11-16 16:56:03"],
+["李东玫","907726","156****6134",2,1,"2026-11-20 16:19:26"],
+["李丹","2018267650","158****1466",3,1,"2026-12-01 09:08:30"],
+["陈江","907738","153****3998",2,1,"2026-11-15 15:01:19"],
+["范美红","907729","178****2513",2,1,"2026-11-15 13:44:21"],
+["洪漩","2018249670","182****7091",3,1,"2026-11-15 13:33:30"],
+["张渊凯","904330","152****4340",2,1,"2026-11-27 20:14:01"],
+["陶政行","907733","181****8692",2,1,"2026-11-19 10:32:21"],
+["王淇华","2018253555","187****2670",3,1,"2026-11-15 11:17:56"],
+["叶徐威","2018273741","158****8674",3,1,"2026-11-19 11:45:21"],
+["洪顺姬","2018265211","135****5210",3,1,"2026-11-15 14:39:31"],
+["杨杰","2018269439","135****1528",3,1,"2026-11-15 11:14:06"],
+["付敏强","2018254892","187****5648",3,1,"2026-11-15 11:13:27"],
+["林茂盛","900595","151****1770",3,1,"2026-12-01 09:46:20"],
+["王建旺","2018252935","138****7928",3,1,"2026-11-17 16:55:21"],
+["孟思瀚","2018259903","198****0319",3,1,"2026-12-03 08:36:21"],
+["孟姚媛","2018271541","180****8694",3,1,"2026-11-15 13:36:10"],
+["陈春涌","907742","151****9177",2,1,"2026-12-01 10:38:59"],
+["汪淑慧","904387","159****1330",2,1,"2026-11-28 19:25:35"],
+["唐伟翔","904399","158****0895",2,1,"2026-11-15 14:53:35"],
+["徐康华","2018255810","158****0895",3,1,"2026-11-16 08:45:24"],
+["张婧","904386","137****7465",2,1,"2026-11-15 15:04:25"],
+["蒋路娅","2018250123","135****4752",3,1,"2026-11-17 10:45:54"],
+["刘杨","907741","189****7924",2,1,"2026-11-18 09:38:26"],
+["金钧胤","907732","135****6477",2,1,"2026-12-03 09:16:28"],
+["朱光铨","907736","158****4946",3,1,"2026-12-02 08:45:33"],
+["王越","2018258206","184****2920",3,1,"2026-11-16 09:29:50"],
+["郑智颖","907740","183****0910",2,1,"2026-11-17 10:48:04"],
+["贺波","907744","182****8616",2,1,"2026-12-03 11:00:25"],
+["金雯","2018275907","139****1135",3,1,"2026-11-25 11:25:45"],
+["李晨","907737","178****5466",2,1,"2026-11-15 11:21:14"],
+["陈瀚乐","907748","138****1344",2,1,"2026-11-15 08:48:46"],
+["王宇航","2018258586","159****9897",3,1,"2026-11-16 17:23:32"],
+["袁波","2018260856","138****6328",3,1,"2026-11-25 10:51:21"]
+];
+const SNAP = new Date(2026, 11, 3); // 2026-12-03 快照日
+const DAY = 86400000;
+const U = RAW.map(r => {
+  const [name, ext, phone, tenants, reg, last] = r;
+  let d = null, days = null, hour = null;
+  if (last) {
+    d = new Date(last.replace(' ', 'T'));
+    const dateOnly = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+    days = Math.round((SNAP - dateOnly) / DAY);
+    hour = d.getHours();
+  }
+  let seg, segLab;
+  if (!reg) { seg = 'never'; segLab = '从未登录'; }
+  else if (days === 0) { seg = 'today'; segLab = '今日活跃'; }
+  else if (days <= 6) { seg = 'week'; segLab = '近7日活跃'; }
+  else if (days <= 14) { seg = 'mid'; segLab = '8–14天前'; }
+  else { seg = 'silent'; segLab = '15天+沉默'; }
+  const idGroup = ext.startsWith('2018') ? '2018 段（10位）' : ext.startsWith('9077') ? '9077xx 批量段' : ext.startsWith('904') ? '904xxx 段' : ext.startsWith('900') ? '900xxx 段' : ext === '906898' ? '906898' : '4008063（7位）';
+  return { name, ext, phone, tenants, reg, last, days, hour, seg, segLab, idGroup };
+});
+const N = U.length;
+const regN = U.filter(u => u.reg).length;
+const cnt = s => U.filter(u => u.seg === s).length;
+const todayN = cnt('today'), weekN = cnt('week'), midN = cnt('mid'), silentN = cnt('silent'), neverN = cnt('never');
+const week7 = todayN + weekN;
+const pct = (a, b) => (100 * a / b).toFixed(1) + '%';
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const segColor = { today:'var(--ok)', week:'var(--accent)', mid:'var(--warn)', silent:'var(--risk)', never:'var(--mute)' };
+const segBadge = { today:'b-ok', week:'b-acc', mid:'b-warn', silent:'b-risk', never:'b-mute' };
+const fmtLast = u => u.last ? u.last.slice(5, 16).replace('-', '/') : '—';
+
+/* 01 KPI */
+document.getElementById('kpis').innerHTML = [
+  ['总用户', N, '全部启用 · 默认组', ''],
+  ['已注册', regN, '转化 ' + pct(regN, N), 'good'],
+  ['未注册', neverN, '郑佳鑫 / 徐心怡', neverN ? 'warn' : ''],
+  ['今日活跃', todayN, '占 ' + pct(todayN, N), 'acc'],
+  ['近7日活跃', week7, '占 ' + pct(week7, N), 'acc'],
+  ['15天+沉默', silentN, '占 ' + pct(silentN, N), 'risk'],
+].map(([lab, val, note, cls]) => `<div class="kpi ${cls}"><div class="lab">${lab}</div><div class="val">${val}</div><div class="note">${note}</div></div>`).join('');
+
+/* 02 funnel */
+const funnel = [
+  ['预创建账号', N, '租户名单全量'],
+  ['已注册（曾登录）', regN, '转化 ' + pct(regN, N)],
+  ['近7日活跃', week7, '占已注册 ' + pct(week7, regN)],
+  ['今日活跃', todayN, '占已注册 ' + pct(todayN, regN)],
+];
+document.getElementById('funnel').innerHTML = funnel.map(([lab, v, note], i) =>
+  `<div class="funnel-step"><div class="bar-lab">${lab}</div><div class="bar-track" style="height:26px"><div class="funnel-bar" style="width:${100 * v / N}%;opacity:${1 - i * 0.18}"></div></div><div class="bar-val num">${v} 人 · ${note}</div></div>`).join('');
+
+/* 03 segments */
+const segs = [
+  ['today', '今日活跃（12-03）', todayN],
+  ['week', '近7日（11-27~12-02）', weekN],
+  ['mid', '8–14天前（11-19~11-26）', midN],
+  ['silent', '15天以上（11-15~11-18）', silentN],
+  ['never', '从未登录（未注册）', neverN],
+];
+const segMax = Math.max(...segs.map(s => s[2]));
+document.getElementById('segBars').innerHTML = segs.map(([k, lab, v]) =>
+  `<div class="bar-row"><div class="bar-lab">${lab}</div><div class="bar-track"><div class="bar-fill" style="width:${100 * v / segMax}%;background:${segColor[k]}"></div></div><div class="bar-val">${v} 人 · ${pct(v, N)}</div></div>`).join('');
+document.getElementById('segTable').innerHTML = '<tr><th>分层</th><th>人数</th><th>占比</th><th>运营动作</th></tr>' + [
+  ['today', '今日活跃', todayN, '维护 + 案例采集'],
+  ['week', '近7日(不含今日)', weekN, '巩固使用习惯'],
+  ['mid', '8–14天前', midN, '轻度提醒 / 场景推送'],
+  ['silent', '15天+沉默', silentN, 'FDE 回访 + 二次培训'],
+  ['never', '从未登录', neverN, '核对下发与安装'],
+].map(([k, lab, v, act]) => `<tr><td><span class="badge ${segBadge[k]}">${lab}</span></td><td class="num">${v}</td><td class="num">${pct(v, N)}</td><td style="font-size:12px;color:var(--ink2)">${act}</td></tr>`).join('');
+
+/* 04 daily chart */
+const byDate = {};
+U.forEach(u => { if (u.last) { const k = u.last.slice(0, 10); byDate[k] = (byDate[k] || 0) + 1; } });
+const dates = [];
+for (let i = 18; i >= 0; i--) { const d = new Date(SNAP - i * DAY); dates.push(d); }
+const dkey = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const dvals = dates.map(d => byDate[dkey(d)] || 0);
+const dmax = Math.max(...dvals);
+const W = 980, H = 240, padL = 34, padB = 40, padT = 24;
+const bw = (W - padL - 10) / dates.length;
+const wd = ['日','一','二','三','四','五','六'];
+let bars = '', labs = '', grid = '';
+for (let g = 0; g <= 4; g++) { const y = padT + (H - padT - padB) * g / 4; const v = Math.round(dmax * (4 - g) / 4); grid += `<line x1="${padL}" y1="${y}" x2="${W - 6}" y2="${y}" stroke="var(--line)" stroke-width="1"/><text x="${padL - 6}" y="${y + 4}" font-size="10" fill="var(--ink3)" text-anchor="end">${v}</text>`; }
+dates.forEach((d, i) => {
+  const v = dvals[i];
+  const h = (H - padT - padB) * v / dmax;
+  const x = padL + i * bw + bw * 0.18, y = H - padB - h;
+  const isPeak = v === dmax && v > 0, isRecent = i >= 16;
+  const fill = isPeak ? 'var(--risk)' : isRecent && v > 0 ? 'var(--ok)' : v > 0 ? 'var(--accent)' : 'var(--line)';
+  bars += `<rect x="${x}" y="${y}" width="${bw * 0.64}" height="${Math.max(h, v ? 2 : 0)}" rx="3" fill="${fill}"><title>${dkey(d)} 周${wd[d.getDay()]}：${v} 人</title></rect>`;
+  if (v > 0) bars += `<text x="${x + bw * 0.32}" y="${y - 5}" font-size="10.5" fill="var(--ink2)" text-anchor="middle">${v}</text>`;
+  labs += `<text x="${padL + i * bw + bw / 2}" y="${H - padB + 15}" font-size="9.5" fill="${isPeak ? 'var(--risk)' : 'var(--ink3)'}" text-anchor="middle">${d.getMonth() + 1}/${d.getDate()}</text>`;
+  labs += `<text x="${padL + i * bw + bw / 2}" y="${H - padB + 28}" font-size="9" fill="var(--ink3)" text-anchor="middle">${wd[d.getDay()]}</text>`;
+});
+document.getElementById('dailyChart').innerHTML =
+  `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">${grid}${bars}${labs}</svg>
+   <div class="legend"><span><i style="background:var(--risk)"></i>峰值 11-15（周日，集中启用日）</span><span><i style="background:var(--ok)"></i>近 3 日回升</span><span><i style="background:var(--accent)"></i>其他日期</span></div>`;
+
+/* 05 hour chart */
+const hours = Array(24).fill(0);
+U.forEach(u => { if (u.hour !== null) hours[u.hour]++; });
+const hmax = Math.max(...hours);
+const HW = 460, HH = 200, hpL = 26, hpB = 26, hpT = 16;
+const hbw = (HW - hpL - 6) / 24;
+let hbars = '', hlabs = '';
+hours.forEach((v, h) => {
+  const bh = (HH - hpT - hpB) * v / hmax;
+  const x = hpL + h * hbw + hbw * 0.15, y = HH - hpB - bh;
+  const off = h < 8 || h >= 19;
+  hbars += `<rect x="${x}" y="${y}" width="${hbw * 0.7}" height="${Math.max(bh, v ? 2 : 0)}" rx="2" fill="${off && v ? 'var(--warn)' : v ? 'var(--accent)' : 'var(--line)'}"><title>${h}:00–${h}:59 · ${v} 人</title></rect>`;
+  if (v) hbars += `<text x="${x + hbw * 0.35}" y="${y - 4}" font-size="9" fill="var(--ink2)" text-anchor="middle">${v}</text>`;
+  if (h % 3 === 0) hlabs += `<text x="${hpL + h * hbw + hbw / 2}" y="${HH - hpB + 14}" font-size="9" fill="var(--ink3)" text-anchor="middle">${h}</text>`;
+});
+document.getElementById('hourChart').innerHTML = `<svg viewBox="0 0 ${HW} ${HH}" style="width:100%;height:auto">${hbars}${hlabs}</svg><div class="legend"><span><i style="background:var(--accent)"></i>工作时段 8–18 点</span><span><i style="background:var(--warn)"></i>非工作时间</span></div>`;
+const bands = [['凌晨 0–7 点', h => h < 8], ['上午 8–11 点', h => h >= 8 && h < 12], ['下午 12–17 点', h => h >= 12 && h < 18], ['晚间 18–23 点', h => h >= 18]];
+document.getElementById('hourTable').innerHTML = '<tr><th>时段</th><th>人数</th><th>占已登录</th></tr>' + bands.map(([lab, f]) => {
+  const v = U.filter(u => u.hour !== null && f(u.hour)).length;
+  return `<tr><td>${lab}</td><td class="num">${v}</td><td class="num">${pct(v, regN)}</td></tr>`;
+}).join('');
+
+/* 06 tenant donut + id bars */
+const t3 = U.filter(u => u.tenants === 3).length, t2 = U.filter(u => u.tenants === 2).length;
+document.getElementById('tenantDonut').style.background = `conic-gradient(var(--accent) 0 ${100 * t3 / N}%, var(--warn) ${100 * t3 / N}% 100%)`;
+document.getElementById('tenantTable').innerHTML = '<tr><th>租户归属</th><th>人数</th><th>占比</th></tr>' +
+  `<tr><td><span class="badge b-acc">跨 3 租户</span></td><td class="num">${t3}</td><td class="num">${pct(t3, N)}</td></tr>
+   <tr><td><span class="badge b-warn">跨 2 租户</span></td><td class="num">${t2}</td><td class="num">${pct(t2, N)}</td></tr>
+   <tr><td><span class="badge b-mute">仅 FDE 单租户</span></td><td class="num">0</td><td class="num">0.0%</td></tr>`;
+const idGroups = {};
+U.forEach(u => { (idGroups[u.idGroup] = idGroups[u.idGroup] || []).push(u); });
+const idOrder = ['2018 段（10位）', '9077xx 批量段', '904xxx 段', '900xxx 段', '906898', '4008063（7位）'];
+const idMax = Math.max(...Object.values(idGroups).map(g => g.length));
+document.getElementById('idBars').innerHTML = idOrder.filter(k => idGroups[k]).map(k => {
+  const g = idGroups[k];
+  const t3n = g.filter(u => u.tenants === 3).length;
+  const t2n = g.length - t3n; const comp = [t3n ? t3n + ' 人跨3租户' : '', t2n ? t2n + ' 人跨2租户' : ''].filter(Boolean).join(' · '); return `<div class="bar-row"><div class="bar-lab">${k}</div><div class="bar-track"><div class="bar-fill" style="width:${100 * g.length / idMax}%;background:${t3n >= t2n ? 'var(--accent)' : 'var(--warn)'}"></div></div><div class="bar-val">${g.length} 人 · ${comp}</div></div>`;
+}).join('');
+
+/* 07 lists */
+const miniTable = (rows, cols) => '<tr>' + cols.map(c => `<th>${c}</th>`).join('') + '</tr>' + rows.map(r => '<tr>' + r.map((c, i) => `<td class="${i > 0 ? 'num' : ''}">${c}</td>`).join('') + '</tr>').join('');
+const silent = U.filter(u => u.seg === 'silent').sort((a, b) => b.days - a.days || a.name.localeCompare(b.name, 'zh'));
+document.getElementById('riskTable').innerHTML = miniTable(silent.map(u => [esc(u.name), u.ext, u.last.slice(5, 10), u.days + ' 天', u.tenants + ' 租户']), ['昵称', '外部 ID', '最近登录', '沉默', '租户']);
+const unreg = U.filter(u => !u.reg);
+document.getElementById('unregTable').innerHTML = miniTable(unreg.map(u => [esc(u.name), u.ext, u.phone]), ['昵称', '外部 ID', '联系方式']);
+const todays = U.filter(u => u.seg === 'today').sort((a, b) => a.last.localeCompare(b.last));
+document.getElementById('todayTable').innerHTML = miniTable(todays.map(u => [esc(u.name), u.last.slice(11, 16), u.tenants + ' 租户']), ['昵称', '登录时刻', '租户']);
+const off = U.filter(u => u.hour !== null && (u.hour < 8 || u.hour >= 19)).sort((a, b) => a.hour - b.hour);
+document.getElementById('offTable').innerHTML = miniTable(off.map(u => [esc(u.name), u.last.slice(5, 16).replace('-', '/'), u.hour < 8 ? '凌晨' : '晚间']), ['昵称', '最近登录', '时段']);
+
+/* 09 full table */
+let sortKey = 'days', sortDir = -1, query = '';
+const cols = [
+  ['name', '昵称'], ['ext', '外部 ID'], ['phone', '联系方式'], ['tenants', '租户数'],
+  ['idGroup', 'ID 分段'], ['reg', '注册'], ['last', '最近登录'], ['days', '距今天数'], ['seg', '活跃分层'],
+];
+function renderFull() {
+  let rows = U.filter(u => !query || (u.name + u.ext + u.phone).toLowerCase().includes(query));
+  rows = rows.slice().sort((a, b) => {
+    let va = a[sortKey], vb = b[sortKey];
+    if (sortKey === 'seg') { const o = { today: 0, week: 1, mid: 2, silent: 3, never: 4 }; va = o[va]; vb = o[vb]; }
+    if (sortKey === 'reg') { va = a.reg ? 1 : 0; vb = b.reg ? 1 : 0; }
+    if (va === null) va = sortDir === 1 ? Infinity : -Infinity;
+    if (vb === null) vb = sortDir === 1 ? Infinity : -Infinity;
+    if (typeof va === 'string') return sortDir * va.localeCompare(vb, 'zh');
+    return sortDir * (va - vb);
+  });
+  document.getElementById('countHint').textContent = `显示 ${rows.length} / ${N} 人`;
+  document.getElementById('fullTable').innerHTML =
+    '<tr>' + cols.map(([k, lab]) => `<th class="sortable" data-k="${k}">${lab}${sortKey === k ? ` <span class="arrow">${sortDir === 1 ? '▲' : '▼'}</span>` : ''}</th>`).join('') + '</tr>' +
+    rows.map(u => `<tr>
+      <td><b>${esc(u.name)}</b></td>
+      <td class="num">${u.ext}</td>
+      <td class="num">${u.phone}</td>
+      <td class="num">${u.tenants}</td>
+      <td style="font-size:12px;color:var(--ink2)">${u.idGroup}</td>
+      <td>${u.reg ? '<span class="badge b-ok">已注册</span>' : '<span class="badge b-mute">未注册</span>'}</td>
+      <td class="num">${fmtLast(u)}</td>
+      <td class="num">${u.days === null ? '—' : u.days}</td>
+      <td><span class="badge ${segBadge[u.seg]}">${u.segLab}</span></td>
+    </tr>`).join('');
+  document.querySelectorAll('#fullTable th.sortable').forEach(th => th.addEventListener('click', () => {
+    const k = th.dataset.k;
+    if (sortKey === k) sortDir = -sortDir; else { sortKey = k; sortDir = k === 'name' || k === 'ext' ? 1 : -1; }
+    renderFull();
+  }));
+}
+document.getElementById('search').addEventListener('input', e => { query = e.target.value.trim().toLowerCase(); renderFull(); });
+renderFull();
+</script>
+</body>
+</html>
