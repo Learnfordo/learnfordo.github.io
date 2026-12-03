@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-03T04:30:40.723Z",
+  "updatedAt": "2026-12-03T09:21:52.150Z",
   "items": [
+    {
+      "date": "2026-12-03",
+      "title": "Agent harnesses need their eBPF",
+      "summary": "via ut-infraai.github.io",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 145
+    },
+    {
+      "date": "2026-12-02",
+      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+      "summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking",
+      "url": "https://arxiv.org/abs/2612.04361v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently tak",
+      "url": "https://arxiv.org/abs/2612.04357v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipsch",
+      "url": "https://arxiv.org/abs/2612.04353v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "summary": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditi",
+      "url": "https://arxiv.org/abs/2612.04348v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural,",
+      "url": "https://arxiv.org/abs/2612.04338v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "summary": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they ",
+      "url": "https://arxiv.org/abs/2612.04336v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+      "summary": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial i",
+      "url": "https://arxiv.org/abs/2612.04328v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+      "summary": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear syst",
+      "url": "https://arxiv.org/abs/2612.04327v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+      "summary": "Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affo",
+      "url": "https://arxiv.org/abs/2612.04324v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+      "summary": "Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial ",
+      "url": "https://arxiv.org/abs/2612.04323v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "summary": "via lists.zx2c4.com",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 777
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "summary": "via www.dwarkesh.com",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 719
+    },
+    {
+      "date": "2026-12-02",
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "summary": "via www.cbc.ca",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 197
+    },
+    {
+      "date": "2026-12-02",
+      "title": "AI adoption is an org design problem",
+      "summary": "via cottageindustry.ai",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 159
+    },
     {
       "date": "2026-12-02",
       "title": "Dynamic Subsidy Allocation with Budget-Feasible Stochastic Policies and Reliable Reinforcement Learning",
@@ -83,28 +218,6 @@
     },
     {
       "date": "2026-12-02",
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "summary": "via www.dwarkesh.com",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 620
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "summary": "via lists.zx2c4.com",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 555
-    },
-    {
-      "date": "2026-12-02",
       "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
       "summary": "via gamemaker.io",
       "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
@@ -113,28 +226,6 @@
       ],
       "source": "HN",
       "score": 215
-    },
-    {
-      "date": "2026-12-02",
-      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-      "summary": "via www.cbc.ca",
-      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 171
-    },
-    {
-      "date": "2026-12-02",
-      "title": "AI adoption is an org design problem",
-      "summary": "via cottageindustry.ai",
-      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 140
     },
     {
       "date": "2026-12-02",
@@ -357,109 +448,6 @@
       "url": "https://arxiv.org/abs/2611.41901v1",
       "tags": [],
       "source": "arXiv"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
-      "summary": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that ",
-      "url": "https://arxiv.org/abs/2611.41894v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
-      "summary": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to",
-      "url": "https://arxiv.org/abs/2611.41893v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "The Emergence of Action Spaces in Reinforcement Learning",
-      "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces t",
-      "url": "https://arxiv.org/abs/2611.41888v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
-      "summary": "Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer progr",
-      "url": "https://arxiv.org/abs/2611.41887v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
-      "summary": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluatin",
-      "url": "https://arxiv.org/abs/2611.41884v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
-      "summary": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an a",
-      "url": "https://arxiv.org/abs/2611.41883v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "summary": "via cirg.org",
-      "url": "https://cirg.org/statements/1/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 774
-    },
-    {
-      "date": "2026-11-28",
-      "title": "'Big fat lady' hawk who ate too many chickens to fly soars free once again",
-      "summary": "via www.cbc.ca",
-      "url": "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 142
-    },
-    {
-      "date": "2026-11-30",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "summary": "via weights-as-code.pages.dev",
-      "url": "https://weights-as-code.pages.dev/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 493
-    },
-    {
-      "date": "2026-11-30",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "summary": "via www.crowdgpt.net",
-      "url": "https://www.crowdgpt.net/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 363
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Best Buy will officially sell physical media in stores again",
-      "summary": "via media4k.pages.dev",
-      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 265
     }
   ]
 }
