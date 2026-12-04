@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-03T09:21:52.150Z",
+  "updatedAt": "2026-12-04T02:32:18.325Z",
   "items": [
+    {
+      "date": "2026-12-03",
+      "title": "System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots",
+      "summary": "Autonomous robots increasingly rely on vision-language and vision-language-action models for perception and reasoning, but running these models at every control step repeats work whose results are oft",
+      "url": "https://arxiv.org/abs/2612.04953v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
+      "summary": "LLM-driven program search has produced strong scientific and engineering results. Its outcome depends on three inputs, the model that proposes changes, the search method that selects parents, and the ",
+      "url": "https://arxiv.org/abs/2612.04951v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "QUEST: Q-Learning for Uncertainty-Guided Efficient Search Teams",
+      "summary": "Robot teams searching large outdoor areas must make online decisions about where each robot should sense next, with the goal of locating all objects in as little time as possible. Searching efficientl",
+      "url": "https://arxiv.org/abs/2612.04948v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+      "summary": "World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however, ",
+      "url": "https://arxiv.org/abs/2612.04946v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "GeoProblem Factory: A Visual Interaction System for Solvable and Controllable Geometric Problem Generation by Leveraging Symbolic Deduction Engine",
+      "summary": "We propose a novel system, GeoProblem Factory, designed to effectively generate high-quality geometry problems for intelligent education. The system enables to efficiently produce batches of geometry ",
+      "url": "https://arxiv.org/abs/2612.04943v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Efficient Bandit Convex Optimization on the Euclidean Ball via Shared Orthogonal Basis Maintenance",
+      "summary": "One-point bandit convex optimization against an adaptive adversary admits optimal dimension dependence in regret with second-order exploration, yet existing Newton-type methods incur high per-round co",
+      "url": "https://arxiv.org/abs/2612.04942v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "NaijaWeb: Advancing Pretraining for Low-Resource Nigerian Languages with a Quality-Filtered Web Corpus",
+      "summary": "To advance pretraining for low-resource languages, we construct NaijaWeb, a filtered and cleaned corpus of 527.4M tokens (856,317 documents) in Hausa, Igbo and Yorùbá. We process Common Crawl snapshot",
+      "url": "https://arxiv.org/abs/2612.04941v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exp",
+      "url": "https://arxiv.org/abs/2612.04936v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "PingParty: Real-Time Coordination of Embodied Agent Teams",
+      "summary": "Embodied foundation-model teams are mostly evaluated in worlds that pause while agents think, isolating paused task capability while hiding the physical cost of deliberation and communication. For rea",
+      "url": "https://arxiv.org/abs/2612.04935v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning",
+      "summary": "Streaming video understanding requires compact memory that preserves useful information as new observations arrive. Existing training-free methods often compress visual memory using heuristic criteria",
+      "url": "https://arxiv.org/abs/2612.04928v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Prelude 9B open European model",
+      "summary": "via openeurollm.eu",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 818
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Rex is now available to everyone",
+      "summary": "via www.superlogical.com",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 672
+    },
+    {
+      "date": "2026-12-03",
+      "title": "How far behind are open-weight models?",
+      "summary": "via sebastianraschka.com",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 532
+    },
+    {
+      "date": "2026-12-03",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "summary": "via github.com",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 420
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "summary": "via tailscale.com",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 324
+    },
     {
       "date": "2026-12-03",
       "title": "Agent harnesses need their eBPF",
@@ -299,153 +434,6 @@
       "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
       "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-",
       "url": "https://arxiv.org/abs/2612.02432v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
-      "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistent",
-      "url": "https://arxiv.org/abs/2612.02431v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
-      "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a vi",
-      "url": "https://arxiv.org/abs/2612.02428v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "summary": "via www.aboutamazon.com",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1182
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Michael Caine has died",
-      "summary": "via deadline.com",
-      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 632
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "summary": "via www.requesty.ai",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 355
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-      "summary": "via www.quantamagazine.org",
-      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 135
-    },
-    {
-      "date": "2026-11-29",
-      "title": "TCP/IP over the air with LinHT",
-      "summary": "via m17project.org",
-      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 134
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-      "summary": "via shubs.io",
-      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 118
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "summary": "via blog.cloudflare.com",
-      "url": "https://blog.cloudflare.com/open-clairic/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 262
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Anthropic suspended us in the most critical time of the year",
-      "summary": "via weli.dev",
-      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 167
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Show HN: A GUI for polishing the text your coding agent writes",
-      "summary": "via draftmux.raine.dev",
-      "url": "https://draftmux.raine.dev/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 159
-    },
-    {
-      "date": "2026-11-30",
-      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
-      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. ",
-      "url": "https://arxiv.org/abs/2611.41910v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-      "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. W",
-      "url": "https://arxiv.org/abs/2611.41908v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive.",
-      "url": "https://arxiv.org/abs/2611.41906v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more diffic",
-      "url": "https://arxiv.org/abs/2611.41901v1",
       "tags": [],
       "source": "arXiv"
     }
