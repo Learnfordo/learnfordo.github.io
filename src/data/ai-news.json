@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-04T02:32:18.325Z",
+  "updatedAt": "2026-12-05T04:30:41.411Z",
   "items": [
+    {
+      "date": "2026-12-05",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "summary": "via echo.ls",
+      "url": "https://echo.ls/dots-cwc/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 323
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "summary": "via an.dywa.ng",
+      "url": "https://an.dywa.ng/ecc.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 818
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Intellectual Debt After Generative AI",
+      "summary": "via www.noemamag.com",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 517
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Claude still falls for old jailbreak exploits",
+      "summary": "via spectrum.ieee.org",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 330
+    },
+    {
+      "date": "2026-12-04",
+      "title": "An OS with no threads: The Actor Model",
+      "summary": "via www.timdbg.com",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 310
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Agentic Geometric Perception",
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore",
+      "url": "https://arxiv.org/abs/2612.06322v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Linear? Representation? Hypothesis?",
+      "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Buil",
+      "url": "https://arxiv.org/abs/2612.06321v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Learning to Learn Experiential Knowledge",
+      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl",
+      "url": "https://arxiv.org/abs/2612.06319v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro",
+      "url": "https://arxiv.org/abs/2612.06318v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi",
+      "url": "https://arxiv.org/abs/2612.06312v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+      "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging ",
+      "url": "https://arxiv.org/abs/2612.06311v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of",
+      "url": "https://arxiv.org/abs/2612.06308v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+      "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoi",
+      "url": "https://arxiv.org/abs/2612.06309v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+      "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves su",
+      "url": "https://arxiv.org/abs/2612.06305v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+      "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual ",
+      "url": "https://arxiv.org/abs/2612.06304v1",
+      "tags": [],
+      "source": "arXiv"
+    },
     {
       "date": "2026-12-03",
       "title": "System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots",
@@ -308,132 +443,6 @@
       "title": "Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours",
       "summary": "As commercial lunar deliveries increase opportunities for missions to the Moon, expectations are growing for low-cost missions that exploit solar-perturbed lunar flybys. A tour of such flybys chains M",
       "url": "https://arxiv.org/abs/2612.03631v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Counter with peace! Persona-guided Discrete Stochastic Processes for Conditioned Counterspeech Generation",
-      "summary": "How might peace advocates such as Mahatma Gandhi and Nelson Mandela respond to hate speech online? Existing counterspeech generators often produce generic responses or condition on broad socio-pragmat",
-      "url": "https://arxiv.org/abs/2612.03629v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Making Scientific Decisions Explicit in Agent-Driven Bioinformatics",
-      "summary": "Reliable agent-driven bioinformatics requires analytical choices that fit the scientific question and corrective actions that preserve the intended analysis. Overall task scores reveal little about wh",
-      "url": "https://arxiv.org/abs/2612.03627v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "KPG: Kalman Policy Gradient",
-      "summary": "We introduce \\textbf{Kalman Policy Gradient (KPG)}, a novel policy optimization algorithm that formulates policy updates as a recursive state estimation problem. By leveraging the Kalman filtering rec",
-      "url": "https://arxiv.org/abs/2612.03626v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Gaia Data Release 4: A neural network's view on organising 100 million variable sources using photometry and spectroscopy",
-      "summary": "Gaia Data Release 4 (Gaia DR4) provides epoch photometry, low resolution BP/RP mean spectra, and RVS mean spectra for millions of variable sources. Combining these heterogeneous data products is not s",
-      "url": "https://arxiv.org/abs/2612.03624v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Web-to-Table: A Comparison of RAG Pipelines for Web-based Table Completion",
-      "summary": "Tables that describe entities by their attributes are a common way to collect and compare information, but the values needed to fill such tables are often spread over web pages that differ in format, ",
-      "url": "https://arxiv.org/abs/2612.03623v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "summary": "via gamemaker.io",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 215
-    },
-    {
-      "date": "2026-12-02",
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "summary": "via deepmind.google",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 559
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
-      "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures aft",
-      "url": "https://arxiv.org/abs/2612.02456v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
-      "summary": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level,",
-      "url": "https://arxiv.org/abs/2612.02448v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "WASD: Writing Agents Steer Dreams",
-      "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution st",
-      "url": "https://arxiv.org/abs/2612.02446v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
-      "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large",
-      "url": "https://arxiv.org/abs/2612.02447v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne",
-      "url": "https://arxiv.org/abs/2612.02442v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
-      "summary": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whos",
-      "url": "https://arxiv.org/abs/2612.02437v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
-      "summary": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appe",
-      "url": "https://arxiv.org/abs/2612.02436v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
-      "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-",
-      "url": "https://arxiv.org/abs/2612.02432v1",
       "tags": [],
       "source": "arXiv"
     }
