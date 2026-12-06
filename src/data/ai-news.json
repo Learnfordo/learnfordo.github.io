@@ -1,60 +1,49 @@
 {
-  "updatedAt": "2026-12-05T09:46:19.021Z",
+  "updatedAt": "2026-12-06T04:30:43.765Z",
   "items": [
     {
+      "date": "2026-12-06",
+      "title": "The bitter lesson for agent memory",
+      "summary": "via hatchery.build",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 177
+    },
+    {
       "date": "2026-12-05",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "summary": "via echo.ls",
-      "url": "https://echo.ls/dots-cwc/",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "via www.anthropic.com",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 571
+      "score": 983
     },
     {
-      "date": "2026-12-04",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "summary": "via an.dywa.ng",
-      "url": "https://an.dywa.ng/ecc.html",
+      "date": "2026-12-05",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "summary": "via mistral.ai",
+      "url": "https://mistral.ai/products/vibe/",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 886
+      "score": 355
     },
     {
-      "date": "2026-12-04",
-      "title": "Intellectual Debt After Generative AI",
-      "summary": "via www.noemamag.com",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "date": "2026-12-05",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "summary": "via oleksgorpynich.com",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 579
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Claude still falls for old jailbreak exploits",
-      "summary": "via spectrum.ieee.org",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 359
-    },
-    {
-      "date": "2026-12-04",
-      "title": "An OS with no threads: The Actor Model",
-      "summary": "via www.timdbg.com",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 334
+      "score": 93
     },
     {
       "date": "2026-12-03",
@@ -135,6 +124,61 @@
       "url": "https://arxiv.org/abs/2612.06304v1",
       "tags": [],
       "source": "arXiv"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "summary": "via echo.ls",
+      "url": "https://echo.ls/dots-cwc/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 571
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "summary": "via an.dywa.ng",
+      "url": "https://an.dywa.ng/ecc.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 886
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Intellectual Debt After Generative AI",
+      "summary": "via www.noemamag.com",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 579
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Claude still falls for old jailbreak exploits",
+      "summary": "via spectrum.ieee.org",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 359
+    },
+    {
+      "date": "2026-12-04",
+      "title": "An OS with no threads: The Actor Model",
+      "summary": "via www.timdbg.com",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 334
     },
     {
       "date": "2026-12-03",
@@ -411,38 +455,6 @@
       "title": "Dynamic Subsidy Allocation with Budget-Feasible Stochastic Policies and Reliable Reinforcement Learning",
       "summary": "Online marketplaces increasingly rely on subsidy allocation as a key mechanism to regulate marketplace dynamics, stimulate participation, and improve service efficiency. In ride-hailing platforms, all",
       "url": "https://arxiv.org/abs/2612.03654v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "AutoCache: Agentic Search for LLM Prefix Cache Compression",
-      "summary": "Storing and reusing computed states allows LLM serving systems to avoid redundant prefill computation for shared prefixes, reducing time to first token. As context lengths and the number of reusable p",
-      "url": "https://arxiv.org/abs/2612.03651v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "PaRDi: Learning to Preserve and Revise with Discrete Diffusion",
-      "summary": "Existing discrete diffusion methods for image editing often encode the source as a reference sequence and generate a separate target from a fully masked canvas---a paradigm we call reference-based reg",
-      "url": "https://arxiv.org/abs/2612.03638v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Learning the Myopic Policy in Restless Bandits with Unknown Markovian Dynamics",
-      "summary": "We study the restless multi-armed bandit (RMAB) problem, where at each time a player chooses one of K arms, observes its state, and receives a reward, while all arms evolve according to unknown Markov",
-      "url": "https://arxiv.org/abs/2612.03635v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours",
-      "summary": "As commercial lunar deliveries increase opportunities for missions to the Moon, expectations are growing for low-cost missions that exploit solar-perturbed lunar flybys. A tour of such flybys chains M",
-      "url": "https://arxiv.org/abs/2612.03631v1",
       "tags": [],
       "source": "arXiv"
     }
