@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:30:43.765Z",
+  "updatedAt": "2026-12-06T09:28:16.766Z",
   "items": [
     {
       "date": "2026-12-06",
@@ -10,7 +10,18 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 177
+      "score": 315
+    },
+    {
+      "date": "2026-12-06",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "summary": "via microsoft.ai",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 209
     },
     {
       "date": "2026-12-05",
@@ -21,7 +32,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 983
+      "score": 1093
     },
     {
       "date": "2026-12-05",
@@ -32,7 +43,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 355
+      "score": 412
     },
     {
       "date": "2026-12-05",
@@ -43,7 +54,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 93
+      "score": 188
     },
     {
       "date": "2026-12-03",
@@ -449,14 +460,6 @@
       ],
       "source": "HN",
       "score": 159
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Dynamic Subsidy Allocation with Budget-Feasible Stochastic Policies and Reliable Reinforcement Learning",
-      "summary": "Online marketplaces increasingly rely on subsidy allocation as a key mechanism to regulate marketplace dynamics, stimulate participation, and improve service efficiency. In ride-hailing platforms, all",
-      "url": "https://arxiv.org/abs/2612.03654v1",
-      "tags": [],
-      "source": "arXiv"
     }
   ]
 }
