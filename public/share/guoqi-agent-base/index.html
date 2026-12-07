@@ -1,0 +1,1045 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>万媒 · AI 时代的国企办公 Agent 底座</title>
+<link rel="stylesheet" href="assets/fonts/step-fonts.css">
+<style>
+:root{
+  --paper:#ffffff; --wash:#eaf6fd; --tint:#f7f8f9;
+  --ink:#1a1a1a; --ink2:#3d4a5c; --muted:#5a5a5a; --faint:#9a9a9a;
+  --line:#e2e2e0; --line2:#cfcfcb;
+  --accent:#00a9ff; --accent-ink:#0086e0; --accent-wash:#eaf6fd;
+  --serif:"Step Serif",Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  --sans:"Step Sans",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:"Step Mono","Step Sans",SFMono-Regular,Consolas,monospace;
+  --slide-w:1440px; --slide-h:810px; --pad:90px; --nav-h:64px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#e9e9e6;font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5}
+.deck{display:flex;flex-direction:column;align-items:center;gap:28px;padding:28px 0}
+.slide{position:relative;width:var(--slide-w);height:var(--slide-h);background:var(--paper);
+ padding:0 var(--pad);display:flex;flex-direction:column;overflow:hidden;flex:none;
+ box-shadow:0 10px 34px rgba(0,0,0,.12)}
+.deckgrid{position:absolute;inset:0;pointer-events:none;z-index:0;
+ background-image:radial-gradient(circle at 1px 1px,rgba(26,26,26,.045) 1px,transparent 0);
+ background-size:26px 26px;mask-image:linear-gradient(to bottom right,#000,transparent 72%)}
+.nav{height:var(--nav-h);display:grid;grid-template-columns:1fr auto;align-items:center;
+ flex:0 0 var(--nav-h);position:relative;z-index:3}
+.nav .topic{justify-self:start;font-family:var(--mono);font-size:11px;letter-spacing:.22em;
+ color:var(--accent-ink);text-transform:uppercase;white-space:nowrap}
+.nav .logo{justify-self:end;display:block;height:26px;width:auto}
+.foot{position:absolute;left:var(--pad);right:var(--pad);bottom:24px;display:flex;
+ justify-content:space-between;font-family:var(--mono);font-size:12px;color:var(--faint);z-index:3}
+.body{position:relative;z-index:2;flex:1;min-height:0;display:flex;flex-direction:column;
+ justify-content:flex-start;padding-bottom:134px}
+h2.t{font-family:var(--serif);font-size:52px;font-weight:700;letter-spacing:-.02em;line-height:1.2;
+ margin-bottom:20px}
+.lede{font-size:22px;color:var(--ink2);line-height:1.5;max-width:1240px;min-height:66px}
+.content{margin-top:22px;width:1156px;height:400px;zoom:1.09;flex:0 0 auto}
+.take{position:absolute;left:var(--pad);right:var(--pad);bottom:64px;height:50px;z-index:3;
+ display:flex;align-items:center;gap:12px;background:var(--accent-wash);border:1px solid #d6ecfa;
+ border-radius:10px;padding:0 20px;font-size:15.5px;line-height:1.4}
+.take b{color:var(--accent-ink);font-weight:700;flex:none}
+.card{background:#F7FBFE;border:1px solid #DCEBF7;border-radius:10px}
+.card.w{background:#fff}
+.card.wash{background:#EAF6FD;border-color:#D6ECFA}
+.k{font-size:11px;letter-spacing:.14em;color:#00A9FF;font-weight:700}
+.mut{color:#656565}
+.faint{color:#9A9A9A}
+.deep{color:#0086E0}
+.blue{color:#00A9FF}
+.chip{display:inline-flex;align-items:center;background:#fff;border:1px solid #D6ECFA;border-radius:999px;
+ padding:3px 10px;font-size:11.5px;color:#0086E0;margin:0 6px 6px 0;white-space:nowrap}
+.num{font-weight:700;letter-spacing:-.02em;line-height:1}
+.ic{width:26px;height:26px;border-radius:7px;background:#EAF6FD;border:1px solid #D6ECFA;
+ display:inline-flex;align-items:center;justify-content:center;flex:none}
+.ic svg{display:block}
+.ic.sm{width:22px;height:22px;border-radius:6px}
+.ic.red{background:#FDF3F2;border-color:#F0D9D9}
+.unit{font-size:13px;color:#656565;font-weight:400}
+svg{display:block}
+
+/* ── 封面 ── */
+.cover{padding:0;position:relative;overflow:hidden}
+.cover .nav{display:grid;grid-template-columns:1fr auto;align-items:center;height:var(--nav-h);
+ padding:0 var(--pad);flex:0 0 var(--nav-h);position:relative;z-index:3}
+.cover .nav .logo{justify-self:start;display:block;height:32px;width:auto}
+.cover-body{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;
+ justify-content:center;padding:0 var(--pad) 130px}
+.cover-body h1{font-family:var(--serif);font-size:64px;font-weight:700;letter-spacing:-.02em;
+ line-height:1.18;max-width:800px;color:var(--ink)}
+.cover-body .rule{height:1px;background:var(--line);border:0;margin:30px 0 20px;max-width:600px}
+.cover-body .sub2{font-size:19px;color:var(--ink);line-height:1.7}
+.cover-body .by2{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--accent-ink);
+ margin-top:22px}
+.cover .deco{position:absolute;z-index:1;right:56px;top:132px;width:400px;height:400px;
+ border-radius:50%;border:1px solid var(--line2)}
+.cover .deco .orb{position:absolute;left:50%;top:-5px;width:10px;height:10px;margin-left:-5px;
+ border-radius:50%;background:var(--accent)}
+.cover-art{position:absolute;z-index:2;right:0;top:62px;width:470px;height:588px;pointer-events:none}
+.art-box{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.art-box img{max-width:100%;max-height:100%;display:block}
+.art-corner{position:absolute;width:5px;height:5px;background:var(--ink);z-index:2}
+.art-corner.tl{left:0;top:0}.art-corner.tr{right:0;top:0}
+.art-corner.bl{left:0;bottom:0}.art-corner.br{right:0;bottom:0}
+.art-rule{position:absolute;background:rgba(0,169,255,.5)}
+.art-rule.h{left:-96px;right:0;top:112px;height:1px}
+.art-rule.v{top:-40px;bottom:150px;left:64px;width:1px;background:var(--line2)}
+
+/* ── 通用两栏 ── */
+.g2{display:grid;height:100%}
+.shot{display:flex;flex-direction:column;gap:8px}
+.shot img{width:100%;border:1px solid #DCEBF7;border-radius:10px;display:block}
+.shot-cap{font-size:11px;line-height:1.6;color:#656565}
+
+/* ── P2 市场 ── */
+.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stat{padding:16px 18px;display:flex;flex-direction:column;gap:6px;position:relative}
+.stat .ic{position:absolute;right:14px;top:14px}
+.st-c{font-size:13px;line-height:1.5;color:#1A1A1A;margin-top:4px}
+.st-s{font-size:11px;color:#9A9A9A}
+.note{padding:16px 20px;flex:1}
+.note .k{display:block;margin-bottom:8px}
+.note p{font-size:13.5px;line-height:1.75;color:#3a3a3a}
+.note strong{color:#0086E0}
+.note p+p{margin-top:10px}
+.note-ft{margin-top:14px;padding-top:12px;border-top:1px dashed #D6ECFA;font-size:12.5px;
+ line-height:1.65;color:#0086E0;font-weight:700}
+.bar-wrap{margin:16px 0 14px;display:flex;flex-direction:column;gap:12px}
+.bar-row{display:flex;align-items:center;gap:10px}
+.bar-lb{width:52px;font-size:12.5px;color:#3a3a3a;flex:none}
+.bar-track{flex:1;height:26px;background:#EAF6FD;border-radius:4px;overflow:hidden}
+.bar-fill{height:100%;background:linear-gradient(90deg,#00A9FF,#0086E0);border-radius:4px}
+.bar-fill.b2{background:linear-gradient(90deg,#7CCBFA,#4AA9E8)}
+.bar-v{width:86px;font-size:13px;font-weight:700;text-align:right;flex:none}
+.bar-note{font-size:11.5px;line-height:1.7;color:#656565;padding:12px 14px;background:#fff;
+ border:1px solid #DCEBF7;border-radius:8px}
+.bar-note strong{color:#0086E0}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.duo-c{background:#fff;border:1px solid #DCEBF7;border-radius:8px;padding:10px 14px;
+ display:flex;flex-direction:column;gap:3px}
+.duo-c b{font-size:14px;color:#0086E0}
+.duo-c span{font-size:11.5px;color:#656565}
+.src{margin-top:auto;font-size:10px;color:#9A9A9A;padding-top:10px}
+
+/* ── P3 三条路线 ── */
+.colwrap{height:100%;display:flex;flex-direction:column}
+.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;flex:1;min-height:0}
+.rt{padding:16px 18px;display:flex;flex-direction:column}
+.rt-hd{display:flex;align-items:center;gap:9px;margin-bottom:8px}
+.rt-n{font-size:13px;font-weight:700;color:#00A9FF}
+.rt-hd b{font-size:17px}
+.rt-tag{font-size:11.5px;color:#0086E0;background:#EAF6FD;border:1px solid #D6ECFA;
+ border-radius:5px;padding:4px 8px;align-self:flex-start;margin-bottom:12px}
+.rt-flow{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-bottom:12px}
+.rt-flow span{font-size:11px;background:#fff;border:1px solid #DCEBF7;border-radius:4px;padding:3px 7px;color:#3a3a3a}
+.rt-flow i{font-style:normal;color:#00A9FF;font-size:11px}
+.rt p{font-size:12.5px;line-height:1.75;color:#3a3a3a}
+.rt p strong{color:#0086E0}
+.rt-ft{margin-top:auto;font-size:11.5px;color:#0086E0;font-weight:700;padding-top:10px;
+ border-top:1px dashed #D6ECFA}
+.turn{margin-top:16px;flex:0 0 96px;background:#EAF6FD;border:1px solid #D6ECFA;border-radius:10px;
+ padding:12px 20px;display:flex;flex-direction:column;justify-content:center;gap:5px}
+.turn-k{font-size:11px;letter-spacing:.14em;color:#00A9FF;font-weight:700}
+.turn-t{font-size:13.5px;line-height:1.6;color:#1A1A1A}
+.turn-t strong{color:#0086E0}
+.turn-q{font-size:13px;line-height:1.6;color:#0086E0;font-weight:700}
+
+/* ── P4 四个前提 ── */
+.premise{height:100%;display:grid;grid-template-columns:1fr 352px;gap:20px}
+.pm-main{display:flex;flex-direction:column;min-height:0}
+.pm-head{display:grid;grid-template-columns:260px 40px 1fr;align-items:end;margin-bottom:10px}
+.pm-h1{grid-column:1;font-size:11.5px;letter-spacing:.06em;color:#9A9A9A;font-weight:700}
+.pm-h2{grid-column:3;font-size:11.5px;letter-spacing:.06em;color:#0086E0;font-weight:700}
+.pm-rows{flex:1;display:flex;flex-direction:column;gap:10px}
+.pm-row{display:grid;grid-template-columns:260px 40px 1fr;align-items:stretch;flex:1}
+.pm-a{background:#F2F3F5;border:1px solid #E4E6EA;border-radius:10px;padding:0 14px;
+ display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:#5a5a5a}
+.pm-a svg{flex:none}
+.pm-i{font-size:11px;color:#9A9A9A;font-weight:700;flex:none}
+.pm-arrow{display:flex;align-items:center;justify-content:center;font-size:18px;color:#00A9FF;font-weight:700}
+.pm-b{background:#F7FBFE;border:1px solid #DCEBF7;border-radius:10px;padding:10px 16px;
+ display:flex;flex-direction:column;justify-content:center;gap:3px}
+.pm-b b{font-size:15px;color:#0086E0}
+.pm-b{font-size:12px;line-height:1.55;color:#3a3a3a}
+.pm-side{display:flex;flex-direction:column;gap:9px}
+.pm-side img{width:100%;border:1px solid #DCEBF7;border-radius:10px;display:block}
+.pm-cap{font-size:11px;line-height:1.65;color:#656565}
+.pm-cap b{color:#0086E0}
+.pm-note{background:#EAF6FD;border:1px solid #D6ECFA;border-radius:10px;padding:10px 14px;
+ font-size:11.5px;line-height:1.6;color:#0086E0;font-weight:700}
+
+/* ── P5 三个断点 ── */
+.chain{height:100%;display:flex;flex-direction:column;gap:16px}
+.ch-flow{display:flex;align-items:center;justify-content:space-between;background:#F2F3F5;
+ border:1px solid #E4E6EA;border-radius:10px;padding:14px 22px}
+.ch-n{font-size:14px;font-weight:700;color:#5a5a5a}
+.ch-flow i{font-style:normal;color:#9A9A9A;font-size:16px}
+.ch-x{display:flex;align-items:center;gap:5px;font-size:11px;color:#C8322B;font-weight:700}
+.ch-breaks{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.brk{padding:16px 18px;display:flex;flex-direction:column;border-color:#F0D9D9;background:#FDF8F8}
+.brk-x{font-size:11px;letter-spacing:.12em;color:#C8322B;font-weight:700;margin-bottom:6px}
+.brk-hd{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.brk b{font-size:18px;margin-bottom:10px}
+.brk p{font-size:12.5px;line-height:1.75;color:#3a3a3a}
+.brk ul{list-style:none;margin-top:10px;display:flex;flex-direction:column;gap:6px}
+.brk li{font-size:12px;line-height:1.6;color:#5a5a5a;padding-left:13px;position:relative}
+.brk li:before{content:"";position:absolute;left:0;top:7px;width:5px;height:5px;border-radius:50%;background:#E0A9A4}
+.brk-q{margin-top:12px;padding:9px 12px;background:#fff;border:1px solid #F0D9D9;
+ border-left:3px solid #E0A9A4;border-radius:6px;font-size:11.5px;line-height:1.6;color:#8a3a35}
+.brk-ft{margin-top:auto;font-size:12px;color:#C8322B;font-weight:700;padding-top:10px;
+ border-top:1px dashed #F0D9D9}
+
+/* ── P6 公式 ── */
+.formula{height:100%;display:flex;flex-direction:column;gap:18px}
+.fm-row{display:flex;align-items:stretch;gap:12px;height:196px}
+.fm-box{flex:1;background:#F7FBFE;border:1px solid #DCEBF7;border-radius:10px;padding:16px 18px;
+ display:flex;flex-direction:column}
+.fm-box.zero{background:#FDF8F8;border-color:#F0D9D9}
+.fm-k{font-size:19px;font-weight:700;margin-bottom:6px}
+.fm-s{font-size:11.5px;color:#656565;line-height:1.5}
+.fm-score{margin-top:auto;font-size:46px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.fm-score span{font-size:14px;font-weight:400;color:#656565;margin-left:3px}
+.fm-score.good{color:#0086E0}
+.fm-score.bad{color:#C8322B}
+.fm-bar{height:6px;background:#E8EEF4;border-radius:3px;margin-top:10px;overflow:hidden}
+.fm-bar i{display:block;height:100%;background:linear-gradient(90deg,#00A9FF,#0086E0);border-radius:3px}
+.fm-box.zero .fm-bar i{background:#C8322B}
+.fm-op{display:flex;align-items:center;font-size:30px;color:#00A9FF;font-weight:700;flex:none}
+.fm-res{width:150px;flex:none;background:#0086E0;border-radius:10px;display:flex;
+ flex-direction:column;align-items:center;justify-content:center;color:#fff}
+.fm-rn{font-size:64px;font-weight:700;line-height:1}
+.fm-rl{font-size:13px;margin-top:8px;opacity:.92}
+.fm-notes{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fm-n{padding:14px 18px;display:flex;flex-direction:column;gap:6px}
+.fm-n b{font-size:14.5px}
+.fm-n p{font-size:12px;line-height:1.7;color:#656565}
+.fm-n em{font-style:normal;margin-top:auto;padding-top:10px;border-top:1px dashed #D6ECFA;
+ font-size:12px;line-height:1.55;color:#0086E0;font-weight:700}
+.fm-n.hi{background:#EAF6FD;border-color:#D6ECFA}
+.fm-n.hi b{color:#0086E0}
+
+/* ── P7 架构 ── */
+/* ── P6 三层底座（解决方案式分层构图） ── */
+.sol{height:100%;display:flex;flex-direction:column;gap:3px}
+.band{flex:none;background:#F2F9FE;border:1px solid #D6ECFA;border-radius:10px;padding:7px 14px;
+ display:flex;flex-direction:column;justify-content:center;gap:5px;overflow:hidden}
+.band.b1{height:64px;display:grid;grid-template-columns:292px 1fr 292px;gap:16px;align-items:center}
+.band.b2{height:69px}
+.band.b3{height:116px}
+.band.b4{height:70px;display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:center}
+.arw{flex:none;height:7px;display:flex;align-items:center;justify-content:center;
+ font-size:9px;line-height:1;color:#0086E0}
+/* b1 入口层 */
+.b1-id{display:flex;align-items:center;gap:11px}
+.b1-av{width:40px;height:40px;border-radius:10px;background:#fff;border:1px solid #D6ECFA;
+ display:flex;align-items:center;justify-content:center;flex:none}
+.b1-av img{width:29px;height:auto;display:block}
+.b1-id b{font-size:15.5px;display:block;line-height:1.3}
+.b1-id p{font-size:10px;line-height:1.4;color:#656565;margin-top:1px}
+.b1-tabs{display:flex;gap:7px;justify-content:center}
+.tab{font-size:11.5px;background:#fff;border:1px solid #00A9FF;border-radius:999px;padding:4px 13px;color:#0086E0}
+.tab.on{background:#0086E0;color:#fff;border-color:#0086E0}
+.b1-io{display:flex;flex-direction:column;gap:5px}
+.b1-io div{display:flex;align-items:flex-start;gap:7px}
+.b1-io i{font-style:normal;font-size:10px;background:#fff;border:1px solid #D6ECFA;border-radius:4px;
+ padding:1px 6px;color:#0086E0;flex:none;margin-top:1px}
+.b1-io span{font-size:11px;line-height:1.45;color:#3a3a3a}
+/* b2 中台层 */
+.b-hd{display:flex;align-items:baseline;gap:9px}
+.b-hd b{font-size:14.5px}
+.b-hd span{font-size:11px;color:#9A9A9A}
+.b-cards{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
+.bc{background:#fff;border:1px solid #DCEBF7;border-radius:7px;padding:3px 4px;text-align:center}
+.bc b{display:block;font-size:11px;color:#1a1a1a;line-height:1.2}
+.bc span{display:block;font-size:8.5px;color:#9A9A9A;margin-top:1px;line-height:1.2}
+.bc.hi{border-color:#00A9FF}
+.bc.hi b{color:#0086E0}
+/* b3 底座层 */
+.b3-two{display:grid;grid-template-columns:1fr 24px 1fr;gap:6px;align-items:stretch}
+.xn{display:flex;align-items:center;justify-content:center;font-size:16px;color:#00A9FF;font-weight:700}
+.pn{background:#fff;border:1px solid #DCEBF7;border-radius:8px;padding:5px 12px;
+ display:flex;flex-direction:column;justify-content:center;gap:2px;overflow:hidden}
+.pn-hd{display:flex;align-items:center;gap:8px;height:20px}
+.pn-hd b{font-size:12px;line-height:1.4}
+.pn-hd span{margin-left:auto;font-size:9.5px;color:#9A9A9A;line-height:1.4}
+.pn-rule{height:1px;background:#E4EDF5;margin:1px 0}
+.pn-rows{display:flex;flex-direction:column;gap:1px}
+.pr{display:grid;grid-template-columns:88px 1fr;gap:8px;align-items:center;height:17px;overflow:hidden}
+.pr b{font-size:11px;line-height:1.4;color:#0086E0;font-weight:700;white-space:nowrap}
+.pr span{font-size:10.5px;color:#3a3a3a;line-height:1.4}
+/* b4 共享底座 */
+.b4-lb{writing-mode:vertical-rl;font-size:11px;font-weight:700;color:#1a1a1a;letter-spacing:.08em;
+ text-align:center;line-height:1.15}
+.b4-cards{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.b4c{background:#fff;border:1px solid #DCEBF7;border-radius:7px;padding:3px 6px;text-align:center}
+.b4c b{display:block;font-size:11px;color:#1a1a1a;line-height:1.2}
+.b4c em{font-style:normal;display:inline-block;font-size:9px;color:#0086E0;background:#EAF6FD;
+ border-radius:3px;padding:0 5px;margin:1px 0}
+.b4c span{display:block;font-size:8.5px;color:#9A9A9A;line-height:1.2}
+/* 底部 */
+.chips{flex:none;display:flex;gap:7px;justify-content:center}
+.chips span{font-size:10.5px;background:#EAF6FD;border:1px solid #D6ECFA;border-radius:999px;
+ padding:2px 11px;color:#0086E0}
+.ft{flex:none;font-size:12px;color:#3a3a3a;text-align:center;line-height:1.4}
+.ft b{color:#0086E0}
+
+/* ── P8 数据方案 ── */
+.dlist{display:flex;flex-direction:column;gap:12px}
+.dlist{display:flex;flex-direction:column;gap:10px}
+.dl{padding:10px 16px;display:flex;flex-direction:column;gap:3px;flex:1;justify-content:center}
+.dl-k{font-size:10.5px;letter-spacing:.12em;color:#00A9FF;font-weight:700}
+.dl-hd{display:flex;align-items:center;gap:8px}
+.dl b{font-size:14.5px}
+.dl p{font-size:11.5px;line-height:1.55;color:#656565}
+
+.ic{width:26px;height:26px;border-radius:7px;background:#EAF6FD;border:1px solid #D6ECFA;
+ display:inline-flex;align-items:center;justify-content:center;flex:none}
+.ic svg{display:block}
+.ic.sm{width:22px;height:22px;border-radius:6px}
+.ic.red{background:#FDF3F2;border-color:#F0D9D9}
+/* ── P9 安全方案 ── */
+.sec{height:100%;display:grid;grid-template-columns:1fr 340px;gap:20px}
+.sec-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:14px}
+.sg{background:#F7FBFE;border:1px solid #DCEBF7;border-radius:10px;padding:14px 16px;
+ display:flex;flex-direction:column;gap:5px}
+.sg-i{width:22px;height:22px;border-radius:6px;background:#fff;border:1px solid #D6ECFA;
+ display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:700;color:#0086E0;flex:none}
+.sg-hd{display:flex;align-items:center;gap:7px}
+.sg b{font-size:15px;margin-top:2px}
+.sg p{font-size:11.5px;line-height:1.65;color:#656565}
+.sg-x{margin-top:auto;padding-top:8px;border-top:1px dashed #E4EDF5;font-size:11px;
+ line-height:1.55;color:#0086E0}
+.sec-r{display:flex;flex-direction:column;gap:12px}
+.def{background:#fff;border:1px solid #DCEBF7;border-radius:10px;padding:14px 16px;flex:1;
+ display:flex;flex-direction:column}
+.def-k{font-size:11px;letter-spacing:.12em;color:#00A9FF;font-weight:700;margin-bottom:10px}
+.def-l{display:flex;align-items:flex-start;gap:10px;padding:9px 0;border-bottom:1px dashed #E4EDF5}
+.def-l:last-child{border-bottom:none}
+.def-n{font-size:11px;font-weight:700;color:#fff;background:#0086E0;border-radius:4px;
+ padding:2px 6px;flex:none;margin-top:1px}
+.def-l b{font-size:13px;display:block}
+.def-l span{font-size:11.5px;color:#656565;line-height:1.55}
+.def-note{margin-top:auto;font-size:12px;line-height:1.7;color:#0086E0;background:#EAF6FD;
+ border:1px solid #D6ECFA;border-radius:8px;padding:10px 14px;font-weight:700}
+
+/* ── P10 算力与国产化 ── */
+.deploy{height:100%;display:flex;flex-direction:column;gap:14px}
+.dp-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;flex:1}
+.dp{background:#F7FBFE;border:1px solid #DCEBF7;border-radius:10px;padding:16px 18px;
+ display:flex;flex-direction:column}
+.dp.best{background:#EAF6FD;border-color:#D6ECFA}
+.dp-hd{display:flex;align-items:center;gap:9px;margin-bottom:8px}
+.dp-n{font-size:11px;font-weight:700;color:#00A9FF}
+.dp-hd b{font-size:18px}
+.dp-when{font-size:11.5px;color:#0086E0;background:#fff;border:1px solid #D6ECFA;
+ border-radius:5px;padding:4px 8px;align-self:flex-start;margin-bottom:12px}
+.dp ul{list-style:none;display:flex;flex-direction:column;gap:7px}
+.dp li{font-size:12.5px;line-height:1.6;color:#3a3a3a;padding-left:14px;position:relative}
+.dp li:before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:#00A9FF}
+.dp-ft{margin-top:auto;padding-top:10px;border-top:1px dashed #D6ECFA;font-size:11.5px;
+ color:#0086E0;font-weight:700}
+.xin{background:#fff;border:1px solid #DCEBF7;border-radius:10px;padding:12px 18px;
+ display:flex;align-items:center;gap:16px}
+.xin-k{font-size:11px;letter-spacing:.12em;color:#00A9FF;font-weight:700;flex:none}
+.xin-items{display:flex;gap:10px;flex:1;flex-wrap:wrap}
+.xin-i{font-size:12px;color:#3a3a3a;background:#F7FBFE;border:1px solid #DCEBF7;
+ border-radius:5px;padding:5px 12px}
+
+/* ── P11 企业上下文 ── */
+.ctx{height:100%;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cx{background:#F7FBFE;border:1px solid #DCEBF7;border-radius:10px;padding:16px 18px;
+ display:flex;flex-direction:column}
+.cx-n{font-size:11px;font-weight:700;color:#00A9FF;letter-spacing:.1em}
+.cx-hd{display:flex;align-items:center;gap:8px}
+.cx b{font-size:19px;margin:6px 0 10px}
+.cx-sub{font-size:11.5px;color:#0086E0;background:#fff;border:1px solid #D6ECFA;
+ border-radius:5px;padding:5px 8px;margin-bottom:12px;line-height:1.5}
+.cx ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.cx li{font-size:12.5px;line-height:1.6;color:#3a3a3a;padding-left:13px;position:relative}
+.cx li:before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:#00A9FF}
+.cx-ft{margin-top:auto;padding-top:12px;border-top:1px dashed #D6ECFA;font-size:11.5px;
+ line-height:1.6;color:#656565}
+
+/* ── P12–14 三类智能 ── */
+.intel{height:100%;display:grid;grid-template-columns:1fr 372px;gap:18px}
+.in-l{display:flex;flex-direction:column;gap:12px}
+.in-k{font-size:11px;letter-spacing:.12em;color:#00A9FF;font-weight:700}
+.in-scenes{display:grid;grid-template-columns:1fr 1fr;gap:12px;flex:1}
+.sc{background:#F7FBFE;border:1px solid #DCEBF7;border-radius:10px;padding:12px 14px;
+ display:flex;flex-direction:column;gap:4px}
+.sc b{font-size:15px}
+.sc-hd{display:flex;align-items:center;gap:8px}
+.sc p{font-size:11px;line-height:1.55;color:#656565}
+.sc ul{list-style:none;display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.sc li{font-size:11px;line-height:1.5;color:#3a3a3a;padding-left:12px;position:relative}
+.sc li:before{content:"";position:absolute;left:0;top:7px;width:4px;height:4px;border-radius:50%;background:#00A9FF}
+.sc-t{margin-top:auto;font-size:10.5px;color:#0086E0;font-weight:700;padding-top:6px;
+ border-top:1px dashed #D6ECFA}
+.in-r{display:flex;flex-direction:column;gap:10px}
+.in-box{background:#fff;border:1px solid #DCEBF7;border-radius:10px;padding:12px 15px}
+.in-box.wash{background:#EAF6FD;border-color:#D6ECFA}
+.in-box .in-k{display:block;margin-bottom:8px}
+.in-box ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+.in-box li{font-size:12px;line-height:1.55;color:#3a3a3a;padding-left:12px;position:relative}
+.in-box li:before{content:"";position:absolute;left:0;top:7px;width:4px;height:4px;border-radius:50%;background:#00A9FF}
+.in-box.bd{border-color:#F0D9D9;background:#FDF8F8}
+.in-box.bd .in-k{color:#C8322B}
+.in-box.bd li:before{background:#C8322B}
+.in-box.bd li{color:#8a3a35}
+
+/* ── P15 能力证据 ── */
+.proof{height:100%;display:grid;grid-template-columns:560px 1fr;gap:20px}
+.pr-l{display:flex;flex-direction:column;gap:8px}
+.pr-l img{width:100%;border:1px solid #DCEBF7;border-radius:10px;display:block}
+.pr-cap{font-size:11px;line-height:1.6;color:#656565}
+.pr-r{display:flex;flex-direction:column;gap:10px}
+.pr-nums{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.pnum{background:#F7FBFE;border:1px solid #DCEBF7;border-radius:10px;padding:10px 12px;
+ display:flex;flex-direction:column;gap:2px}
+.pnum b{font-size:22px;font-weight:700;color:#0086E0;line-height:1.1}
+.pnum span{font-size:11px;color:#656565}
+.pr-list{background:#fff;border:1px solid #DCEBF7;border-radius:10px;padding:12px 15px;flex:1}
+.pr-list .in-k{display:block;margin-bottom:8px}
+.pr-list ul{list-style:none;display:flex;flex-direction:column;gap:7px}
+.pr-list li{font-size:12px;line-height:1.55;color:#3a3a3a;padding-left:12px;position:relative}
+.pr-list li:before{content:"";position:absolute;left:0;top:7px;width:4px;height:4px;border-radius:50%;background:#00A9FF}
+.pr-list li b{color:#0086E0}
+
+/* ── P16 落地路径 ── */
+.path{height:100%;display:flex;flex-direction:column;gap:16px}
+.pt-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;height:200px}
+.pt{background:#F7FBFE;border:1px solid #DCEBF7;border-radius:10px;padding:14px 16px;
+ display:flex;flex-direction:column;position:relative}
+.pt-n{font-size:11px;font-weight:700;color:#00A9FF;letter-spacing:.1em}
+.pt-hd{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.pt b{font-size:17px;margin:5px 0 8px}
+.pt p{font-size:11.5px;line-height:1.65;color:#656565}
+.pt-ft{margin-top:auto;font-size:11px;color:#0086E0;font-weight:700}
+.ask{background:#EAF6FD;border:1px solid #D6ECFA;border-radius:10px;padding:14px 20px;flex:1;
+ display:flex;flex-direction:column;gap:12px}
+.ask-row{display:flex;gap:20px;align-items:flex-start}
+.ask-k{flex:none;width:186px}
+.ask-k b{font-size:15.5px;display:block;line-height:1.4}
+.ask-k span{font-size:11.5px;color:#656565;line-height:1.6;display:block;margin-top:4px}
+.ask-qs{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;flex:1}
+.aq{background:#fff;border:1px solid #D6ECFA;border-radius:8px;padding:10px 12px;
+ display:flex;flex-direction:column;gap:4px}
+.aq i{font-style:normal;font-size:11px;font-weight:700;color:#00A9FF}
+.aq b{font-size:12.5px;line-height:1.5}
+.aq span{font-size:10.5px;color:#9A9A9A;line-height:1.5}
+.ask-ft{padding-top:10px;border-top:1px dashed #D6ECFA;font-size:12px;
+ line-height:1.6;color:#0086E0;font-weight:700}
+
+/* ── P17 结尾 ── */
+.end{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;
+ justify-content:center;padding:0 160px 70px;text-align:center}
+.end-q{font-family:var(--serif);font-size:48px;font-weight:700;line-height:1.4;letter-spacing:-.02em}
+.end-q em{font-style:normal;color:var(--accent-ink)}
+.end-line{margin-top:32px;width:64px;height:3px;background:var(--accent);border-radius:2px}
+.end-s{margin-top:30px;font-size:19px;line-height:1.8;color:var(--muted)}
+.end-tags{margin-top:32px;display:flex;gap:10px}
+.end-tags .chip{font-size:14px;padding:6px 16px;margin:0}
+</style></head><body>
+<div class="deck" id="stage">
+<div class="slide cover" id="s1">
+<div class="deco"><span class="orb"></span></div>
+<div class="cover-art">
+<div class="art-box">
+<img src="assets/hero-commind-tech.png" alt="传播大脑 · COMMIND TECHNOLOGY">
+<span class="art-rule h"></span>
+<span class="art-rule v"></span>
+<span class="art-corner tl"></span><span class="art-corner tr"></span>
+<span class="art-corner bl"></span><span class="art-corner br"></span>
+</div>
+</div>
+<div class="nav"><img class="logo" src="assets/logo.png" alt="传播大脑"><span></span></div>
+<div class="cover-body">
+<h1>万媒 · AI 时代的<br>国企办公 Agent 底座</h1>
+<hr class="rule">
+<div class="sub2">组织协同 + 智能体 + 企业上下文，装进企业自己的机房</div>
+<div class="by2">传播大脑科技（浙江）股份有限公司</div>
+</div>
+<div class="foot"><span>传播大脑</span><span>01 / 16</span></div>
+</div>
+<div class="slide" id="s2">
+<div class="deckgrid"></div>
+<div class="nav"><span class="topic">02 行业趋势 · THE MARKET</span><img class="logo" src="assets/logo.png" alt="传播大脑"></div>
+<div class="body">
+<h2 class="t">AI 办公已经爆发，但爆发在消费侧</h2>
+<div class="lede">2026 年 10 月，AI 效率办公赛道月活 1.93 亿，三个月增长 84.4%——“AI 能在办公里干活”这件事，市场已经不需要再解释。</div>
+<div class="content"><div class="g2" style="grid-template-columns:1fr 430px;gap:20px;height:100%">
+<div style="display:flex;flex-direction:column;gap:14px">
+<div class="statrow">
+<div class="card stat"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div class="num" style="font-size:44px">1.93<span class="unit"> 亿</span></div>
+<div class="st-c">AI 效率办公赛道月活跃用户</div><div class="st-s">2026 年 10 月</div></div>
+<div class="card stat"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></svg></span><div class="num deep" style="font-size:44px">+84.4<span class="unit">%</span></div>
+<div class="st-c">三个月增长</div><div class="st-s">7 月 → 10 月</div></div>
+<div class="card stat"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><div class="num" style="font-size:44px">1.11<span class="unit"> 亿</span></div>
+<div class="st-c">移动端月活，9 月首超 PC</div><div class="st-s">移动端 +151.1% · PC +53.7%</div></div>
+</div>
+<div class="card note">
+<div class="k">这组数字说明什么</div>
+<p>“AI 能在办公里干活”这件事，市场已经完成了用户教育。年初的通用 Agent 热潮并没有自动变成留存——
+单个通用 Agent 客户端月活长期停在 70 万量级，6 月还环比下降 8.3%。</p>
+<p>真正留住人的，是文档、表格、会议、审批这些<strong>每天都在发生的高频流程</strong>：业务资料与沟通记录天然提供了理解任务的上下文，
+所以 AI 有机会从“能力展示”变成“日常工具”。一个看起来什么都能做的 Agent，未必能让用户每天找到必须使用它的理由。</p>
+<div class="note-ft">大厂由此完成了两件事：把入口铺进工作流，把用户习惯养起来。</div>
+</div>
+</div>
+<div class="card" style="padding:16px 18px;display:flex;flex-direction:column">
+<div class="k">典型办公 Agent 多端协同月活</div>
+<div class="bar-wrap">
+<div class="bar-row"><div class="bar-lb">平台 A</div>
+<div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
+<div class="bar-v">4670.9 万</div></div>
+<div class="bar-row"><div class="bar-lb">平台 B</div>
+<div class="bar-track"><div class="bar-fill b2" style="width:78.5%"></div></div>
+<div class="bar-v">3666.5 万</div></div>
+</div>
+<div class="bar-note">统计口径已从“只看 PC 客户端”扩展为原生 App + 应用插件 + PC 网页端 + PC 客户端加总。
+衡量方式的变化背后是竞争逻辑的变化：<strong>决定规模的不只是多少人打开客户端，而是它能进入多少工作入口、承接多少实际任务。</strong></div>
+<div class="duo">
+<div class="duo-c"><b>双雄格局</b><span>前两名合计超 8300 万</span></div>
+<div class="duo-c"><b>共同选择</b><span>多端协同成为标配</span></div>
+</div>
+<div class="src">数据来源：QuestMobile《2026 中国办公 AI Agent 行业研究报告》</div>
+</div>
+</div></div>
+</div>
+<div class="take"><b>这组数字说明什么</b><span>大厂已经完成用户教育。接下来的问题不是“AI 能不能干活”，而是<strong>这套逻辑在国企还成立吗</strong>。</span></div>
+<div class="foot"><span>传播大脑</span><span>02 / 16</span></div>
+</div><div class="slide" id="s3">
+<div class="deckgrid"></div>
+<div class="nav"><span class="topic">03 行业趋势 · THREE ROUTES</span><img class="logo" src="assets/logo.png" alt="传播大脑"></div>
+<div class="body">
+<h2 class="t">三种路线，同一个终局</h2>
+<div class="lede">头部产品切入点各不相同，但指向同一件事：协同工具后退为上下文与权限基座，Agent 前出成为入口。</div>
+<div class="content"><div class="colwrap">
+<div class="routes">
+<div class="card rt">
+<div class="rt-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v2"/></svg></span><span class="rt-n">01</span><b>从组织流程切入</b></div>
+<div class="rt-tag">协同工具入口 + 桌面执行 + 云端长任务</div>
+<div class="rt-flow"><span>协同工具发起</span><i>→</i><span>桌面端处理本地文件</span><i>→</i><span>云端持续执行</span></div>
+<p>用户从协同工具入口发起任务，需要处理本地文件时调用桌面端，耗时较长的任务交给云端。
+核心优势是<strong>组织信息</strong>——通讯录、审批、文档、群聊记录不再只是存量信息，而是 Agent 进入实际业务的基础。</p>
+<div class="rt-ft">优势归结：组织流程 + 企业服务</div>
+</div>
+<div class="card rt">
+<div class="rt-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><span class="rt-n">02</span><b>从个人桌面切入</b></div>
+<div class="rt-tag">客户端任务编排 + 本地操作 + 社交关系链</div>
+<div class="rt-flow"><span>聊天中发起</span><i>→</i><span>桌面端执行</span><i>→</i><span>文件回传原会话</span></div>
+<p>较早在客户端发力，侧重任务编排、开发能力与本地操作，再借助社交关系链连接用户。
+核心是<strong>社交入口即任务入口</strong>——延续个人使用效率工具的习惯，同时借关系链拓展触达范围。</p>
+<div class="rt-ft">优势归结：关系链 + 工具生态</div>
+</div>
+<div class="card rt">
+<div class="rt-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></span><span class="rt-n">03</span><b>从协同套件切入</b></div>
+<div class="rt-tag">协同工具 + 桌面执行 + 模型能力合一</div>
+<div class="rt-flow"><span>套件内发起</span><i>→</i><span>桌面端执行</span><i>→</i><span>成果回到文档</span></div>
+<p>把分散的 Agent 能力收拢为统一办公入口，文档、表格、会议在同一套里。
+核心是<strong>上下文天然在场</strong>——任务发生时，业务资料与沟通记录已经在同一个空间里。</p>
+<div class="rt-ft">优势归结：套件一体 + 上下文在场</div>
+</div>
+</div>
+<div class="turn">
+<span class="turn-k">行业共识</span>
+<span class="turn-t">协同工具将后退为<strong>上下文与权限基座</strong>，Agent 前出成为表达目标、发起任务、验收结果的主要入口。</span>
+<span class="turn-q">这套逻辑在互联网公司成立——因为组织、数据、算力都在它自己手里。</span>
+</div>
+</div></div>
+</div>
+<div class="take"><b>前提</b><span>三条路线都默认了一件事——组织、数据、算力都在自己手里。<strong>国企恰恰这一条不成立。</strong></span></div>
+<div class="foot"><span>传播大脑</span><span>03 / 16</span></div>
+</div><div class="slide" id="s4">
+<div class="deckgrid"></div>
+<div class="nav"><span class="topic">04 行业趋势 · THE GAP</span><img class="logo" src="assets/logo.png" alt="传播大脑"></div>
+<div class="body">
+<h2 class="t">四个“默认前提”，国企一个都不成立</h2>
+<div class="lede">通用办公 Agent 的产品设计里，有四个从没说出口的假设。这四个假设，决定了它能不能在国企落地。</div>
+<div class="content"><div class="premise">
+<div class="pm-main">
+<div class="pm-head"><div class="pm-h1">通用办公 Agent 的默认前提</div>
+<div class="pm-h2">国企 / 事业单位的实际约束</div></div>
+<div class="pm-rows">
+<div class="pm-row"><div class="pm-a"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A9A9A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17a4 4 0 0 1 0-8 5.5 5.5 0 0 1 10.6 1.4A3.5 3.5 0 0 1 17 17z"/><path d="M12 12v6M9.5 14.5 12 12l2.5 2.5"/></svg><span class="pm-i">01</span>数据可以出域</div>
+<div class="pm-arrow">≠</div>
+<div class="pm-b"><b>核心数据不出内网</b>涉密题材、未公开材料、内部制度与业务数据不能上公网 SaaS；数据出域即失控。</div></div>
+<div class="pm-row"><div class="pm-a"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A9A9A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v4M15 3v4M7 7h10v4a5 5 0 0 1-10 0z"/><path d="M12 16v5"/></svg><span class="pm-i">02</span>模型用公有云 API</div>
+<div class="pm-arrow">≠</div>
+<div class="pm-b"><b>信创目录与国产化算力</b>芯片、服务器、操作系统、数据库需按目录适配；模型必须可替换，不能绑定单一厂商。</div></div>
+<div class="pm-row"><div class="pm-a"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A9A9A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="13" r="3.5"/><path d="M10.6 11 18 3.5M15 6.5l2.2 2.2"/></svg><span class="pm-i">03</span>权限靠平台账号体系</div>
+<div class="pm-arrow">≠</div>
+<div class="pm-b"><b>等保三级与审计留痕</b>敏感操作必须审批、关键动作必须留痕、责任必须可追溯到人。</div></div>
+<div class="pm-row"><div class="pm-a"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A9A9A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span class="pm-i">04</span>业务系统是“可选项”</div>
+<div class="pm-arrow">≠</div>
+<div class="pm-b"><b>存量系统是必答题</b>OA、ERP、档案、业务系统必须接得进；接不进去，Agent 就只是又一个对话框。</div></div>
+</div>
+</div>
+<div class="pm-side">
+<img src="assets/ui-connectors.png" alt="万媒业务连接：34 个连接器按账号授权接入">
+<div class="pm-cap">万媒 · 业务连接实拍：<b>34 个连接器按账号授权接入</b>，办公协作、笔记与知识等分类管理；同类服务可配置不同账号实例，适配不同业务身份与资料范围。</div>
+<div class="pm-note">接入方式决定数据边界——范围由接口与权限决定，不由模型决定。</div>
+</div>
+</div></div>
+</div>
+<div class="take"><b>结论</b><span>四个前提里只要有一个不成立，通用方案的能力就落不了地。<strong>而国企是四个都不成立。</strong></span></div>
+<div class="foot"><span>传播大脑</span><span>04 / 16</span></div>
+</div><div class="slide" id="s5">
+<div class="deckgrid"></div>
+<div class="nav"><span class="topic">05 行业趋势 · BROKEN LINK</span><img class="logo" src="assets/logo.png" alt="传播大脑"></div>
+<div class="body">
+<h2 class="t">结果就是：能聊，不能用</h2>
+<div class="lede">能力再强，跨不过这三道断点，AI 就只能停在“个人玩具”，进不了企业的责任链。</div>
+<div class="content"><div class="chain">
+<div class="ch-flow">
+<div class="ch-n">提出目标</div><i>→</i>
+<div class="ch-n">理解上下文</div><span class="ch-x"><span class="ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C8322B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg></span>断点一</span><i>→</i>
+<div class="ch-n">调用工具</div><span class="ch-x"><span class="ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C8322B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg></span>断点三</span><i>→</i>
+<div class="ch-n">产出成果</div><span class="ch-x"><span class="ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C8322B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg></span>断点二</span><i>→</i>
+<div class="ch-n">回到业务流程</div>
+</div>
+<div class="ch-breaks">
+<div class="card brk">
+<div class="brk-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C8322B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg></span><div class="brk-x">断点一</div></div>
+<b>拿不到企业上下文</b>
+<p>Agent 不知道你的制度、口径、历史材料与业务规则。</p>
+<ul><li>每次任务从零开始，要人反复交代背景</li>
+<li>给出的答案没有出处，只能自己逐条查证</li>
+<li>同一个问题换个人问，口径对不上</li></ul>
+<div class="brk-q">“每次都要把背景重新讲一遍，讲完它还是不知道我们单位的口径。”</div>
+<div class="brk-ft">后果：产出“像那么回事，却不敢用”</div>
+</div>
+<div class="card brk">
+<div class="brk-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C8322B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg></span><div class="brk-x">断点二</div></div>
+<b>接不进业务系统</b>
+<p>成果回不到流程里，AI 停在流程之外。</p>
+<ul><li>生成完还要人工复制、搬运、重新排版再提交</li>
+<li>多一个工具多一步操作，提效被切换成本抵消</li>
+<li>数据在两个系统之间来回倒，容易出错</li></ul>
+<div class="brk-q">“AI 写完了，我还得复制到系统里重新排一遍格式。”</div>
+<div class="brk-ft">后果：一线不愿用，投资沦为沉没资产</div>
+</div>
+<div class="card brk">
+<div class="brk-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C8322B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg></span><div class="brk-x">断点三</div></div>
+<b>管不住过程</b>
+<p>工具调用看不见、敏感操作无审批、过程无审计。</p>
+<ul><li>出了问题无法定位是哪一步、谁批准的</li>
+<li>审核只能压在末端，时效与安全相互挤压</li>
+<li>调用量与消耗算不清账，投入说不清产出</li></ul>
+<div class="brk-q">“出了事查不到是哪一步出的问题，谁批的也说不清。”</div>
+<div class="brk-ft">后果：责任无法落地，管理层不敢放量</div>
+</div>
+</div>
+</div></div>
+</div>
+<div class="take"><b>三个断点</b><span>三个断点指向同一件事——<strong>AI 的产出进不了企业的责任链</strong>，所以不敢用、不能用。</span></div>
+<div class="foot"><span>传播大脑</span><span>05 / 16</span></div>
+</div><div class="slide" id="s6">
+<div class="deckgrid"></div>
+<div class="nav"><span class="topic">06 我们的打法 · THE BASE</span><img class="logo" src="assets/logo.png" alt="传播大脑"></div>
+<div class="body">
+<h2 class="t">万媒的答案：三层底座</h2>
+<div class="lede">不是接一个通用模型再包一层界面，而是把算力与安全、能力与治理、入口与场景三层一起做厚。</div>
+<div class="content"><div class="sol">
+<div class="band b1">
+<div class="b1-id">
+<span class="b1-av"><img src="assets/lingsi-owl.png" alt="灵思"></span>
+<div><b>入口层 · 场景与协同</b><p>一个入口接住任务：员工在熟悉的界面里发起，不必为用 AI 再开一个系统。</p></div>
+</div>
+<div class="b1-tabs"><span class="tab on">IM 对话</span><span class="tab">桌面端</span><span class="tab">移动端</span><span class="tab">业务系统内嵌</span></div>
+<div class="b1-io">
+<div><i>入口</i><span>在协同工具与业务系统里直接发起任务</span></div>
+<div><i>交付</i><span>服务智能 / 业务智能 / 管理智能</span></div>
+</div>
+</div>
+<div class="arw">▼</div>
+<div class="band b2">
+<div class="b-hd"><b>中台层 · 能力与治理</b><span>把「这家单位怎么干」写成资产 · 能力按任务组合，规则与资产按机构配置</span></div>
+<div class="b-cards">
+<div class="bc"><b>工作助理</b><span>按岗位组织</span></div>
+<div class="bc"><b>专业技能</b><span>方法可复用</span></div>
+<div class="bc"><b>业务连接</b><span>授权接入</span></div>
+<div class="bc"><b>知识库</b><span>分层 · 带来源</span></div>
+<div class="bc"><b>记忆</b><span>跨任务延续</span></div>
+<div class="bc"><b>定时任务</b><span>按计划执行</span></div>
+<div class="bc hi"><b>工具审批</b><span>执行前确认</span></div>
+<div class="bc hi"><b>审计记录</b><span>全程留痕</span></div>
+</div>
+</div>
+<div class="arw">▼</div>
+<div class="band b3">
+<div class="b3-two">
+<div class="pn">
+<div class="pn-hd"><b>算力与国产化</b><span>模型可替换，不绑定单一厂商</span></div>
+<div class="pn-rule"></div>
+<div class="pn-rows">
+<div class="pr"><b>国产化算力</b><span>芯片 · 服务器 · 操作系统 · 数据库按信创目录适配</span></div>
+<div class="pr"><b>本地推理</b><span>敏感场景走本地模型 API 与企业算力</span></div>
+<div class="pr"><b>模型可换</b><span>按任务路由，不绑定单一厂商</span></div>
+</div>
+</div>
+<div class="xn">×</div>
+<div class="pn">
+<div class="pn-hd"><b>安全与边界</b><span>权限与校验规则事先定死</span></div>
+<div class="pn-rule"></div>
+<div class="pn-rows">
+<div class="pr"><b>数据不动</b><span>索引与原文留在内网，不出域</span></div>
+<div class="pr"><b>等保三级</b><span>按等保三级标准建设安全体系</span></div>
+<div class="pr"><b>全链路审计</b><span>每次调用可回溯到操作者、动作与时间</span></div>
+</div>
+</div>
+</div>
+</div>
+<div class="arw">▼</div>
+<div class="band b4">
+<div class="b4-lb">共享底座</div>
+<div class="b4-cards">
+<div class="b4c"><b>数据资源</b><em>资产</em><span>制度 · 口径 · 历史材料</span></div>
+<div class="b4c"><b>模型资源</b><em>可换</em><span>不绑定单一厂商</span></div>
+<div class="b4c"><b>算力资源</b><em>本地</em><span>国产化 · 企业机房</span></div>
+<div class="b4c"><b>知识库</b><em>分层</em><span>检索结果带来源</span></div>
+<div class="b4c"><b>技能资产</b><em>复用</em><span>可命名 · 可组合 · 可共享</span></div>
+</div>
+</div>
+<div class="chips"><span>数据不出域</span><span>模型可换</span><span>业务接得进</span><span>过程管得住</span></div>
+<div class="ft">入口接住场景，中台沉淀能力，底座守住边界 —— <b>能力长在企业自己的资产上，而不是长在某个模型上</b></div>
+</div></div>
+</div>
+<div class="take"><b>一句话</b><span>三层都长在企业自己的资产上——<strong>模型每年都在换，底座不动。</strong></span></div>
+<div class="foot"><span>传播大脑</span><span>06 / 16</span></div>
+</div><div class="slide" id="s7">
+<div class="deckgrid"></div>
+<div class="nav"><span class="topic">07 我们的打法 · DATA</span><img class="logo" src="assets/logo.png" alt="传播大脑"></div>
+<div class="body">
+<h2 class="t">切入点一 · 数据方案：让企业上下文成为资产</h2>
+<div class="lede">知识库与检索强私有化，索引不出内网；数据分类分级、脱敏、留痕；资产随使用积累，越用越厚。</div>
+<div class="content"><div class="g2" style="grid-template-columns:560px 1fr;gap:20px;height:100%">
+<div class="shot"><img src="assets/wanmei-news.png" alt="万媒资讯中心：多源数据统一入口">
+<div class="shot-cap">万媒 · 资讯中心实拍：媒体数据、商业平台、我的订阅统一入口；人民日报、新华社、央视新闻、光明日报、经济日报、China Daily 等多源实时聚合，可按媒体类型、渠道类型、频道分类筛选。</div>
+</div>
+<div class="dlist">
+<div class="card dl"><div class="dl-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg></span><div class="dl-k">知识库 RAG</div></div><b>分层管理 + 元数据过滤</b>
+<p>索引与原文都在内网，按权限分层供给；检索结果带来源，缺来源的结论不交付。</p></div>
+<div class="card dl"><div class="dl-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 0 2 2h13"/><path d="M8 7h6"/></svg></span><div class="dl-k">语料资产</div></div><b>把单位自己的材料变成语料</b>
+<p>制度文件、历史材料、规范表述、业务口径分库入库；资产随使用积累，不要求先建库再用 AI。</p></div>
+<div class="card dl"><div class="dl-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div class="dl-k">数据治理</div></div><b>分类分级 · 脱敏 · 留痕</b>
+<p>按数据分级实施保护；日志与存储中的敏感字段自动脱敏；每一次调用可按操作者、动作、时间追溯。</p></div>
+<div class="card dl"><div class="dl-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16v-5M12 16V7M17 16v-3"/></svg></span><div class="dl-k">自然语言问数</div></div><b>NL2SQL，业务人员直接问</b>
+<p>不写 SQL、不等报表，一句话取数并出图表；数据范围由账号权限决定。</p></div>
+</div>
+</div></div>
+</div>
+<div class="take"><b>数据</b><span>数据不是一次性导入的工程，而是<strong>越用越厚的企业资产</strong>——这决定了 AI 能力的上限。</span></div>
+<div class="foot"><span>传播大脑</span><span>07 / 16</span></div>
+</div><div class="slide" id="s8">
+<div class="deckgrid"></div>
+<div class="nav"><span class="topic">08 我们的打法 · SECURITY</span><img class="logo" src="assets/logo.png" alt="传播大脑"></div>
+<div class="body">
+<h2 class="t">切入点二 · 安全方案：把关键动作从模型手上拿走</h2>
+<div class="lede">模型是概率系统，信任不能靠模型自带，要靠工程带出来。权限边界与校验规则事先定死，模型只负责理解意图和组织语言。</div>
+<div class="content"><div class="sec">
+<div class="sec-grid">
+<div class="sg"><div class="sg-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m9 12 2 2 4-4"/></svg></span><div class="sg-i">01</div></div><b>工具审批</b><p>对指定工具设置执行前确认，按用户批准或拒绝的决定继续处理；关键动作不交给模型自行决定。</p><div class="sg-x">例：发布、推送、写入类操作先弹审批卡</div></div>
+<div class="sg"><div class="sg-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><rect x="10" y="12" width="6" height="5" rx="1"/><path d="M11.5 12v-1.5a1.5 1.5 0 0 1 3 0V12"/></svg></span><div class="sg-i">02</div></div><b>文件访问规则</b><p>按匹配路径限制文件工具的读写范围，与运行环境权限共同管理，不越界读取。</p><div class="sg-x">例：只允许读写指定目录，越界即拒绝</div></div>
+<div class="sg"><div class="sg-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m6 9 4 3-4 3M12 15h6"/></svg></span><div class="sg-i">03</div></div><b>命令防护</b><p>按规则匹配工具参数，采取阻断、人工审批或警告三档处置。</p><div class="sg-x">例：命中高危参数直接阻断，不进入模型</div></div>
+<div class="sg"><div class="sg-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.6 10.6a2 2 0 0 0 2.8 2.8"/><path d="M9.9 5.2A9.8 9.8 0 0 1 12 5c5 0 9 4.5 9 7a11 11 0 0 1-2.2 3.3"/><path d="M6.3 6.3A11 11 0 0 0 3 12c0 2.5 4 7 9 7a9.8 9.8 0 0 0 4.5-1.1"/><path d="m2 2 20 20"/></svg></span><div class="sg-i">04</div></div><b>敏感信息处理</b><p>按策略检测并处理提示词、输出及工具结果中的密钥类信息，避免泄露到日志与外部。</p><div class="sg-x">例：密钥类信息在提示词与输出中自动检出</div></div>
+<div class="sg"><div class="sg-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 12h6M9 16h4"/></svg></span><div class="sg-i">05</div></div><b>审计记录</b><p>按操作者、动作和时间筛选已记录的操作与安全事件，可查看目标与详情。</p><div class="sg-x">例：按操作者、动作、时间回溯任意一次调用</div></div>
+<div class="sg"><div class="sg-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><div class="sg-i">06</div></div><b>权限边界</b><p>RBAC + 最小权限原则；数据范围与操作范围由接口和账号权限确定，不由模型决定。</p><div class="sg-x">例：模型无权扩大数据范围</div></div>
+</div>
+<div class="sec-r">
+<div class="def">
+<div class="def-k">信任是工程带出来的，不是模型自带的</div>
+<div class="def-l"><span class="def-n">1</span><div><b>事先定死边界</b><span>哪些表能查、哪类回复必须校验、哪些动作要审批——在系统里配置，不写在提示词里。</span></div></div>
+<div class="def-l"><span class="def-n">2</span><div><b>关键动作交回工程</b><span>大模型是概率系统，输出天然带不确定性；把关键动作从模型手上拿走，交回传统软件工程。</span></div></div>
+<div class="def-l"><span class="def-n">3</span><div><b>模型只做两件事</b><span>理解意图、组织语言。判断、签发与责任仍然在人。</span></div></div>
+<div class="def-note">权限边界 + 校验规则事先定死，模型不越权。</div>
+</div>
+</div>
+</div></div>
+</div>
+<div class="take"><b>安全</b><span>把关键动作从大模型手上拿走，交回传统软件工程——<strong>信任是工程带出来的，不是模型自带的。</strong></span></div>
+<div class="foot"><span>传播大脑</span><span>08 / 16</span></div>
+</div><div class="slide" id="s9">
+<div class="deckgrid"></div>
+<div class="nav"><span class="topic">09 我们的打法 · DEPLOY</span><img class="logo" src="assets/logo.png" alt="传播大脑"></div>
+<div class="body">
+<h2 class="t">切入点三 · 算力与国产化：三种部署形态，按需选择</h2>
+<div class="lede">支持本地推理、模型可换、数据不动；芯片、服务器、操作系统、数据库、模型按信创目录适配，不绑定单一厂商。</div>
+<div class="content"><div class="deploy">
+<div class="dp-row">
+<div class="dp best">
+<div class="dp-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h.01M6 17.5h.01"/></svg></span><span class="dp-n">01</span><b>全本地部署</b></div>
+<div class="dp-when">适合涉密与核心业务</div>
+<ul><li>数据、模型、索引全部落在企业自己的机房</li>
+<li>敏感场景走本地模型 API 与企业算力</li>
+<li>可离线运行，不依赖公网</li>
+<li>模型按信创目录适配，可替换</li>
+<li>与既有业务系统在内网直接打通</li></ul>
+<div class="dp-ft">数据不出域 · 过程留痕迹</div>
+</div>
+<div class="dp">
+<div class="dp-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1 0-8 5.5 5.5 0 0 1 10.6 1.4A3.5 3.5 0 0 1 17 18z"/></svg></span><span class="dp-n">02</span><b>专有云部署</b></div>
+<div class="dp-when">适合集团型与多单位协同</div>
+<ul><li>企业独享资源，与公网逻辑隔离</li>
+<li>按组织层级分配空间与权限</li>
+<li>跨单位共享技能与知识，同时保留边界</li>
+<li>集团统一运维，下属单位分级使用</li>
+<li>可按单位逐步迁移到全本地</li></ul>
+<div class="dp-ft">统一底座 · 分级授权</div>
+</div>
+<div class="dp">
+<div class="dp-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg></span><span class="dp-n">03</span><b>独立容器（云端）</b></div>
+<div class="dp-when">适合快速验证与试点</div>
+<ul><li>按项目隔离的容器化运行</li>
+<li>开通快，先跑通再决定部署形态</li>
+<li>可平滑迁移到专有云或全本地</li>
+<li>试点期成本低，风险可控</li>
+<li>验证完再谈部署形态，不走回头路</li></ul>
+<div class="dp-ft">先跑通 · 再收敛</div>
+</div>
+</div>
+<div class="xin">
+<div class="xin-k">国产化适配</div>
+<div class="xin-items">
+<span class="xin-i">芯片</span><span class="xin-i">服务器</span><span class="xin-i">操作系统</span>
+<span class="xin-i">数据库</span><span class="xin-i">中间件</span><span class="xin-i">大模型</span>
+</div>
+<div class="mut" style="font-size:11.5px;flex:none">按信创目录适配 · 模型可替换，不绑定单一厂商</div>
+</div>
+</div></div>
+</div>
+<div class="take"><b>部署</b><span>三种形态都支持，可以先跑通再收敛——<strong>模型每年都在换，底座不动。</strong></span></div>
+<div class="foot"><span>传播大脑</span><span>09 / 16</span></div>
+</div><div class="slide" id="s10">
+<div class="deckgrid"></div>
+<div class="nav"><span class="topic">10 我们的打法 · CONTEXT</span><img class="logo" src="assets/logo.png" alt="传播大脑"></div>
+<div class="body">
+<h2 class="t">一层上下文：通用产品结构上拿不到的东西</h2>
+<div class="lede">每次任务开始时装配的，是这家单位的上下文，而不是通用互联网。这是我们与通用办公 Agent 最根本的差别。</div>
+<div class="content"><div class="ctx">
+<div class="cx"><div class="cx-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 0 2 2h13"/></svg></span><div class="cx-n">01</div></div><b>知识上下文</b>
+<div class="cx-sub">这家单位有什么材料</div>
+<ul><li>制度文件、政策口径、规范表述</li><li>历史材料与业务语料</li><li>分库管理、按权限分层供给</li>
+<li>检索结果带来源，缺来源不交付</li><li>资产随使用积累，不要求先建库</li></ul>
+<div class="cx-ft">经知识库与检索服务供给，检索结果带来源。</div></div>
+<div class="cx"><div class="cx-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v4M15 3v4M7 7h10v4a5 5 0 0 1-10 0z"/><path d="M12 16v5"/></svg></span><div class="cx-n">02</div></div><b>系统上下文</b>
+<div class="cx-sub">这家单位有什么系统</div>
+<ul><li>OA、审批、档案等办公系统</li><li>业务系统与数据平台</li><li>按账号授权接入，范围由接口决定</li>
+<li>支持 MCP 标准协议，客户可自封装</li><li>成果可回流业务流程</li></ul>
+<div class="cx-ft">经连接器授权接入，成果可回流业务流程。</div></div>
+<div class="cx"><div class="cx-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z"/><path d="M19 15v3M21 17h-4"/></svg></span><div class="cx-n">03</div></div><b>机构上下文</b>
+<div class="cx-sub">这家单位怎么干</div>
+<ul><li>文风、表述规范、审校记录</li><li>审批习惯与交付格式</li><li>偏好进入记忆，跨任务延续</li>
+<li>方法沉淀为技能，可命名可复用</li><li>换人不换脑子</li></ul>
+<div class="cx-ft">换人不换脑子，方法沉淀为可复用资产。</div></div>
+<div class="cx"><div class="cx-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div class="cx-n">04</div></div><b>治理上下文</b>
+<div class="cx-sub">这家单位的边界在哪</div>
+<ul><li>权限、审批与审计规则</li><li>工具可用范围与文件读写边界</li><li>每次调用的责任链可追溯</li>
+<li>关键操作人工确认</li><li>敏感信息检测与脱敏</li></ul>
+<div class="cx-ft">界定每一次调用的边界，而不是事后补救。</div></div>
+</div></div>
+</div>
+<div class="take"><b>上下文</b><span>四类上下文装好之后，<strong>同一个模型在这家单位的表现，和在公网上是两回事。</strong></span></div>
+<div class="foot"><span>传播大脑</span><span>10 / 16</span></div>
+</div><div class="slide" id="s11">
+<div class="deckgrid"></div>
+<div class="nav"><span class="topic">11 三类智能 · SERVICE</span><img class="logo" src="assets/logo.png" alt="传播大脑"></div>
+<div class="body">
+<h2 class="t">服务智能：面向客户的智能化</h2>
+<div class="lede">把对外服务从“人等答案”变成“答案等人”——政策咨询、办事指引、业务受理，7×24 在线，人工只在关键节点介入。</div>
+<div class="content"><div class="intel">
+<div class="in-l">
+<div class="in-k">典型场景</div>
+<div class="in-scenes">
+<div class="sc"><div class="sc-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.7 8.7 0 0 1-4-.9L3 21l1.9-5a8.4 8.4 0 0 1 8.6-13.5 8.4 8.4 0 0 1 7.5 9z"/></svg></span><b>政策咨询与办事指引</b></div><p>制度文件、办事流程、常见问题统一入口；群众与客户问一句，答案带出处、不编造。</p>
+<ul><li>按事项归集制度依据</li><li>答复附条款出处</li><li>常见问题一次问清</li></ul>
+<div class="sc-t">交付：结构化答复 + 依据条款</div></div>
+<div class="sc"><div class="sc-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 13 2 2 4-4"/></svg></span><b>业务受理与进度查询</b></div><p>材料清单、办理条件、当前状态与结果反馈一次说清；缺件时明确告知补什么。</p>
+<ul><li>一次性告知材料清单</li><li>办理状态随时可查</li><li>缺件明确补什么</li></ul>
+<div class="sc-t">交付：受理指引 + 状态回执</div></div>
+<div class="sc"><div class="sc-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b>7×24 兜底响应</b></div><p>夜间与高峰期的重复咨询由 Agent 先接住，人工只在关键节点介入，不让群众等。</p>
+<ul><li>夜间与高峰期兜底</li><li>重复咨询不占人工</li><li>关键节点转人工</li></ul>
+<div class="sc-t">交付：全天候响应 + 转人工入口</div></div>
+<div class="sc"><div class="sc-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16v-5M12 16V7M17 16v-3"/></svg></span><b>服务数据回流</b></div><p>高频问题、卡点环节自动归集，形成改进清单，反哺制度与流程优化。</p>
+<ul><li>高频问题自动归集</li><li>卡点环节定位</li><li>反哺制度与流程</li></ul>
+<div class="sc-t">交付：问题分布 + 优化建议</div></div>
+</div>
+</div>
+<div class="in-r">
+<div class="in-box"><span class="in-k">交付形态</span>
+<ul><li>答复带条款依据与来源，可核查</li><li>不确定时明确说不确定，不给模糊答案</li><li>统一口径，避免不同人答得不一样</li><li>会话留痕，可回溯可复核</li></ul></div>
+<div class="in-box bd"><span class="in-k">边界在哪</span>
+<ul><li>涉及承诺、审批、裁决的环节一律转人工</li><li>不代替机构作出具有法律效力的答复</li><li>个人信息按最小必要采集</li></ul></div>
+<div class="in-box wash"><span class="in-k">为什么是 Agent 而不是问答机器人</span>
+<ul><li>能跨制度文件与历史材料综合判断，不只是关键词匹配</li><li>能追问补齐条件，而不是一次性给通用答案</li></ul></div>
+</div>
+</div></div>
+</div>
+<div class="take"><b>服务智能</b><span>价值不在替代人，而在<strong>把人的时间从重复问答里腾出来</strong>，同时让口径统一、答复可核查。</span></div>
+<div class="foot"><span>传播大脑</span><span>11 / 16</span></div>
+</div><div class="slide" id="s12">
+<div class="deckgrid"></div>
+<div class="nav"><span class="topic">12 三类智能 · BUSINESS</span><img class="logo" src="assets/logo.png" alt="传播大脑"></div>
+<div class="body">
+<h2 class="t">业务智能：面向生产与决策的智能化</h2>
+<div class="lede">把内部生产经营里的重复劳动交给 Agent，人只做判断与取舍——让决策有据可依，而不是凭印象。</div>
+<div class="content"><div class="intel">
+<div class="in-l">
+<div class="in-k">典型场景</div>
+<div class="in-scenes">
+<div class="sc"><div class="sc-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span><b>公文与材料生成</b></div><p>通知、报告、总结、方案按本单位文风与格式出稿；口径与禁区写进技能，换人不换标准。</p>
+<ul><li>按本单位文风出稿</li><li>口径与禁区写进技能</li><li>换人不换标准</li></ul>
+<div class="sc-t">交付：可编辑文档 + 过程依据</div></div>
+<div class="sc"><div class="sc-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16v-5M12 16V7M17 16v-3"/></svg></span><b>数据分析与报表</b></div><p>自然语言问数，不用等报表；图表与结论一起给，异常项自动标出，数据范围由权限决定。</p>
+<ul><li>一句话取数出图</li><li>异常项自动标出</li><li>数据范围由权限决定</li></ul>
+<div class="sc-t">交付：图表 + 结论 + 数据来源</div></div>
+<div class="sc"><div class="sc-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M9 6h4a2 2 0 0 1 2 2v7"/></svg></span><b>跨系统流程自动化</b></div><p>跨系统取数、比对、汇总这类重复劳动交给 Agent；人工只处理标出的异常项。</p>
+<ul><li>跨系统取数与比对</li><li>重复劳动交给 Agent</li><li>人工只处理异常项</li></ul>
+<div class="sc-t">交付：核对清单 + 异常项</div></div>
+<div class="sc"><div class="sc-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="m8.5 11 2 2 3.5-3.5"/></svg></span><b>合规与风险审查</b></div><p>合同、招采、材料中的条款与口径核查，问题清单先行，人工逐条复核。</p>
+<ul><li>条款与口径核查</li><li>问题清单先行</li><li>人工逐条复核</li></ul>
+<div class="sc-t">交付：问题清单 + 整改建议</div></div>
+</div>
+</div>
+<div class="in-r">
+<div class="in-box"><span class="in-k">交付形态</span>
+<ul><li>成果是带过程、带依据的文件，不是聊天记录</li><li>重要数字保留出处，缺失信息明确标注</li><li>可直接进入现有业务流程，不必重新搬运</li><li>过程留痕，审签前版本可回溯</li></ul></div>
+<div class="in-box bd"><span class="in-k">边界在哪</span>
+<ul><li>结论由人确认，签发责任在人</li><li>涉及对外承诺与资源分配的判断不交给模型</li><li>写入与推送类操作按权限与审批执行</li></ul></div>
+<div class="in-box wash"><span class="in-k">价值落在哪</span>
+<ul><li>把重复劳动交还机器，人的时间留给判断</li><li>让决策有据可依，而不是凭印象</li></ul></div>
+</div>
+</div></div>
+</div>
+<div class="take"><b>业务智能</b><span>业务智能不是替人决策，是<strong>让决策有据可依</strong>：成果带过程、带依据、可回溯。</span></div>
+<div class="foot"><span>传播大脑</span><span>12 / 16</span></div>
+</div><div class="slide" id="s13">
+<div class="deckgrid"></div>
+<div class="nav"><span class="topic">13 三类智能 · MANAGEMENT</span><img class="logo" src="assets/logo.png" alt="传播大脑"></div>
+<div class="body">
+<h2 class="t">管理智能：面向组织与员工的智能化</h2>
+<div class="lede">让制度可问、让会议可追、让经验可传——把组织能力从个人脑子里搬出来，变成不随人走的资产。</div>
+<div class="content"><div class="intel">
+<div class="in-l">
+<div class="in-k">典型场景</div>
+<div class="in-scenes">
+<div class="sc"><div class="sc-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.2 9.2a3 3 0 0 1 5.6 1c0 2-2.8 3-2.8 3"/><path d="M12 17h.01"/></svg></span><b>制度问答与审批辅助</b></div><p>查制度、找流程、提示合规要点；新员工不用问人，一句话得到带依据的答案。</p>
+<ul><li>查制度、找流程</li><li>提示合规要点</li><li>答案带依据</li></ul>
+<div class="sc-t">交付：制度依据 + 流程指引</div></div>
+<div class="sc"><div class="sc-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><b>会议纪要与待办落位</b></div><p>录音转写分清发言人，产出议题、决议、待办齐全的结构化纪要，责任到人。</p>
+<ul><li>转写分清发言人</li><li>议题、决议、待办齐全</li><li>责任到人</li></ul>
+<div class="sc-t">交付：纪要 + 待办清单</div></div>
+<div class="sc"><div class="sc-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5z"/><path d="M6 12.5V17c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></svg></span><b>知识传承与培训</b></div><p>把老同志说不清的判断拆成可命名的技能点，新人上手有抓手，经验不再随人走。</p>
+<ul><li>判断拆成可命名技能</li><li>新人上手有抓手</li><li>经验不随人走</li></ul>
+<div class="sc-t">交付：可复用技能 + 培训材料</div></div>
+<div class="sc"><div class="sc-hd"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a2 2 0 0 0 3 0l3-3"/><path d="M14 14 9 9"/><path d="M3 11 7 7l4 4"/><path d="m21 11-4-4-4 4"/></svg></span><b>员工高频事务服务</b></div><p>考勤、报销、福利、证明开具等高频事务一问即答，减少跑腿与重复咨询。</p>
+<ul><li>高频事务一问即答</li><li>减少跑腿与重复咨询</li><li>口径统一不打架</li></ul>
+<div class="sc-t">交付：办事指引 + 办理入口</div></div>
+</div>
+</div>
+<div class="in-r">
+<div class="in-box"><span class="in-k">交付形态</span>
+<ul><li>沉淀为可检索、可追溯、可复用的组织资产</li><li>技能与记忆可跨任务延续，越用越懂这家单位</li><li>按角色与权限配置，不同岗位看到不同内容</li><li>成果归档在单位自己的空间里</li></ul></div>
+<div class="in-box bd"><span class="in-k">边界在哪</span>
+<ul><li>涉及人事评价与干部考察的判断不交给模型</li><li>制度解释以正式文件为准，Agent 只做检索与提示</li><li>员工个人信息按最小必要处理</li></ul></div>
+<div class="in-box wash"><span class="in-k">终点是什么</span>
+<ul><li>让经验不再随着人走</li><li>让组织能力从个人脑子里搬出来，变成资产</li></ul></div>
+</div>
+</div></div>
+</div>
+<div class="take"><b>管理智能</b><span>管理智能的终点，是<strong>让经验不再随着人走</strong>——方法沉淀为技能，成果留在组织里。</span></div>
+<div class="foot"><span>传播大脑</span><span>13 / 16</span></div>
+</div><div class="slide" id="s14">
+<div class="deckgrid"></div>
+<div class="nav"><span class="topic">14 能力与路径 · EVIDENCE</span><img class="logo" src="assets/logo.png" alt="传播大脑"></div>
+<div class="body">
+<h2 class="t">我们已经跑通的能力</h2>
+<div class="lede">平台能力不是规划出来的，是在一线业务里跑出来的。这些能力在媒体行业已经跑了两年，换到国企场景，底座是同一套。</div>
+<div class="content"><div class="proof">
+<div class="pr-l">
+<img src="assets/lingsi-supercaibian.png" alt="灵思办公 · 超级采编：专家按任务选择，快速写作 / 深度写作 / 标题拟定">
+<div class="pr-cap">万媒 · 灵思办公实拍：同一入口下按任务选专家（新闻写作 / 蜂鸟审校 / 新闻奖打磨），快速写作、深度写作、标题拟定三种模式；左侧消息、资讯、灵思、采编、媒资、应用、知识、日历、待办同在一个客户端里。</div>
+</div>
+<div class="pr-r">
+<div class="pr-nums">
+<div class="pnum"><b>13 类</b><span>专业助理模板</span></div>
+<div class="pnum"><b>9 大</b><span>业务场景覆盖</span></div>
+<div class="pnum"><b>50+</b><span>已沉淀专家助理</span></div>
+<div class="pnum"><b>100+</b><span>技能</span></div>
+</div>
+<div class="pr-list"><span class="in-k">已经具备、可以直接搬到国企场景的能力</span>
+<ul>
+<li><b>34 个内置连接器</b>，并支持 MCP 标准协议接入，客户可把自有业务接口封装接入</li>
+<li><b>IM 通道已打通</b>：钉钉、企业微信均可接入，扫码即可创建应用，密钥不下发前端</li>
+<li><b>知识库 RAG 2.0</b>：分层管理、元数据过滤；数据库支持 NL2SQL 自然语言问数</li>
+<li><b>多空间权限</b>：隔离 / 共享 / 跨空间复制；三级统计管得住、算得清</li>
+<li><b>治理能力</b>：工具审批、文件访问规则、命令防护、敏感信息处理、审计记录</li>
+<li><b>三种部署形态</b>：全本地 / 专有云 / 独立容器，均已支持</li>
+<li><b>记忆与定时任务</b>：偏好跨任务延续，周期工作按计划自动执行</li>
+</ul></div>
+</div>
+</div></div>
+</div>
+<div class="take"><b>证据</b><span>场景编排、企业级数据与治理、全生命周期交付——<strong>这套底座已经跑在真实业务里，不是 PPT 能力。</strong></span></div>
+<div class="foot"><span>传播大脑</span><span>14 / 16</span></div>
+</div><div class="slide" id="s15">
+<div class="deckgrid"></div>
+<div class="nav"><span class="topic">15 能力与路径 · PATH</span><img class="logo" src="assets/logo.png" alt="传播大脑"></div>
+<div class="body">
+<h2 class="t">从一个场景开始</h2>
+<div class="lede">不要一上来做“整体提效”。挑一件反复耗时、边界清楚、有人负责的真实工作，跑通它，再复制它。</div>
+<div class="content"><div class="path">
+<div class="pt-row">
+<div class="pt"><div class="pt-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><div class="pt-n">STEP 01</div></div><b>一个场景</b><p>挑一件反复耗时、边界清楚、有人负责的真实工作，不要挑“整体提效”这种宽题。</p>
+<div class="pt-ft">从最重复的那件事开始</div></div>
+<div class="pt"><div class="pt-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><circle cx="18.5" cy="16" r="2.5"/><path d="M18.5 12v1.5M18.5 18.5V20M22 16h-1.5M16.5 16H15"/></svg></span><div class="pt-n">STEP 02</div></div><b>一个专家</b><p>把口径、规范、交付格式写成技能与助理；反复试验到稳定，试五次才稳很正常。</p>
+<div class="pt-ft">过不了就把遗漏口径补进边界</div></div>
+<div class="pt"><div class="pt-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a2 2 0 0 0 3 0l3-3"/><path d="M14 14 9 9"/><path d="M3 11 7 7l4 4"/><path d="m21 11-4-4-4 4"/></svg></span><div class="pt-n">STEP 03</div></div><b>一个团队</b><p>在真实业务里跑一段时间，把暴露的问题变成规则；成果与经验留在工作区。</p>
+<div class="pt-ft">资产随使用积累</div></div>
+<div class="pt"><div class="pt-hd"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg></span><div class="pt-n">STEP 04</div></div><b>一个单位</b><p>把跑通的专家沉淀成模板与技能包，复制到更多部门与下属单位。</p>
+<div class="pt-ft">共建共享 · 越攒越厚</div></div>
+</div>
+<div class="ask">
+<div class="ask-row">
+<div class="ask-k"><b>动手前先填一张需求卡</b><span>五问填不满，说明这件事还不适合交给 Agent。</span></div>
+<div class="ask-qs">
+<div class="aq"><i>Q1</i><b>哪项工作反复耗时</b><span>填不满说明太宽太虚</span></div>
+<div class="aq"><i>Q2</i><b>谁在用</b><span>使用者与使用场景</span></div>
+<div class="aq"><i>Q3</i><b>输入输出是什么</b><span>材料从哪来、成果交到哪</span></div>
+<div class="aq"><i>Q4</i><b>哪些必须人工核实</b><span>想不清会抢人的活</span></div>
+<div class="aq"><i>Q5</i><b>用什么样例验证</b><span>没想好就没法验收</span></div>
+</div>
+</div>
+<div class="ask-ft">这五问同时也是验收标准——填得出来，才说明这件事可以被托付；填不出来，先别交给 Agent。<br>配套 FDE 前置共创：培训十次，不如跑通一个真实任务。</div>
+</div>
+</div></div>
+</div>
+<div class="take"><b>路径</b><span>一个场景 → 一个专家 → 一个团队 → 一个单位。<strong>最花时间也最值钱的，是第三步反复试验。</strong></span></div>
+<div class="foot"><span>传播大脑</span><span>15 / 16</span></div>
+</div>
+<div class="slide" id="s16">
+<div class="deckgrid"></div>
+<div class="nav"><span class="topic">16 Q &amp; A · THANK YOU</span><img class="logo" src="assets/logo.png" alt="传播大脑"></div>
+<div class="end">
+<div class="end-q">模型每年都在换，<br>知道<em>你哪里痛</em>这件事不会过时。</div>
+<div class="end-line"></div>
+<div class="end-s">AI 时代企业最宝贵的资产，是自己的数据，加上一批真正理解你业务的人。<br>带着业务问题来，带着能用的专家回。</div>
+<div class="end-tags"><span class="chip">数据不出域</span><span class="chip">模型可换</span>
+<span class="chip">业务接得进</span><span class="chip">过程管得住</span></div>
+</div>
+<div class="foot"><span>传播大脑</span><span>16 / 16</span></div>
+</div>
+</div>
+<script>
+(function(){
+  var st=document.getElementById('stage');
+  function fit(){
+    var z=Math.min(1,(window.innerWidth-24)/1440);
+    st.style.zoom=z;
+  }
+  window.addEventListener('resize',fit);
+  window.addEventListener('orientationchange',fit);
+  fit();
+})();
+</script>
+</body></html>
