@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-06T09:28:16.766Z",
+  "updatedAt": "2026-12-07T04:31:15.412Z",
   "items": [
+    {
+      "date": "2026-12-06",
+      "title": "LLM UI smells and how to avoid them",
+      "summary": "via gist.github.com",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 839
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "summary": "via hy.tencent.ai",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 825
+    },
     {
       "date": "2026-12-06",
       "title": "The bitter lesson for agent memory",
@@ -10,7 +32,109 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 315
+      "score": 585
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Local models are good enough now",
+      "summary": "via www.potluria.com",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 546
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 238
+    },
+    {
+      "date": "2026-12-04",
+      "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
+      "summary": "Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. T",
+      "url": "https://arxiv.org/abs/2612.07530v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test",
+      "summary": "Recent work asks whether people can tell humans from LLM-based agents on the basis of text alone, as in a Turing test. In one-on-one exchanges these agents increasingly pass undetected, but in the Col",
+      "url": "https://arxiv.org/abs/2612.07527v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images",
+      "summary": "Predicting radio propagation in a new indoor environment typically requires extensive RF measurements or a detailed scene model with electromagnetic material properties. Multi-view photographs are mor",
+      "url": "https://arxiv.org/abs/2612.07512v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution",
+      "summary": "Editing a completed reasoning state is hard because a compressed trace has no addressable field: a change forces regeneration or stale values. InterLat represents reasoning as an editable node-level w",
+      "url": "https://arxiv.org/abs/2612.07510v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
+      "summary": "Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requi",
+      "url": "https://arxiv.org/abs/2612.07503v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Three Types of Cost-Aware LLM Routing",
+      "summary": "Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical wa",
+      "url": "https://arxiv.org/abs/2612.07500v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "JoyTwin: Acting While Thinking in Real-Time 3D Games",
+      "summary": "Vision-language models (VLMs) have demonstrated strong reasoning capabilities in turn-based interactive settings, but struggle to act in real time. In dynamic 3D games, the game state continues to evo",
+      "url": "https://arxiv.org/abs/2612.07498v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Just-in-Time Physics Adaptation: Regime-Adaptive PINNs",
+      "summary": "Physics-informed learning enforces governing equations as inductive biases in neural models, enabling data-efficient solution of differential equations. Many applications involve parameterized familie",
+      "url": "https://arxiv.org/abs/2612.07495v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Cumulant Neural Networks",
+      "summary": "Relational inductive biases encode known structure among data variables into neural networks, improving parameter efficiency and generalization. If these relations are unknown, statistical moments can",
+      "url": "https://arxiv.org/abs/2612.07490v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Rate, class, and the missing conserved quantity in language models",
+      "summary": "A local rule sets a rate; a structural property sets the growth class; improving the rate never changes the class. We state this at three levels and argue that it is the shape of the wall confronting ",
+      "url": "https://arxiv.org/abs/2612.07486v1",
+      "tags": [],
+      "source": "arXiv"
     },
     {
       "date": "2026-12-06",
@@ -336,130 +460,6 @@
       ],
       "source": "HN",
       "score": 145
-    },
-    {
-      "date": "2026-12-02",
-      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
-      "summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking",
-      "url": "https://arxiv.org/abs/2612.04361v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Grounded Policy Learning for Computer Use Agents",
-      "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently tak",
-      "url": "https://arxiv.org/abs/2612.04357v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
-      "summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipsch",
-      "url": "https://arxiv.org/abs/2612.04353v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
-      "summary": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditi",
-      "url": "https://arxiv.org/abs/2612.04348v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
-      "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural,",
-      "url": "https://arxiv.org/abs/2612.04338v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
-      "summary": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they ",
-      "url": "https://arxiv.org/abs/2612.04336v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
-      "summary": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial i",
-      "url": "https://arxiv.org/abs/2612.04328v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
-      "summary": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear syst",
-      "url": "https://arxiv.org/abs/2612.04327v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
-      "summary": "Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affo",
-      "url": "https://arxiv.org/abs/2612.04324v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-      "summary": "Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial ",
-      "url": "https://arxiv.org/abs/2612.04323v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "summary": "via lists.zx2c4.com",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 777
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "summary": "via www.dwarkesh.com",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 719
-    },
-    {
-      "date": "2026-12-02",
-      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-      "summary": "via www.cbc.ca",
-      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 197
-    },
-    {
-      "date": "2026-12-02",
-      "title": "AI adoption is an org design problem",
-      "summary": "via cottageindustry.ai",
-      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 159
     }
   ]
 }
