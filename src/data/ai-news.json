@@ -1,49 +1,27 @@
 {
-  "updatedAt": "2026-12-07T10:31:12.028Z",
+  "updatedAt": "2026-12-07T15:01:06.789Z",
   "items": [
     {
-      "date": "2026-12-06",
-      "title": "LLM UI smells and how to avoid them",
-      "summary": "via gist.github.com",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "date": "2026-12-07",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "summary": "via www.lesswrong.com",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 966
+      "score": 202
     },
     {
-      "date": "2026-12-06",
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "summary": "via hy.tencent.ai",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "date": "2026-12-07",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "summary": "via vitalik.eth.limo",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 919
-    },
-    {
-      "date": "2026-12-06",
-      "title": "The bitter lesson for agent memory",
-      "summary": "via hatchery.build",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 630
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 423
+      "score": 141
     },
     {
       "date": "2026-12-06",
@@ -54,7 +32,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 328
+      "score": 407
     },
     {
       "date": "2026-12-04",
@@ -135,6 +113,50 @@
       "url": "https://arxiv.org/abs/2612.07896v1",
       "tags": [],
       "source": "arXiv"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "LLM UI smells and how to avoid them",
+      "summary": "via gist.github.com",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 966
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "summary": "via hy.tencent.ai",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 919
+    },
+    {
+      "date": "2026-12-06",
+      "title": "The bitter lesson for agent memory",
+      "summary": "via hatchery.build",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 630
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 423
     },
     {
       "date": "2026-12-06",
@@ -427,22 +449,6 @@
       "title": "QUEST: Q-Learning for Uncertainty-Guided Efficient Search Teams",
       "summary": "Robot teams searching large outdoor areas must make online decisions about where each robot should sense next, with the goal of locating all objects in as little time as possible. Searching efficientl",
       "url": "https://arxiv.org/abs/2612.04948v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
-      "summary": "World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however, ",
-      "url": "https://arxiv.org/abs/2612.04946v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "GeoProblem Factory: A Visual Interaction System for Solvable and Controllable Geometric Problem Generation by Leveraging Symbolic Deduction Engine",
-      "summary": "We propose a novel system, GeoProblem Factory, designed to effectively generate high-quality geometry problems for intelligent education. The system enables to efficiently produce batches of geometry ",
-      "url": "https://arxiv.org/abs/2612.04943v1",
       "tags": [],
       "source": "arXiv"
     }
