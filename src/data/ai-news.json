@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:31:15.412Z",
+  "updatedAt": "2026-12-07T10:31:12.028Z",
   "items": [
     {
       "date": "2026-12-06",
@@ -10,7 +10,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 839
+      "score": 966
     },
     {
       "date": "2026-12-06",
@@ -21,7 +21,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 825
+      "score": 919
     },
     {
       "date": "2026-12-06",
@@ -32,7 +32,109 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 585
+      "score": 630
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 423
+    },
+    {
+      "date": "2026-12-06",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "summary": "via www.reuters.com",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 328
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+      "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or l",
+      "url": "https://arxiv.org/abs/2612.07984v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from",
+      "url": "https://arxiv.org/abs/2612.07980v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Manifold-Weighted Neural Networks",
+      "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group ac",
+      "url": "https://arxiv.org/abs/2612.07950v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, suppor",
+      "url": "https://arxiv.org/abs/2612.07943v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perce",
+      "url": "https://arxiv.org/abs/2612.07941v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+      "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable ",
+      "url": "https://arxiv.org/abs/2612.07929v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budg",
+      "url": "https://arxiv.org/abs/2612.07926v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+      "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own interna",
+      "url": "https://arxiv.org/abs/2612.07921v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "AI Agents Can Self-Govern",
+      "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents ",
+      "url": "https://arxiv.org/abs/2612.07908v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+      "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study en",
+      "url": "https://arxiv.org/abs/2612.07896v1",
+      "tags": [],
+      "source": "arXiv"
     },
     {
       "date": "2026-12-06",
@@ -44,17 +146,6 @@
       ],
       "source": "HN",
       "score": 546
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 238
     },
     {
       "date": "2026-12-04",
@@ -354,112 +445,6 @@
       "url": "https://arxiv.org/abs/2612.04943v1",
       "tags": [],
       "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Efficient Bandit Convex Optimization on the Euclidean Ball via Shared Orthogonal Basis Maintenance",
-      "summary": "One-point bandit convex optimization against an adaptive adversary admits optimal dimension dependence in regret with second-order exploration, yet existing Newton-type methods incur high per-round co",
-      "url": "https://arxiv.org/abs/2612.04942v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "NaijaWeb: Advancing Pretraining for Low-Resource Nigerian Languages with a Quality-Filtered Web Corpus",
-      "summary": "To advance pretraining for low-resource languages, we construct NaijaWeb, a filtered and cleaned corpus of 527.4M tokens (856,317 documents) in Hausa, Igbo and Yorùbá. We process Common Crawl snapshot",
-      "url": "https://arxiv.org/abs/2612.04941v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-      "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exp",
-      "url": "https://arxiv.org/abs/2612.04936v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "PingParty: Real-Time Coordination of Embodied Agent Teams",
-      "summary": "Embodied foundation-model teams are mostly evaluated in worlds that pause while agents think, isolating paused task capability while hiding the physical cost of deliberation and communication. For rea",
-      "url": "https://arxiv.org/abs/2612.04935v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning",
-      "summary": "Streaming video understanding requires compact memory that preserves useful information as new observations arrive. Existing training-free methods often compress visual memory using heuristic criteria",
-      "url": "https://arxiv.org/abs/2612.04928v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Prelude 9B open European model",
-      "summary": "via openeurollm.eu",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 818
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Rex is now available to everyone",
-      "summary": "via www.superlogical.com",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 672
-    },
-    {
-      "date": "2026-12-03",
-      "title": "How far behind are open-weight models?",
-      "summary": "via sebastianraschka.com",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 532
-    },
-    {
-      "date": "2026-12-03",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "summary": "via github.com",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 420
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "summary": "via tailscale.com",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 324
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Agent harnesses need their eBPF",
-      "summary": "via ut-infraai.github.io",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 145
     }
   ]
 }
