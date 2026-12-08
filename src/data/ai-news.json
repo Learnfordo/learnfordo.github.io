@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-07T15:01:06.789Z",
+  "updatedAt": "2026-12-08T12:21:25.358Z",
   "items": [
+    {
+      "date": "2026-12-08",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "summary": "via zhoujingyu.com",
+      "url": "https://zhoujingyu.com/nedo/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 133
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "summary": "via carol-lyh.github.io",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 72
+    },
+    {
+      "date": "2026-12-07",
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ",
+      "url": "https://arxiv.org/abs/2612.11716v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met",
+      "url": "https://arxiv.org/abs/2612.11717v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Action Decision Models for Computer Use",
+      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and a",
+      "url": "https://arxiv.org/abs/2612.11711v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co",
+      "url": "https://arxiv.org/abs/2612.11710v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Data-Aware Inductive Miner (Extended Version)",
+      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task",
+      "url": "https://arxiv.org/abs/2612.11704v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trace",
+      "url": "https://arxiv.org/abs/2612.11691v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overe",
+      "url": "https://arxiv.org/abs/2612.11688v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interac",
+      "url": "https://arxiv.org/abs/2612.11687v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+      "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor met",
+      "url": "https://arxiv.org/abs/2612.11681v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+      "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by t",
+      "url": "https://arxiv.org/abs/2612.11677v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "summary": "via www.teamviewer.com",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 559
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opin",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 389
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 380
+    },
     {
       "date": "2026-12-07",
       "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
@@ -314,141 +449,6 @@
       "title": "Learning to Learn Experiential Knowledge",
       "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl",
       "url": "https://arxiv.org/abs/2612.06319v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro",
-      "url": "https://arxiv.org/abs/2612.06318v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi",
-      "url": "https://arxiv.org/abs/2612.06312v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
-      "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging ",
-      "url": "https://arxiv.org/abs/2612.06311v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of",
-      "url": "https://arxiv.org/abs/2612.06308v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
-      "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoi",
-      "url": "https://arxiv.org/abs/2612.06309v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
-      "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves su",
-      "url": "https://arxiv.org/abs/2612.06305v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
-      "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual ",
-      "url": "https://arxiv.org/abs/2612.06304v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "summary": "via echo.ls",
-      "url": "https://echo.ls/dots-cwc/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 571
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "summary": "via an.dywa.ng",
-      "url": "https://an.dywa.ng/ecc.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 886
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Intellectual Debt After Generative AI",
-      "summary": "via www.noemamag.com",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 579
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Claude still falls for old jailbreak exploits",
-      "summary": "via spectrum.ieee.org",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 359
-    },
-    {
-      "date": "2026-12-04",
-      "title": "An OS with no threads: The Actor Model",
-      "summary": "via www.timdbg.com",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 334
-    },
-    {
-      "date": "2026-12-03",
-      "title": "System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots",
-      "summary": "Autonomous robots increasingly rely on vision-language and vision-language-action models for perception and reasoning, but running these models at every control step repeats work whose results are oft",
-      "url": "https://arxiv.org/abs/2612.04953v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
-      "summary": "LLM-driven program search has produced strong scientific and engineering results. Its outcome depends on three inputs, the model that proposes changes, the search method that selects parents, and the ",
-      "url": "https://arxiv.org/abs/2612.04951v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "QUEST: Q-Learning for Uncertainty-Guided Efficient Search Teams",
-      "summary": "Robot teams searching large outdoor areas must make online decisions about where each robot should sense next, with the goal of locating all objects in as little time as possible. Searching efficientl",
-      "url": "https://arxiv.org/abs/2612.04948v1",
       "tags": [],
       "source": "arXiv"
     }
