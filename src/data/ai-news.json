@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-09T04:30:41.967Z",
+  "updatedAt": "2026-12-09T13:37:51.276Z",
   "items": [
+    {
+      "date": "2026-12-08",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, ",
+      "url": "https://arxiv.org/abs/2612.13684v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3",
+      "url": "https://arxiv.org/abs/2612.13678v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL",
+      "url": "https://arxiv.org/abs/2612.13675v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition f",
+      "url": "https://arxiv.org/abs/2612.13673v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode informatio",
+      "url": "https://arxiv.org/abs/2612.13667v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+      "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to pro",
+      "url": "https://arxiv.org/abs/2612.13660v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and",
+      "url": "https://arxiv.org/abs/2612.13658v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+      "summary": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines w",
+      "url": "https://arxiv.org/abs/2612.13657v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "When Early Offline Evaluation Rejects Better Conversion Models",
+      "summary": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Crite",
+      "url": "https://arxiv.org/abs/2612.13650v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequenc",
+      "url": "https://arxiv.org/abs/2612.13645v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "summary": "via www.lesswrong.com",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 941
+    },
+    {
+      "date": "2026-12-08",
+      "title": "State of AI, 2026",
+      "summary": "via openrouter.ai",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 518
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Local LLM development is here?",
+      "summary": "via blog.klabbet.com",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 417
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "summary": "via web.eecs.umich.edu",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 402
+    },
+    {
+      "date": "2026-12-08",
+      "title": "I am curious about the anti-AI motivations",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 251
+    },
     {
       "date": "2026-12-08",
       "title": "SORU: Decoupled-Subtraction Unlearning for Text Sequences in Post-Activation Space",
@@ -80,50 +215,6 @@
       "url": "https://arxiv.org/abs/2612.12909v1",
       "tags": [],
       "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "via www.lesswrong.com",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 740
-    },
-    {
-      "date": "2026-12-08",
-      "title": "State of AI, 2026",
-      "summary": "via openrouter.ai",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 367
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Local LLM development is here?",
-      "summary": "via blog.klabbet.com",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 285
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "via web.eecs.umich.edu",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 261
     },
     {
       "date": "2026-12-08",
@@ -349,109 +440,6 @@
       "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
       "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable ",
       "url": "https://arxiv.org/abs/2612.07929v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
-      "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budg",
-      "url": "https://arxiv.org/abs/2612.07926v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
-      "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own interna",
-      "url": "https://arxiv.org/abs/2612.07921v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "AI Agents Can Self-Govern",
-      "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents ",
-      "url": "https://arxiv.org/abs/2612.07908v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
-      "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study en",
-      "url": "https://arxiv.org/abs/2612.07896v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "LLM UI smells and how to avoid them",
-      "summary": "via gist.github.com",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 966
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "summary": "via hy.tencent.ai",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 919
-    },
-    {
-      "date": "2026-12-06",
-      "title": "The bitter lesson for agent memory",
-      "summary": "via hatchery.build",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 630
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 423
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Local models are good enough now",
-      "summary": "via www.potluria.com",
-      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 546
-    },
-    {
-      "date": "2026-12-04",
-      "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
-      "summary": "Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. T",
-      "url": "https://arxiv.org/abs/2612.07530v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test",
-      "summary": "Recent work asks whether people can tell humans from LLM-based agents on the basis of text alone, as in a Turing test. In one-on-one exchanges these agents increasingly pass undetected, but in the Col",
-      "url": "https://arxiv.org/abs/2612.07527v1",
       "tags": [],
       "source": "arXiv"
     }
