@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-08T12:21:25.358Z",
+  "updatedAt": "2026-12-09T04:30:41.967Z",
   "items": [
+    {
+      "date": "2026-12-08",
+      "title": "SORU: Decoupled-Subtraction Unlearning for Text Sequences in Post-Activation Space",
+      "summary": "Machine unlearning aims to reduce the influence of specified training data on a trained model without retraining it from scratch. In text-sequence unlearning, directly optimizing the forget objective ",
+      "url": "https://arxiv.org/abs/2612.12945v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification",
+      "summary": "Quality grading in the down and feather industry depends on classifying waterfowl samples under the microscope. Classifying these microscopy images with a standard deep learning pipeline runs into two",
+      "url": "https://arxiv.org/abs/2612.12943v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Advancing broad learning through structured feature generation",
+      "summary": "Deep neural networks achieve strong performance in big data scenarios, while requiring extensive iterative parameter optimization, making them inefficient and suboptimal in scarce data scenarios. Broa",
+      "url": "https://arxiv.org/abs/2612.12941v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention",
+      "summary": "In linear attention, pruning channels from recurrent states reduces memory and decoding costs, but uniform pruning can severely degrade retrieval performance. We show that per-head capacity allocation",
+      "url": "https://arxiv.org/abs/2612.12939v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Sharp Minimax Regret for General Classes with Unbounded Weights",
+      "summary": "In online learning, a learner sequentially predicts labels over $T$ rounds, incurring loss at each step. The \\emph{regret} measures the learner's total loss over $T$ rounds relative to the best expert",
+      "url": "https://arxiv.org/abs/2612.12938v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Syllable-based Tokenization Improves Robustness for Atypical Speech",
+      "summary": "Subword tokenizers for end-to-end speech recognition are commonly orthographic (i.e., byte-pair- or character-based) and reused across encoder/decoder sizes, while the use of phonologically-grounded (",
+      "url": "https://arxiv.org/abs/2612.12935v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+      "summary": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert",
+      "url": "https://arxiv.org/abs/2612.12933v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "VALLEY: Saddle-Free Quasi-Newton Search for Gravitational-Wave Detector Design",
+      "summary": "We present VALLEY, an efficient saddle-free quasi-Newton trust-region method for stiff, non-convex, differentiable objectives. VALLEY keeps a curvature model in eigendecomposed form, refines it with s",
+      "url": "https://arxiv.org/abs/2612.12932v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews",
+      "summary": "Runtime obstacles can make a robot's current subtask impossible to finish without a collision. Action-level steering keeps the language plan fixed and fails when the target itself is blocked, while ex",
+      "url": "https://arxiv.org/abs/2612.12911v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "FrontierEcon: Can AI Agents Meet the Standards of Economics' Top Five Journals?",
+      "summary": "We introduce FrontierEcon to evaluate whether AI agents can carry out empirical economics studies and support their conclusions with evidence. Economists and AI researchers built the benchmark from 30",
+      "url": "https://arxiv.org/abs/2612.12909v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "summary": "via www.lesswrong.com",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 740
+    },
+    {
+      "date": "2026-12-08",
+      "title": "State of AI, 2026",
+      "summary": "via openrouter.ai",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 367
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Local LLM development is here?",
+      "summary": "via blog.klabbet.com",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 285
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "summary": "via web.eecs.umich.edu",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 261
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "summary": "via developers.cloudflare.com",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 113
+    },
     {
       "date": "2026-12-08",
       "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
@@ -317,138 +452,6 @@
       "title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test",
       "summary": "Recent work asks whether people can tell humans from LLM-based agents on the basis of text alone, as in a Turing test. In one-on-one exchanges these agents increasingly pass undetected, but in the Col",
       "url": "https://arxiv.org/abs/2612.07527v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images",
-      "summary": "Predicting radio propagation in a new indoor environment typically requires extensive RF measurements or a detailed scene model with electromagnetic material properties. Multi-view photographs are mor",
-      "url": "https://arxiv.org/abs/2612.07512v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution",
-      "summary": "Editing a completed reasoning state is hard because a compressed trace has no addressable field: a change forces regeneration or stale values. InterLat represents reasoning as an editable node-level w",
-      "url": "https://arxiv.org/abs/2612.07510v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
-      "summary": "Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requi",
-      "url": "https://arxiv.org/abs/2612.07503v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Three Types of Cost-Aware LLM Routing",
-      "summary": "Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical wa",
-      "url": "https://arxiv.org/abs/2612.07500v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "JoyTwin: Acting While Thinking in Real-Time 3D Games",
-      "summary": "Vision-language models (VLMs) have demonstrated strong reasoning capabilities in turn-based interactive settings, but struggle to act in real time. In dynamic 3D games, the game state continues to evo",
-      "url": "https://arxiv.org/abs/2612.07498v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Just-in-Time Physics Adaptation: Regime-Adaptive PINNs",
-      "summary": "Physics-informed learning enforces governing equations as inductive biases in neural models, enabling data-efficient solution of differential equations. Many applications involve parameterized familie",
-      "url": "https://arxiv.org/abs/2612.07495v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Cumulant Neural Networks",
-      "summary": "Relational inductive biases encode known structure among data variables into neural networks, improving parameter efficiency and generalization. If these relations are unknown, statistical moments can",
-      "url": "https://arxiv.org/abs/2612.07490v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Rate, class, and the missing conserved quantity in language models",
-      "summary": "A local rule sets a rate; a structural property sets the growth class; improving the rate never changes the class. We state this at three levels and argue that it is the shape of the wall confronting ",
-      "url": "https://arxiv.org/abs/2612.07486v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "summary": "via microsoft.ai",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 209
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "summary": "via www.anthropic.com",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1093
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "summary": "via mistral.ai",
-      "url": "https://mistral.ai/products/vibe/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 412
-    },
-    {
-      "date": "2026-12-05",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "summary": "via oleksgorpynich.com",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 188
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Agentic Geometric Perception",
-      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore",
-      "url": "https://arxiv.org/abs/2612.06322v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Linear? Representation? Hypothesis?",
-      "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Buil",
-      "url": "https://arxiv.org/abs/2612.06321v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Learning to Learn Experiential Knowledge",
-      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl",
-      "url": "https://arxiv.org/abs/2612.06319v1",
       "tags": [],
       "source": "arXiv"
     }
