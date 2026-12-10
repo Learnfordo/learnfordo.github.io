@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-09T13:37:51.276Z",
+  "updatedAt": "2026-12-10T15:58:31.510Z",
   "items": [
+    {
+      "date": "2026-12-10",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "summary": "via github.com",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 295
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "summary": "via ollyconn.com",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 124
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "summary": "via github.com",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 62
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Dis",
+      "url": "https://arxiv.org/abs/2612.15491v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "On the science of autonomous research and discovery I",
+      "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance o",
+      "url": "https://arxiv.org/abs/2612.15488v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These a",
+      "url": "https://arxiv.org/abs/2612.15487v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+      "summary": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodo",
+      "url": "https://arxiv.org/abs/2612.15475v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads",
+      "url": "https://arxiv.org/abs/2612.15470v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently",
+      "url": "https://arxiv.org/abs/2612.15467v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recen",
+      "url": "https://arxiv.org/abs/2612.15466v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+      "summary": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language mod",
+      "url": "https://arxiv.org/abs/2612.15449v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+      "summary": "Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems",
+      "url": "https://arxiv.org/abs/2612.15448v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "summary": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an i",
+      "url": "https://arxiv.org/abs/2612.15445v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "summary": "via weightspacelabs.ai",
+      "url": "https://weightspacelabs.ai/theta/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 584
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "summary": "via www.rollingstone.com",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 183
+    },
     {
       "date": "2026-12-08",
       "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
@@ -302,144 +437,6 @@
       "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
       "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overe",
       "url": "https://arxiv.org/abs/2612.11688v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
-      "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interac",
-      "url": "https://arxiv.org/abs/2612.11687v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
-      "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor met",
-      "url": "https://arxiv.org/abs/2612.11681v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
-      "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by t",
-      "url": "https://arxiv.org/abs/2612.11677v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "summary": "via www.teamviewer.com",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 559
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opin",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 389
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 380
-    },
-    {
-      "date": "2026-12-07",
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "summary": "via www.lesswrong.com",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 202
-    },
-    {
-      "date": "2026-12-07",
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "summary": "via vitalik.eth.limo",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 141
-    },
-    {
-      "date": "2026-12-06",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "summary": "via www.reuters.com",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 407
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
-      "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or l",
-      "url": "https://arxiv.org/abs/2612.07984v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from",
-      "url": "https://arxiv.org/abs/2612.07980v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Manifold-Weighted Neural Networks",
-      "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group ac",
-      "url": "https://arxiv.org/abs/2612.07950v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, suppor",
-      "url": "https://arxiv.org/abs/2612.07943v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perce",
-      "url": "https://arxiv.org/abs/2612.07941v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
-      "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable ",
-      "url": "https://arxiv.org/abs/2612.07929v1",
       "tags": [],
       "source": "arXiv"
     }
