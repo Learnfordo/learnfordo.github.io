@@ -240,15 +240,40 @@ function formatBlog(sections, sourceType) {
 const PUSH_SSH_URL = 'git@github.com:Learnfordo/learnfordo.github.io.git';
 const PUSH_MAX_ATTEMPTS = 3;
 
-function fetchRemoteMain() {
+// 定时任务 timeoutSeconds=300。2026-12-10 那次就是因为重试循环无上限地拖到 300s
+// 被 SIGTERM 杀掉（status=timeout），连「干净地报错」都做不到。
+// 这里给整个脚本设一个硬预算，git 阶段用完就干净退出。
+const SCRIPT_START_MS = Date.now();
+const TOTAL_BUDGET_MS = 240000;
+/** 剩余可用预算（毫秒）。 */
+const remainingMs = () => TOTAL_BUDGET_MS - (Date.now() - SCRIPT_START_MS);
+
+// 公司网/DNS 对 github 时通时不通，SSH 默认会干等很久才报错。
+// 这次改动让每次连接 10s 内就失败，把预算留给重试，而不是卡在单次连接上。
+const GIT_ENV = {
+  ...process.env,
+  GIT_TERMINAL_PROMPT: '0',
+  GIT_SSH_COMMAND:
+    'ssh -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=accept-new ' +
+    '-o ServerAliveInterval=5 -o ServerAliveCountMax=3',
+};
+
+function fetchRemoteMain(timeoutMs) {
   const strategies = [
     `git fetch "${PUSH_SSH_URL}" main:refs/remotes/origin/main`,
     'git -c http.version=HTTP/1.1 fetch origin main:refs/remotes/origin/main',
   ];
   let lastErr;
   for (const cmd of strategies) {
+    if (remainingMs() < 15000) throw new Error('fetch 跳过：总预算不足');
     try {
-      execSync(cmd, { cwd: SITE_DIR, encoding: 'utf-8', timeout: 60000, stdio: 'pipe' });
+      execSync(cmd, {
+        cwd: SITE_DIR,
+        encoding: 'utf-8',
+        timeout: Math.min(timeoutMs, remainingMs() - 5000),
+        stdio: 'pipe',
+        env: GIT_ENV,
+      });
       return;
     } catch (e) {
       lastErr = e;
@@ -260,10 +285,10 @@ function fetchRemoteMain() {
 function gitPush() {
   // ---- 1. 有新增内容就提交 ----
   try {
-    execSync(`git add "${filepath}"`, { cwd: SITE_DIR, stdio: 'pipe' });
-    const staged = execSync('git diff --cached --shortstat 2>&1', { cwd: SITE_DIR, encoding: 'utf-8' });
+    execSync(`git add "${filepath}"`, { cwd: SITE_DIR, stdio: 'pipe', env: GIT_ENV });
+    const staged = execSync('git diff --cached --shortstat 2>&1', { cwd: SITE_DIR, encoding: 'utf-8', env: GIT_ENV });
     if (staged.trim()) {
-      execSync(`git commit -m "daily: AI 每日快讯 ${todayStr}"`, { cwd: SITE_DIR, stdio: 'pipe' });
+      execSync(`git commit -m "daily: AI 每日快讯 ${todayStr}"`, { cwd: SITE_DIR, stdio: 'pipe', env: GIT_ENV });
       console.log(`📦 已提交: ${filename}`);
     } else {
       console.log('ℹ️ 没有新变更需要提交');
@@ -275,11 +300,16 @@ function gitPush() {
 
   // ---- 2. 推送：本地可能还留着上次写完却没推上去的提交 ----
   for (let attempt = 1; attempt <= PUSH_MAX_ATTEMPTS; attempt += 1) {
+    if (remainingMs() < 40000) {
+      console.error('⏳ 预算不足，放弃本轮推送（下个定时任务会自愈补推）');
+      break;
+    }
     try {
       const out = execSync('git push origin main', {
         cwd: SITE_DIR,
         encoding: 'utf-8',
-        timeout: 60000,
+        timeout: Math.min(45000, remainingMs() - 15000),
+        env: GIT_ENV,
       });
       if (/Everything up-to-date/i.test(out)) {
         console.log('✅ 远端已是最新，无需推送');
@@ -290,16 +320,24 @@ function gitPush() {
     } catch (e) {
       console.error(`🔄 推送第 ${attempt}/${PUSH_MAX_ATTEMPTS} 次失败: ${e.message.split('\n')[0]}`);
       try {
-        fetchRemoteMain();
+        fetchRemoteMain(30000);
         // partial clone（blob:none）需要懒加载对象，rebase 可能比普通仓库慢
-        execSync('git rebase origin/main', { cwd: SITE_DIR, encoding: 'utf-8', timeout: 120000, stdio: 'pipe' });
+        execSync('git rebase origin/main', {
+          cwd: SITE_DIR,
+          encoding: 'utf-8',
+          timeout: Math.min(60000, remainingMs() - 15000),
+          stdio: 'pipe',
+          env: GIT_ENV,
+        });
       } catch (e2) {
         // 清掉半途的 rebase，避免下次 push 永远卡在 rebase-merge 状态
-        try { execSync('git rebase --abort', { cwd: SITE_DIR, stdio: 'pipe' }); } catch {}
+        try { execSync('git rebase --abort', { cwd: SITE_DIR, stdio: 'pipe', env: GIT_ENV }); } catch {}
         console.error(`❌ fetch/rebase 失败: ${e2.message.split('\n')[0]}`);
       }
       // 避免连续建 SSH 连接被限流
-      if (attempt < PUSH_MAX_ATTEMPTS) execSync('sleep 2', { cwd: SITE_DIR, stdio: 'pipe' });
+      if (attempt < PUSH_MAX_ATTEMPTS && remainingMs() > 45000) {
+        execSync('sleep 2', { cwd: SITE_DIR, stdio: 'pipe' });
+      }
     }
   }
 
