@@ -238,6 +238,9 @@ function formatBlog(sections, sourceType) {
 // 导致旧代码的「push 失败 → git fetch origin」恢复路径根本跑不通。
 // 除了在 git config 里把 origin 改成 SSH，脚本自身也保留 SSH 优先策略作抵消底。
 const PUSH_SSH_URL = 'git@github.com:Learnfordo/learnfordo.github.io.git';
+// 兼底走 HTTPS 时必须写完整 URL：origin 已被改成 SSH 地址，
+// 直接 `git -c http.proxy=... fetch origin` 根本不会用到 http.proxy。
+const PUSH_HTTPS_URL = 'https://github.com/Learnfordo/learnfordo.github.io.git';
 const PUSH_MAX_ATTEMPTS = 3;
 
 // 定时任务 timeoutSeconds=300。2026-12-10 那次就是因为重试循环无上限地拖到 300s
@@ -300,7 +303,7 @@ console.log(
 function fetchRemoteMain(timeoutMs) {
   const strategies = [
     `git fetch "${PUSH_SSH_URL}" main:refs/remotes/origin/main`,
-    `git ${HTTP_PROXY_ARGS} -c http.version=HTTP/1.1 fetch origin main:refs/remotes/origin/main`,
+    `git ${HTTP_PROXY_ARGS} -c http.version=HTTP/1.1 fetch "${PUSH_HTTPS_URL}" main:refs/remotes/origin/main`,
   ];
   let lastErr;
   for (const cmd of strategies) {
