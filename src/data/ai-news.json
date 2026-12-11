@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-11T04:39:44.190Z",
+  "updatedAt": "2026-12-11T17:07:56.174Z",
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "summary": "via impidev.substack.com",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1344
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Is your son an open source AI hacker?",
+      "summary": "via trustmebrocertificateauthority.com",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 902
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 439
+    },
+    {
+      "date": "2026-12-11",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "summary": "via openface.co",
+      "url": "https://openface.co/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 420
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "summary": "via matduggan.com",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 367
+    },
+    {
+      "date": "2026-12-10",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul",
+      "url": "https://arxiv.org/abs/2612.17347v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring k",
+      "url": "https://arxiv.org/abs/2612.17344v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate",
+      "url": "https://arxiv.org/abs/2612.17340v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events",
+      "url": "https://arxiv.org/abs/2612.17336v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI ",
+      "url": "https://arxiv.org/abs/2612.17333v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival cu",
+      "url": "https://arxiv.org/abs/2612.17326v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the ",
+      "url": "https://arxiv.org/abs/2612.17324v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous",
+      "url": "https://arxiv.org/abs/2612.17322v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "A reliable AI-powered Kaplan-Meier estimator",
+      "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adve",
+      "url": "https://arxiv.org/abs/2612.17321v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the ta",
+      "url": "https://arxiv.org/abs/2612.17319v1",
+      "tags": [],
+      "source": "arXiv"
+    },
     {
       "date": "2026-12-11",
       "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
@@ -308,141 +443,6 @@
       "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
       "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode informatio",
       "url": "https://arxiv.org/abs/2612.13667v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
-      "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to pro",
-      "url": "https://arxiv.org/abs/2612.13660v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
-      "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and",
-      "url": "https://arxiv.org/abs/2612.13658v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
-      "summary": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines w",
-      "url": "https://arxiv.org/abs/2612.13657v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "When Early Offline Evaluation Rejects Better Conversion Models",
-      "summary": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Crite",
-      "url": "https://arxiv.org/abs/2612.13650v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
-      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequenc",
-      "url": "https://arxiv.org/abs/2612.13645v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "via www.lesswrong.com",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 941
-    },
-    {
-      "date": "2026-12-08",
-      "title": "State of AI, 2026",
-      "summary": "via openrouter.ai",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 518
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Local LLM development is here?",
-      "summary": "via blog.klabbet.com",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 417
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "via web.eecs.umich.edu",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 402
-    },
-    {
-      "date": "2026-12-08",
-      "title": "I am curious about the anti-AI motivations",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 251
-    },
-    {
-      "date": "2026-12-08",
-      "title": "SORU: Decoupled-Subtraction Unlearning for Text Sequences in Post-Activation Space",
-      "summary": "Machine unlearning aims to reduce the influence of specified training data on a trained model without retraining it from scratch. In text-sequence unlearning, directly optimizing the forget objective ",
-      "url": "https://arxiv.org/abs/2612.12945v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification",
-      "summary": "Quality grading in the down and feather industry depends on classifying waterfowl samples under the microscope. Classifying these microscopy images with a standard deep learning pipeline runs into two",
-      "url": "https://arxiv.org/abs/2612.12943v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Advancing broad learning through structured feature generation",
-      "summary": "Deep neural networks achieve strong performance in big data scenarios, while requiring extensive iterative parameter optimization, making them inefficient and suboptimal in scarce data scenarios. Broa",
-      "url": "https://arxiv.org/abs/2612.12941v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention",
-      "summary": "In linear attention, pruning channels from recurrent states reduces memory and decoding costs, but uniform pruning can severely degrade retrieval performance. We show that per-head capacity allocation",
-      "url": "https://arxiv.org/abs/2612.12939v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Sharp Minimax Regret for General Classes with Unbounded Weights",
-      "summary": "In online learning, a learner sequentially predicts labels over $T$ rounds, incurring loss at each step. The \\emph{regret} measures the learner's total loss over $T$ rounds relative to the best expert",
-      "url": "https://arxiv.org/abs/2612.12938v1",
       "tags": [],
       "source": "arXiv"
     }
