@@ -248,20 +248,59 @@ const TOTAL_BUDGET_MS = 240000;
 /** 剩余可用预算（毫秒）。 */
 const remainingMs = () => TOTAL_BUDGET_MS - (Date.now() - SCRIPT_START_MS);
 
-// 公司网/DNS 对 github 时通时不通，SSH 默认会干等很久才报错。
-// 这次改动让每次连接 10s 内就失败，把预算留给重试，而不是卡在单次连接上。
+// 公司网直连 github 不通：22/443 全部超时（VPN 内网 DNS 能解析但出不去）。
+// 但本机 Clash（verge-mih，mixed 端口 7897）可以通，实测 `curl -x` 200 / `nc -X 5`
+// 建 22 端口成功。所以启动时探测一下本地代理：有就走代理，没有就直连。
+// 这一步是 2026-12-08~12-11 连续四天失败的真正修复。
+const PROXY_CANDIDATE_PORTS = [7897, 7890, 1080];
+
+function detectLocalProxyPort() {
+  // 环境变量已经指定代理就不用探测了
+  const fromEnv = process.env.ALL_PROXY || process.env.HTTPS_PROXY || process.env.https_proxy;
+  if (fromEnv) return null;
+  for (const port of PROXY_CANDIDATE_PORTS) {
+    try {
+      execSync(`nc -z -G 1 127.0.0.1 ${port}`, { stdio: 'pipe', timeout: 3000 });
+      return port;
+    } catch {
+      /* 端口没人听，试下一个 */
+    }
+  }
+  return null;
+}
+
+const PROXY_PORT = detectLocalProxyPort();
+
+// SSH 连接选项：代理可用就走 SOCKS5（Clash mixed 端口同时支持 http/socks5），
+// 不论走不走代理都加 ConnectTimeout，网络不通时快速失败而不是干等。
+const SSH_OPTS = [
+  'BatchMode=yes',
+  'ConnectTimeout=10',
+  'StrictHostKeyChecking=accept-new',
+  'ServerAliveInterval=5',
+  'ServerAliveCountMax=3',
+  ...(PROXY_PORT === null ? [] : [`ProxyCommand="nc -X 5 -x 127.0.0.1:${PROXY_PORT} %h %p"`]),
+];
+
 const GIT_ENV = {
   ...process.env,
   GIT_TERMINAL_PROMPT: '0',
-  GIT_SSH_COMMAND:
-    'ssh -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=accept-new ' +
-    '-o ServerAliveInterval=5 -o ServerAliveCountMax=3',
+  GIT_SSH_COMMAND: `ssh ${SSH_OPTS.map((o) => `-o ${o}`).join(' ')}`,
 };
+
+// HTTPS 兼底路径（partial clone 懒加载对象也走这里）同样要用代理
+const HTTP_PROXY_ARGS = PROXY_PORT === null ? '' : `-c http.proxy=http://127.0.0.1:${PROXY_PORT}`;
+
+console.log(
+  PROXY_PORT === null
+    ? '🌐 git 直连 127.0.0.1 无本地代理'
+    : `🌐 git 经本地代理 127.0.0.1:${PROXY_PORT}`,
+);
 
 function fetchRemoteMain(timeoutMs) {
   const strategies = [
     `git fetch "${PUSH_SSH_URL}" main:refs/remotes/origin/main`,
-    'git -c http.version=HTTP/1.1 fetch origin main:refs/remotes/origin/main',
+    `git ${HTTP_PROXY_ARGS} -c http.version=HTTP/1.1 fetch origin main:refs/remotes/origin/main`,
   ];
   let lastErr;
   for (const cmd of strategies) {
