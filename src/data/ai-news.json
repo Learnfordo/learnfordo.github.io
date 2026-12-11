@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-10T15:58:31.510Z",
+  "updatedAt": "2026-12-11T04:36:59.051Z",
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 168
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "summary": "via alignment.anthropic.com",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 83
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Artex: AI autonomous penetration testing system",
+      "summary": "via github.com",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 72
+    },
+    {
+      "date": "2026-12-11",
+      "title": "A Show HN with 2 points and no comments got 60 cold emails",
+      "summary": "via eskibars.github.io",
+      "url": "https://eskibars.github.io/eskibars/HN-50694644/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 72
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+      "summary": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselv",
+      "url": "https://arxiv.org/abs/2612.17306v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Random Splits Overstate Knowledge Tracing",
+      "summary": "Knowledge tracing (KT) models predict whether a learner will answer the next question correctly. Public KT benchmarks, including the widely used pyKT protocol, assign whole learners at random to train",
+      "url": "https://arxiv.org/abs/2612.17303v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+      "summary": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor ",
+      "url": "https://arxiv.org/abs/2612.17287v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+      "summary": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in p",
+      "url": "https://arxiv.org/abs/2612.17285v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmet",
+      "url": "https://arxiv.org/abs/2612.17284v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
+      "summary": "Generative AI has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page's own font while every other pixel stays untouched. We argue that meas",
+      "url": "https://arxiv.org/abs/2612.17277v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Intervened partial replay for multi-turn agent trajectory repair",
+      "summary": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and",
+      "url": "https://arxiv.org/abs/2612.17271v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Learning Acoustic Scene Decomposition",
+      "summary": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the lis",
+      "url": "https://arxiv.org/abs/2612.17263v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Combinatorial grammar without lexical conservation in the Voynich codex",
+      "summary": "The early-fifteenth-century Voynich manuscript (Yale University, Beinecke MS 408) contains roughly 38,000 words written in an undeciphered script across botanical, astronomical, anatomical and recipe ",
+      "url": "https://arxiv.org/abs/2612.17262v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
+      "summary": "In GPU-rich language-model pretraining, large concurrent batches can improve hardware utilization, but synchronous training combines them into large batches per optimizer update, leaving fewer optimiz",
+      "url": "https://arxiv.org/abs/2612.17260v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Grafana introduces open-weight models for Observability",
+      "summary": "via grafana.com",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 201
+    },
     {
       "date": "2026-12-10",
       "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
@@ -308,135 +443,6 @@
       "title": "Sharp Minimax Regret for General Classes with Unbounded Weights",
       "summary": "In online learning, a learner sequentially predicts labels over $T$ rounds, incurring loss at each step. The \\emph{regret} measures the learner's total loss over $T$ rounds relative to the best expert",
       "url": "https://arxiv.org/abs/2612.12938v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Syllable-based Tokenization Improves Robustness for Atypical Speech",
-      "summary": "Subword tokenizers for end-to-end speech recognition are commonly orthographic (i.e., byte-pair- or character-based) and reused across encoder/decoder sizes, while the use of phonologically-grounded (",
-      "url": "https://arxiv.org/abs/2612.12935v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
-      "summary": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert",
-      "url": "https://arxiv.org/abs/2612.12933v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "VALLEY: Saddle-Free Quasi-Newton Search for Gravitational-Wave Detector Design",
-      "summary": "We present VALLEY, an efficient saddle-free quasi-Newton trust-region method for stiff, non-convex, differentiable objectives. VALLEY keeps a curvature model in eigendecomposed form, refines it with s",
-      "url": "https://arxiv.org/abs/2612.12932v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews",
-      "summary": "Runtime obstacles can make a robot's current subtask impossible to finish without a collision. Action-level steering keeps the language plan fixed and fails when the target itself is blocked, while ex",
-      "url": "https://arxiv.org/abs/2612.12911v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "FrontierEcon: Can AI Agents Meet the Standards of Economics' Top Five Journals?",
-      "summary": "We introduce FrontierEcon to evaluate whether AI agents can carry out empirical economics studies and support their conclusions with evidence. Economists and AI researchers built the benchmark from 30",
-      "url": "https://arxiv.org/abs/2612.12909v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "summary": "via developers.cloudflare.com",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 113
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "summary": "via zhoujingyu.com",
-      "url": "https://zhoujingyu.com/nedo/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 133
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-      "summary": "via carol-lyh.github.io",
-      "url": "https://carol-lyh.github.io/Jeveration/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 72
-    },
-    {
-      "date": "2026-12-07",
-      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ",
-      "url": "https://arxiv.org/abs/2612.11716v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
-      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met",
-      "url": "https://arxiv.org/abs/2612.11717v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Action Decision Models for Computer Use",
-      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and a",
-      "url": "https://arxiv.org/abs/2612.11711v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co",
-      "url": "https://arxiv.org/abs/2612.11710v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Data-Aware Inductive Miner (Extended Version)",
-      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task",
-      "url": "https://arxiv.org/abs/2612.11704v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-      "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trace",
-      "url": "https://arxiv.org/abs/2612.11691v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
-      "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overe",
-      "url": "https://arxiv.org/abs/2612.11688v1",
       "tags": [],
       "source": "arXiv"
     }
