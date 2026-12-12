@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-12T04:31:08.046Z",
+  "updatedAt": "2026-12-12T16:03:46.411Z",
   "items": [
     {
-      "date": "2026-12-11",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "via impidev.substack.com",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "date": "2026-12-12",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "summary": "via www.danshapiro.com",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 1881
+      "score": 440
     },
     {
       "date": "2026-12-11",
@@ -21,40 +21,18 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 1236
+      "score": 1610
     },
     {
       "date": "2026-12-11",
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "summary": "via openface.co",
-      "url": "https://openface.co/",
+      "title": "Ask HN: Technical books for learning AI?",
+      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes in",
+      "url": "https://news.ycombinator.com/item?id=50854831",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 929
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 387
-    },
-    {
-      "date": "2026-12-11",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "summary": "via artificialanalysis.ai",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 311
+      "score": 286
     },
     {
       "date": "2026-12-10",
@@ -135,6 +113,50 @@
       "url": "https://arxiv.org/abs/2612.17319v1",
       "tags": [],
       "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "summary": "via impidev.substack.com",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1881
+    },
+    {
+      "date": "2026-12-11",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "summary": "via openface.co",
+      "url": "https://openface.co/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 929
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 387
+    },
+    {
+      "date": "2026-12-11",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "summary": "via artificialanalysis.ai",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 311
     },
     {
       "date": "2026-12-11",
@@ -438,22 +460,6 @@
       ],
       "source": "HN",
       "score": 183
-    },
-    {
-      "date": "2026-12-08",
-      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, ",
-      "url": "https://arxiv.org/abs/2612.13684v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3",
-      "url": "https://arxiv.org/abs/2612.13678v1",
-      "tags": [],
-      "source": "arXiv"
     }
   ]
 }
