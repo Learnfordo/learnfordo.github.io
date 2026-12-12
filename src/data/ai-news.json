@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:07:56.174Z",
+  "updatedAt": "2026-12-12T04:31:08.046Z",
   "items": [
     {
       "date": "2026-12-11",
@@ -10,29 +10,18 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 1344
+      "score": 1881
     },
     {
       "date": "2026-12-11",
-      "title": "Is your son an open source AI hacker?",
-      "summary": "via trustmebrocertificateauthority.com",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "title": "GPT-6.3 Astra",
+      "summary": "via openai.com",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 902
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 439
+      "score": 1236
     },
     {
       "date": "2026-12-11",
@@ -43,18 +32,29 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 420
+      "score": 929
     },
     {
       "date": "2026-12-11",
-      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-      "summary": "via matduggan.com",
-      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 367
+      "score": 387
+    },
+    {
+      "date": "2026-12-11",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "summary": "via artificialanalysis.ai",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 311
     },
     {
       "date": "2026-12-10",
@@ -135,6 +135,39 @@
       "url": "https://arxiv.org/abs/2612.17319v1",
       "tags": [],
       "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Is your son an open source AI hacker?",
+      "summary": "via trustmebrocertificateauthority.com",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 902
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 439
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "summary": "via matduggan.com",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 367
     },
     {
       "date": "2026-12-11",
@@ -419,30 +452,6 @@
       "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
       "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3",
       "url": "https://arxiv.org/abs/2612.13678v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL",
-      "url": "https://arxiv.org/abs/2612.13675v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition f",
-      "url": "https://arxiv.org/abs/2612.13673v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
-      "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode informatio",
-      "url": "https://arxiv.org/abs/2612.13667v1",
       "tags": [],
       "source": "arXiv"
     }
