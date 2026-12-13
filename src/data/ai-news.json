@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-12T16:03:46.411Z",
+  "updatedAt": "2026-12-13T04:43:34.324Z",
   "items": [
     {
+      "date": "2026-12-13",
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "summary": "via www.tomshardware.com",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 102
+    },
+    {
       "date": "2026-12-12",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "via www.danshapiro.com",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "summary": "via math.mit.edu",
+      "url": "https://math.mit.edu/~drew/erh/",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 440
+      "score": 248
     },
     {
-      "date": "2026-12-11",
-      "title": "GPT-6.3 Astra",
-      "summary": "via openai.com",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "date": "2026-12-12",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "summary": "via github.com",
+      "url": "https://github.com/tuct/alpstuga-esphome",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 1610
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Ask HN: Technical books for learning AI?",
-      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes in",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 286
+      "score": 89
     },
     {
       "date": "2026-12-10",
@@ -113,6 +113,50 @@
       "url": "https://arxiv.org/abs/2612.17319v1",
       "tags": [],
       "source": "arXiv"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "A Brain Tumor Patient's Journey",
+      "summary": "via www.denizcemonduygu.com",
+      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 82
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "summary": "via www.danshapiro.com",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 440
+    },
+    {
+      "date": "2026-12-11",
+      "title": "GPT-6.3 Astra",
+      "summary": "via openai.com",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1610
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Ask HN: Technical books for learning AI?",
+      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes in",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 286
     },
     {
       "date": "2026-12-11",
@@ -422,44 +466,6 @@
       "url": "https://arxiv.org/abs/2612.15449v1",
       "tags": [],
       "source": "arXiv"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
-      "summary": "Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems",
-      "url": "https://arxiv.org/abs/2612.15448v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
-      "summary": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an i",
-      "url": "https://arxiv.org/abs/2612.15445v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "via weightspacelabs.ai",
-      "url": "https://weightspacelabs.ai/theta/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 584
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-      "summary": "via www.rollingstone.com",
-      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 183
     }
   ]
 }
