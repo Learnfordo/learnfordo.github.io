@@ -1,39 +1,6 @@
 {
-  "updatedAt": "2026-12-13T04:43:34.324Z",
+  "updatedAt": "2026-12-13T12:35:05.768Z",
   "items": [
-    {
-      "date": "2026-12-13",
-      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-      "summary": "via www.tomshardware.com",
-      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 102
-    },
-    {
-      "date": "2026-12-12",
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "summary": "via math.mit.edu",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 248
-    },
-    {
-      "date": "2026-12-12",
-      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-      "summary": "via github.com",
-      "url": "https://github.com/tuct/alpstuga-esphome",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 89
-    },
     {
       "date": "2026-12-10",
       "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
@@ -113,6 +80,39 @@
       "url": "https://arxiv.org/abs/2612.17319v1",
       "tags": [],
       "source": "arXiv"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "summary": "via www.tomshardware.com",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 102
+    },
+    {
+      "date": "2026-12-12",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "summary": "via math.mit.edu",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 248
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "summary": "via github.com",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 89
     },
     {
       "date": "2026-12-10",
