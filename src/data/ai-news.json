@@ -1,6 +1,130 @@
 {
-  "updatedAt": "2026-12-13T15:00:53.316Z",
+  "updatedAt": "2026-12-14T04:30:44.191Z",
   "items": [
+    {
+      "date": "2026-12-14",
+      "title": "Young viewers are losing interest in AI-made content",
+      "summary": "via kidscreen.com",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 195
+    },
+    {
+      "date": "2026-12-13",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "summary": "via www.sid.ai",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 376
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "summary": "via github.com",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 273
+    },
+    {
+      "date": "2026-12-12",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "summary": "via mlq.ai",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 487
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals",
+      "summary": "Ethical response refusals are a key mechanism for aligning large language models (LLMs) with safety constraints, yet recent evidence shows that users systematically penalize such refusals in comparati",
+      "url": "https://arxiv.org/abs/2612.18514v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "The VC-dimension of vertex-bounded polytopes",
+      "summary": "We determine, up to universal constants, the VC-dimension $V(d,k)$ of full-dimensional polytopes in $\\mathbb{R}^d$ with at most $k$ vertices: \\[ V(d,k)\\asymp dk\\log_2\\binom{k}{d}, \\qquad d\\ge 4,\\quad ",
+      "url": "https://arxiv.org/abs/2612.18511v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations",
+      "summary": "Developing robotic controllers for multi-stage manipulation requires both efficient learning and precise, reactive motion execution. Existing neural motion planners rely on imitating costly trajectory",
+      "url": "https://arxiv.org/abs/2612.18506v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "FIND: Boosting Gloss-Free Sign Language Translation with Fine-Grained Action Descriptions",
+      "summary": "Accurate sign language translation (SLT) relies on a precise understanding of sign actions. While gloss-based supervision has demonstrated empirical gains in SLT performance, its costly expert annotat",
+      "url": "https://arxiv.org/abs/2612.18503v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhy",
+      "url": "https://arxiv.org/abs/2612.18501v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "EO-DINO: Self-Distillation with No Labels for Earth Observation",
+      "summary": "We introduce EO-DINO, an Earth observation foundation model that extends DINO-style self-distillation to optical and radar imagery through sensor-specific inputs and a shared encoder. The model combin",
+      "url": "https://arxiv.org/abs/2612.18500v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "ResGate: A Category Firewall for Selectively Serving Abliterated Language Models",
+      "summary": "Standard language models frequently refuse legitimate cybersecurity prompts, leading security researchers to remove refusal directions from open-weight models (\"abliteration\"). However, an abliterated",
+      "url": "https://arxiv.org/abs/2612.18498v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Last-Iterate Central Limit Theorems for Stochastic Extragradient with Variable Stepsize Scaling in Bilinear Saddle-Point Optimization",
+      "summary": "Minimax optimization provides a general framework for problems involving two groups of variables with opposing objectives. Even bilinear interaction between these variables can generate rotational dyn",
+      "url": "https://arxiv.org/abs/2612.18494v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses",
+      "summary": "Indexed-block accesses, where each index identifies a contiguous sequence of elements in memory rather than a single element, arise in data-intensive workloads such as graph processing and LLM inferen",
+      "url": "https://arxiv.org/abs/2612.18491v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Recursive Dense Retrieval",
+      "summary": "Recursive retrieval comes in several flavors: single-hop retrieval iteratively expands context around one concept, whereas multi-hop retrieval continues an evidence chain (depth) and/or searches for c",
+      "url": "https://arxiv.org/abs/2612.18472v1",
+      "tags": [],
+      "source": "arXiv"
+    },
     {
       "date": "2026-12-10",
       "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
@@ -340,130 +464,6 @@
       "title": "Learning Acoustic Scene Decomposition",
       "summary": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the lis",
       "url": "https://arxiv.org/abs/2612.17263v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Combinatorial grammar without lexical conservation in the Voynich codex",
-      "summary": "The early-fifteenth-century Voynich manuscript (Yale University, Beinecke MS 408) contains roughly 38,000 words written in an undeciphered script across botanical, astronomical, anatomical and recipe ",
-      "url": "https://arxiv.org/abs/2612.17262v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
-      "summary": "In GPU-rich language-model pretraining, large concurrent batches can improve hardware utilization, but synchronous training combines them into large batches per optimizer update, leaving fewer optimiz",
-      "url": "https://arxiv.org/abs/2612.17260v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Grafana introduces open-weight models for Observability",
-      "summary": "via grafana.com",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 203
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "summary": "via github.com",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 295
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "summary": "via ollyconn.com",
-      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 124
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-      "summary": "via github.com",
-      "url": "https://github.com/apple-aiml-research/ml-simplefold",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 62
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Dis",
-      "url": "https://arxiv.org/abs/2612.15491v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "On the science of autonomous research and discovery I",
-      "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance o",
-      "url": "https://arxiv.org/abs/2612.15488v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These a",
-      "url": "https://arxiv.org/abs/2612.15487v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
-      "summary": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodo",
-      "url": "https://arxiv.org/abs/2612.15475v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
-      "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads",
-      "url": "https://arxiv.org/abs/2612.15470v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
-      "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently",
-      "url": "https://arxiv.org/abs/2612.15467v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
-      "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recen",
-      "url": "https://arxiv.org/abs/2612.15466v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
-      "summary": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language mod",
-      "url": "https://arxiv.org/abs/2612.15449v1",
       "tags": [],
       "source": "arXiv"
     }
