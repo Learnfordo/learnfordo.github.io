@@ -1,6 +1,97 @@
 {
-  "updatedAt": "2026-12-14T04:30:44.191Z",
+  "updatedAt": "2026-12-14T16:20:50.319Z",
   "items": [
+    {
+      "date": "2026-12-14",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "summary": "The last couple of years have been exhausting for me as I&#x27;ve been split between trying to convince myself that a big part of the AI hype is partl",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 137
+    },
+    {
+      "date": "2026-12-11",
+      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+      "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineer",
+      "url": "https://arxiv.org/abs/2612.19037v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adap",
+      "url": "https://arxiv.org/abs/2612.19034v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+      "summary": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalise",
+      "url": "https://arxiv.org/abs/2612.19031v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "EigenMark : Robust and Undetectable Image Watermarking",
+      "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered late",
+      "url": "https://arxiv.org/abs/2612.19030v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+      "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in dat",
+      "url": "https://arxiv.org/abs/2612.19029v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+      "summary": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendere",
+      "url": "https://arxiv.org/abs/2612.19027v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+      "summary": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful fo",
+      "url": "https://arxiv.org/abs/2612.19026v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+      "summary": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, ",
+      "url": "https://arxiv.org/abs/2612.19022v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and the",
+      "url": "https://arxiv.org/abs/2612.19018v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+      "summary": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-",
+      "url": "https://arxiv.org/abs/2612.19017v1",
+      "tags": [],
+      "source": "arXiv"
+    },
     {
       "date": "2026-12-14",
       "title": "Young viewers are losing interest in AI-made content",
@@ -369,103 +460,6 @@
       ],
       "source": "HN",
       "score": 174
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Pretraining Data Can Play a Large Role in Misalignment",
-      "summary": "via alignment.anthropic.com",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 83
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Artex: AI autonomous penetration testing system",
-      "summary": "via github.com",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 73
-    },
-    {
-      "date": "2026-12-11",
-      "title": "A Show HN with 2 points and no comments got 60 cold emails",
-      "summary": "via eskibars.github.io",
-      "url": "https://eskibars.github.io/eskibars/HN-50694644/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 73
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
-      "summary": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselv",
-      "url": "https://arxiv.org/abs/2612.17306v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Random Splits Overstate Knowledge Tracing",
-      "summary": "Knowledge tracing (KT) models predict whether a learner will answer the next question correctly. Public KT benchmarks, including the widely used pyKT protocol, assign whole learners at random to train",
-      "url": "https://arxiv.org/abs/2612.17303v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
-      "summary": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor ",
-      "url": "https://arxiv.org/abs/2612.17287v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
-      "summary": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in p",
-      "url": "https://arxiv.org/abs/2612.17285v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-      "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmet",
-      "url": "https://arxiv.org/abs/2612.17284v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
-      "summary": "Generative AI has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page's own font while every other pixel stays untouched. We argue that meas",
-      "url": "https://arxiv.org/abs/2612.17277v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Intervened partial replay for multi-turn agent trajectory repair",
-      "summary": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and",
-      "url": "https://arxiv.org/abs/2612.17271v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Learning Acoustic Scene Decomposition",
-      "summary": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the lis",
-      "url": "https://arxiv.org/abs/2612.17263v1",
-      "tags": [],
-      "source": "arXiv"
     }
   ]
 }
