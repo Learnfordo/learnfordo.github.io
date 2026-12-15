@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-14T16:20:50.319Z",
+  "updatedAt": "2026-12-15T20:53:20.630Z",
   "items": [
+    {
+      "date": "2026-12-15",
+      "title": "Go Contributions in the LLM Era",
+      "summary": "via go.dev",
+      "url": "https://go.dev/blog/llm-era",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 205
+    },
+    {
+      "date": "2026-12-15",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "summary": "via jo3-l.dev",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 113
+    },
+    {
+      "date": "2026-12-15",
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "summary": "via help.openai.com",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 110
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+      "summary": "via raw.githubusercontent.com",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 65
+    },
+    {
+      "date": "2026-12-14",
+      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+      "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid con",
+      "url": "https://arxiv.org/abs/2612.22962v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+      "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), r",
+      "url": "https://arxiv.org/abs/2612.22960v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-act",
+      "url": "https://arxiv.org/abs/2612.22959v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+      "summary": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism ca",
+      "url": "https://arxiv.org/abs/2612.22953v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+      "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-an",
+      "url": "https://arxiv.org/abs/2612.22952v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolvi",
+      "url": "https://arxiv.org/abs/2612.22951v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+      "summary": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failur",
+      "url": "https://arxiv.org/abs/2612.22939v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+      "summary": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache o",
+      "url": "https://arxiv.org/abs/2612.22935v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "summary": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-",
+      "url": "https://arxiv.org/abs/2612.22933v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "The minimax regret of convex bandits on an interval",
+      "summary": "We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret aga",
+      "url": "https://arxiv.org/abs/2612.22929v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "summary": "via apnews.com",
+      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 157
+    },
     {
       "date": "2026-12-14",
       "title": "Ask HN: How do you deal with AI anxiety?",
@@ -295,171 +430,6 @@
       "url": "https://arxiv.org/abs/2612.17319v1",
       "tags": [],
       "source": "arXiv"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-      "summary": "via www.tomshardware.com",
-      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 102
-    },
-    {
-      "date": "2026-12-12",
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "summary": "via math.mit.edu",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 248
-    },
-    {
-      "date": "2026-12-12",
-      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-      "summary": "via github.com",
-      "url": "https://github.com/tuct/alpstuga-esphome",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 89
-    },
-    {
-      "date": "2026-12-10",
-      "title": "A Brain Tumor Patient's Journey",
-      "summary": "via www.denizcemonduygu.com",
-      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 82
-    },
-    {
-      "date": "2026-12-12",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "via www.danshapiro.com",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 440
-    },
-    {
-      "date": "2026-12-11",
-      "title": "GPT-6.3 Astra",
-      "summary": "via openai.com",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1610
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Ask HN: Technical books for learning AI?",
-      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes in",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 286
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "via impidev.substack.com",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1881
-    },
-    {
-      "date": "2026-12-11",
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "summary": "via openface.co",
-      "url": "https://openface.co/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 929
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 387
-    },
-    {
-      "date": "2026-12-11",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "summary": "via artificialanalysis.ai",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 311
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Is your son an open source AI hacker?",
-      "summary": "via trustmebrocertificateauthority.com",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 902
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 439
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-      "summary": "via matduggan.com",
-      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 367
-    },
-    {
-      "date": "2026-12-11",
-      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 174
     }
   ]
 }
