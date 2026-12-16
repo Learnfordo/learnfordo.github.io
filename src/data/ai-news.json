@@ -1,6 +1,97 @@
 {
-  "updatedAt": "2026-12-15T20:53:20.630Z",
+  "updatedAt": "2026-12-16T04:31:09.644Z",
   "items": [
+    {
+      "date": "2026-12-16",
+      "title": "Way faster lossless compression with LLMs",
+      "summary": "via blog.voyageai.com",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 53
+    },
+    {
+      "date": "2026-12-15",
+      "title": "The Complexity of ReLU Network Surjectivity",
+      "summary": "A ReLU network is surjective if it attains every real vector in its output space. We prove that deciding surjectivity for a ReLU network with rational weights and biases, one hidden layer, an affine o",
+      "url": "https://arxiv.org/abs/2612.24241v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+      "summary": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution rema",
+      "url": "https://arxiv.org/abs/2612.24235v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models",
+      "summary": "Text rendering in text-to-image diffusion models has advanced substantially. However, existing open-source models struggle with under-represented scripts such as Arabic, even when their text encoders ",
+      "url": "https://arxiv.org/abs/2612.24234v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "AISS: An Ontology for Aircraft Turnaround Operations and Event Confirmation",
+      "summary": "During aircraft turnaround, airport partners need to know which operations can proceed, which resources they require, and what evidence confirms that their prerequisites have been met. We present the ",
+      "url": "https://arxiv.org/abs/2612.24231v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Optimal Rates for Distribution Learning with Flow Matching on Compact Domains",
+      "summary": "We study flow matching with linear Gaussian interpolation for target densities on $[0,1]^d$, $d\\ge3$, that are bounded away from zero and Hölder smooth of order $s\\ge1$ up to the boundary. As $t\\uparr",
+      "url": "https://arxiv.org/abs/2612.24225v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "A Faster Algorithm and a Lower Bound for Multiplying a Real Matrix by Its Transpose",
+      "summary": "We study the cost of computing $AA^T$ for a real matrix $A$ relative to the cost of a general matrix product when both are computed by Strassen-type recursion. The best published algorithms achieve th",
+      "url": "https://arxiv.org/abs/2612.24224v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "SPOT: Spotting Product incOnsistencies Through Multimodal Representation Learning",
+      "summary": "Grounded multimodal systems presuppose that the evidence they consume is mutually supporting--that visual and textual elements describing the same entity agree. Verifying that this holds is a fundamen",
+      "url": "https://arxiv.org/abs/2612.24215v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality",
+      "summary": "Embodied agents in extended reality (XR) should be able to understand and generate movement, respond to complex requests, and acquire new skills from demonstrations. We propose (1) a modular target ar",
+      "url": "https://arxiv.org/abs/2612.24210v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity",
+      "summary": "Uncertainty in Language Model (LM) answers is commonly decomposed into aleatoric uncertainty, arising from ambiguity in the question, and epistemic uncertainty, arising from missing model knowledge. E",
+      "url": "https://arxiv.org/abs/2612.24203v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Velocity-Profile Rescheduling of Pretrained Flow-Matching Image Generators at Small Step Budgets",
+      "summary": "Flow-matching image generators sample by integrating an ordinary differential equation, and every integration step costs one network function evaluation (NFE). The study evaluates velocity-profile res",
+      "url": "https://arxiv.org/abs/2612.24199v1",
+      "tags": [],
+      "source": "arXiv"
+    },
     {
       "date": "2026-12-15",
       "title": "Go Contributions in the LLM Era",
@@ -10,7 +101,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 205
+      "score": 365
     },
     {
       "date": "2026-12-15",
@@ -21,7 +112,18 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 113
+      "score": 176
+    },
+    {
+      "date": "2026-12-15",
+      "title": "AI was cheap until we couldn't work without it",
+      "summary": "via www.thepricer.org",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 132
     },
     {
       "date": "2026-12-15",
@@ -332,102 +434,6 @@
       "title": "Last-Iterate Central Limit Theorems for Stochastic Extragradient with Variable Stepsize Scaling in Bilinear Saddle-Point Optimization",
       "summary": "Minimax optimization provides a general framework for problems involving two groups of variables with opposing objectives. Even bilinear interaction between these variables can generate rotational dyn",
       "url": "https://arxiv.org/abs/2612.18494v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses",
-      "summary": "Indexed-block accesses, where each index identifies a contiguous sequence of elements in memory rather than a single element, arise in data-intensive workloads such as graph processing and LLM inferen",
-      "url": "https://arxiv.org/abs/2612.18491v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Recursive Dense Retrieval",
-      "summary": "Recursive retrieval comes in several flavors: single-hop retrieval iteratively expands context around one concept, whereas multi-hop retrieval continues an evidence chain (depth) and/or searches for c",
-      "url": "https://arxiv.org/abs/2612.18472v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul",
-      "url": "https://arxiv.org/abs/2612.17347v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
-      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring k",
-      "url": "https://arxiv.org/abs/2612.17344v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
-      "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate",
-      "url": "https://arxiv.org/abs/2612.17340v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Agentic Video Motion Editing with Point Tracks",
-      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events",
-      "url": "https://arxiv.org/abs/2612.17336v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI ",
-      "url": "https://arxiv.org/abs/2612.17333v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
-      "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival cu",
-      "url": "https://arxiv.org/abs/2612.17326v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
-      "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the ",
-      "url": "https://arxiv.org/abs/2612.17324v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
-      "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous",
-      "url": "https://arxiv.org/abs/2612.17322v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "A reliable AI-powered Kaplan-Meier estimator",
-      "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adve",
-      "url": "https://arxiv.org/abs/2612.17321v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
-      "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the ta",
-      "url": "https://arxiv.org/abs/2612.17319v1",
       "tags": [],
       "source": "arXiv"
     }
