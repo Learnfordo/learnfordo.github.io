@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-16T04:31:09.644Z",
+  "updatedAt": "2026-12-16T12:52:57.750Z",
   "items": [
+    {
+      "date": "2026-12-16",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "summary": "via krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 284
+    },
+    {
+      "date": "2026-12-16",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "summary": "via radaibench.org",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 262
+    },
     {
       "date": "2026-12-16",
       "title": "Way faster lossless compression with LLMs",
@@ -10,7 +32,109 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 53
+      "score": 154
+    },
+    {
+      "date": "2026-12-15",
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i",
+      "url": "https://arxiv.org/abs/2612.25148v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot",
+      "url": "https://arxiv.org/abs/2612.25144v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+      "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challengi",
+      "url": "https://arxiv.org/abs/2612.25141v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+      "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights sep",
+      "url": "https://arxiv.org/abs/2612.25139v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "The Case for Machine Cognition",
+      "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on the",
+      "url": "https://arxiv.org/abs/2612.25135v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Training for Track &amp; Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+      "summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they p",
+      "url": "https://arxiv.org/abs/2612.25133v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+      "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We a",
+      "url": "https://arxiv.org/abs/2612.25128v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). Ho",
+      "url": "https://arxiv.org/abs/2612.25122v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
+      "summary": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models ",
+      "url": "https://arxiv.org/abs/2612.25112v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+      "summary": "Continual model merging aims to merge multiple task-specific models in a streaming manner, yielding a merged model that achieves strong overall performance across all tasks. However, existing methods ",
+      "url": "https://arxiv.org/abs/2612.25108v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Go Contributions in the LLM Era",
+      "summary": "via go.dev",
+      "url": "https://go.dev/blog/llm-era",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 459
+    },
+    {
+      "date": "2026-12-15",
+      "title": "AI was cheap until we couldn't work without it",
+      "summary": "via www.thepricer.org",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 297
     },
     {
       "date": "2026-12-15",
@@ -94,17 +218,6 @@
     },
     {
       "date": "2026-12-15",
-      "title": "Go Contributions in the LLM Era",
-      "summary": "via go.dev",
-      "url": "https://go.dev/blog/llm-era",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 365
-    },
-    {
-      "date": "2026-12-15",
       "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
       "summary": "via jo3-l.dev",
       "url": "https://jo3-l.dev/posts/chonky-sdk/",
@@ -113,17 +226,6 @@
       ],
       "source": "HN",
       "score": 176
-    },
-    {
-      "date": "2026-12-15",
-      "title": "AI was cheap until we couldn't work without it",
-      "summary": "via www.thepricer.org",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 132
     },
     {
       "date": "2026-12-15",
@@ -326,114 +428,6 @@
       "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
       "summary": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-",
       "url": "https://arxiv.org/abs/2612.19017v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Young viewers are losing interest in AI-made content",
-      "summary": "via kidscreen.com",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 195
-    },
-    {
-      "date": "2026-12-13",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "summary": "via www.sid.ai",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 376
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "summary": "via github.com",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 273
-    },
-    {
-      "date": "2026-12-12",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "summary": "via mlq.ai",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 487
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals",
-      "summary": "Ethical response refusals are a key mechanism for aligning large language models (LLMs) with safety constraints, yet recent evidence shows that users systematically penalize such refusals in comparati",
-      "url": "https://arxiv.org/abs/2612.18514v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "The VC-dimension of vertex-bounded polytopes",
-      "summary": "We determine, up to universal constants, the VC-dimension $V(d,k)$ of full-dimensional polytopes in $\\mathbb{R}^d$ with at most $k$ vertices: \\[ V(d,k)\\asymp dk\\log_2\\binom{k}{d}, \\qquad d\\ge 4,\\quad ",
-      "url": "https://arxiv.org/abs/2612.18511v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations",
-      "summary": "Developing robotic controllers for multi-stage manipulation requires both efficient learning and precise, reactive motion execution. Existing neural motion planners rely on imitating costly trajectory",
-      "url": "https://arxiv.org/abs/2612.18506v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "FIND: Boosting Gloss-Free Sign Language Translation with Fine-Grained Action Descriptions",
-      "summary": "Accurate sign language translation (SLT) relies on a precise understanding of sign actions. While gloss-based supervision has demonstrated empirical gains in SLT performance, its costly expert annotat",
-      "url": "https://arxiv.org/abs/2612.18503v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-      "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhy",
-      "url": "https://arxiv.org/abs/2612.18501v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "EO-DINO: Self-Distillation with No Labels for Earth Observation",
-      "summary": "We introduce EO-DINO, an Earth observation foundation model that extends DINO-style self-distillation to optical and radar imagery through sensor-specific inputs and a shared encoder. The model combin",
-      "url": "https://arxiv.org/abs/2612.18500v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "ResGate: A Category Firewall for Selectively Serving Abliterated Language Models",
-      "summary": "Standard language models frequently refuse legitimate cybersecurity prompts, leading security researchers to remove refusal directions from open-weight models (\"abliteration\"). However, an abliterated",
-      "url": "https://arxiv.org/abs/2612.18498v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Last-Iterate Central Limit Theorems for Stochastic Extragradient with Variable Stepsize Scaling in Bilinear Saddle-Point Optimization",
-      "summary": "Minimax optimization provides a general framework for problems involving two groups of variables with opposing objectives. Even bilinear interaction between these variables can generate rotational dyn",
-      "url": "https://arxiv.org/abs/2612.18494v1",
       "tags": [],
       "source": "arXiv"
     }
