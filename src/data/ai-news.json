@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-17T04:31:34.297Z",
+  "updatedAt": "2026-12-17T07:45:21.130Z",
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "summary": "via proofsandprompts.com",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 238
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean ",
+      "url": "https://arxiv.org/abs/2612.27231v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while",
+      "url": "https://arxiv.org/abs/2612.27227v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receivin",
+      "url": "https://arxiv.org/abs/2612.27226v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems se",
+      "url": "https://arxiv.org/abs/2612.27220v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, howe",
+      "url": "https://arxiv.org/abs/2612.27215v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with",
+      "url": "https://arxiv.org/abs/2612.27214v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so vi",
+      "url": "https://arxiv.org/abs/2612.27211v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generati",
+      "url": "https://arxiv.org/abs/2612.27198v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered duri",
+      "url": "https://arxiv.org/abs/2612.27189v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts ",
+      "url": "https://arxiv.org/abs/2612.27167v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "summary": "via github.com",
+      "url": "https://github.com/saadkamal/opensky",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 498
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "summary": "via www.allstate.com",
+      "url": "https://www.allstate.com/serviceupdate",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 489
+    },
+    {
+      "date": "2026-12-16",
+      "title": "AI undermines decades of research on effective problem solving",
+      "summary": "via www.fast.ai",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 470
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "summary": "via wisdomtable.ai",
+      "url": "https://wisdomtable.ai/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 258
+    },
     {
       "date": "2026-12-16",
       "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
@@ -91,50 +226,6 @@
       ],
       "source": "HN",
       "score": 1195
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "summary": "via github.com",
-      "url": "https://github.com/saadkamal/opensky",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 464
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "summary": "via www.allstate.com",
-      "url": "https://www.allstate.com/serviceupdate",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 456
-    },
-    {
-      "date": "2026-12-16",
-      "title": "AI undermines decades of research on effective problem solving",
-      "summary": "via www.fast.ai",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 416
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "summary": "via wisdomtable.ai",
-      "url": "https://wisdomtable.ai/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 185
     },
     {
       "date": "2026-12-16",
@@ -340,103 +431,6 @@
       "title": "AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity",
       "summary": "Uncertainty in Language Model (LM) answers is commonly decomposed into aleatoric uncertainty, arising from ambiguity in the question, and epistemic uncertainty, arising from missing model knowledge. E",
       "url": "https://arxiv.org/abs/2612.24203v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Velocity-Profile Rescheduling of Pretrained Flow-Matching Image Generators at Small Step Budgets",
-      "summary": "Flow-matching image generators sample by integrating an ordinary differential equation, and every integration step costs one network function evaluation (NFE). The study evaluates velocity-profile res",
-      "url": "https://arxiv.org/abs/2612.24199v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "summary": "via jo3-l.dev",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 176
-    },
-    {
-      "date": "2026-12-15",
-      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-      "summary": "via help.openai.com",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 110
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
-      "summary": "via raw.githubusercontent.com",
-      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 65
-    },
-    {
-      "date": "2026-12-14",
-      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
-      "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid con",
-      "url": "https://arxiv.org/abs/2612.22962v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
-      "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), r",
-      "url": "https://arxiv.org/abs/2612.22960v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
-      "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-act",
-      "url": "https://arxiv.org/abs/2612.22959v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
-      "summary": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism ca",
-      "url": "https://arxiv.org/abs/2612.22953v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
-      "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-an",
-      "url": "https://arxiv.org/abs/2612.22952v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolvi",
-      "url": "https://arxiv.org/abs/2612.22951v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
-      "summary": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failur",
-      "url": "https://arxiv.org/abs/2612.22939v1",
       "tags": [],
       "source": "arXiv"
     }
