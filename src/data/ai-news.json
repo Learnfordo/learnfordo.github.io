@@ -1,6 +1,130 @@
 {
-  "updatedAt": "2026-12-18T04:30:50.342Z",
+  "updatedAt": "2026-12-18T07:12:03.376Z",
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of di",
+      "url": "https://arxiv.org/abs/2612.29450v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We s",
+      "url": "https://arxiv.org/abs/2612.29447v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error ",
+      "url": "https://arxiv.org/abs/2612.29444v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Joint Discrete Diffusion",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra",
+      "url": "https://arxiv.org/abs/2612.29437v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two",
+      "url": "https://arxiv.org/abs/2612.29435v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable ",
+      "url": "https://arxiv.org/abs/2612.29429v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, ho",
+      "url": "https://arxiv.org/abs/2612.29424v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+      "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather",
+      "url": "https://arxiv.org/abs/2612.29421v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Executable annotations of SAE features",
+      "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at na",
+      "url": "https://arxiv.org/abs/2612.29416v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during si",
+      "url": "https://arxiv.org/abs/2612.29415v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "summary": "Hey,Long time lurker here.I simply don&#x27;t know where to ask for advice.\nMy company&#x27;s billing email, where ALL subscriptions and bills l",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 686
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Claude Conjectures",
+      "summary": "via www.anthropic.com",
+      "url": "https://www.anthropic.com/conjectures",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 563
+    },
+    {
+      "date": "2026-12-17",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "summary": "via www.terra.security",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 432
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "summary": "via support.google.com",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 229
+    },
     {
       "date": "2026-12-17",
       "title": "DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)",
@@ -80,50 +204,6 @@
       "url": "https://arxiv.org/abs/2612.28439v1",
       "tags": [],
       "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "summary": "Hey,Long time lurker here.I simply don&#x27;t know where to ask for advice.\nMy company&#x27;s billing email, where ALL subscriptions and bills l",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 657
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Claude Conjectures",
-      "summary": "via www.anthropic.com",
-      "url": "https://www.anthropic.com/conjectures",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 534
-    },
-    {
-      "date": "2026-12-17",
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "summary": "via www.terra.security",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 386
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "summary": "via support.google.com",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 130
     },
     {
       "date": "2026-12-17",
@@ -350,95 +430,6 @@
       ],
       "source": "HN",
       "score": 1195
-    },
-    {
-      "date": "2026-12-16",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "summary": "via krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 284
-    },
-    {
-      "date": "2026-12-16",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "summary": "via radaibench.org",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 262
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Way faster lossless compression with LLMs",
-      "summary": "via blog.voyageai.com",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 154
-    },
-    {
-      "date": "2026-12-15",
-      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i",
-      "url": "https://arxiv.org/abs/2612.25148v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
-      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot",
-      "url": "https://arxiv.org/abs/2612.25144v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
-      "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challengi",
-      "url": "https://arxiv.org/abs/2612.25141v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-      "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights sep",
-      "url": "https://arxiv.org/abs/2612.25139v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "The Case for Machine Cognition",
-      "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on the",
-      "url": "https://arxiv.org/abs/2612.25135v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Training for Track &amp; Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
-      "summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they p",
-      "url": "https://arxiv.org/abs/2612.25133v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
-      "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We a",
-      "url": "https://arxiv.org/abs/2612.25128v1",
-      "tags": [],
-      "source": "arXiv"
     }
   ]
 }
