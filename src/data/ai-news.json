@@ -1,6 +1,130 @@
 {
-  "updatedAt": "2026-12-17T07:45:21.130Z",
+  "updatedAt": "2026-12-18T04:30:50.342Z",
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)",
+      "summary": "Contrastive learning has become a prominent deep graph clustering paradigm by aligning augmented views to learn cluster-friendly representations. Despite their success, existing methods still suffer f",
+      "url": "https://arxiv.org/abs/2612.28483v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation",
+      "summary": "Multi-teacher on-policy distillation (MOPD) consolidates the capabilities of multiple domain experts to build a single model that can perform tasks across these domains. However, existing MOPD methods",
+      "url": "https://arxiv.org/abs/2612.28478v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+      "summary": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing sho",
+      "url": "https://arxiv.org/abs/2612.28470v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
+      "summary": "Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that wh",
+      "url": "https://arxiv.org/abs/2612.28456v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Probabilistic Estimation of Vehicle Speed for Autonomous Vehicles using Deep Kernel Learning",
+      "summary": "Perception systems of autonomous vehicles (AVs) play a crucial role in achieving different levels of autonomy and interpreting information from complex traffic environments. The inherent uncertainties",
+      "url": "https://arxiv.org/abs/2612.28453v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Operator representations of maximal-update limits for neural networks and pathwise continuous couplings with uniform error bounds on compacta",
+      "summary": "We construct the infinite-width activation fields of neural networks trained under the maximal-update parametrization ($μP$) on the entire input domain, and prove a finite-width coupling that is unifo",
+      "url": "https://arxiv.org/abs/2612.28452v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Checking the Statistics Before the Sum: A Statistics-Aware Fault Check for One-Shot Federated Ridge Classification",
+      "summary": "MiniFed2RC trains a federated time series classifier in one step: every client sends ridge sufficient statistics, and the server simply adds them up. That sum is exact for the agreed features, but a f",
+      "url": "https://arxiv.org/abs/2612.28445v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Optimal Acceleration from Arbitrary First-Order Histories",
+      "summary": "We study smooth convex minimization from a finite history of exact function values and gradients collected before the continuation method is chosen. For any prescribed number of further oracle calls, ",
+      "url": "https://arxiv.org/abs/2612.28443v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Accurate Structural Parameter Measurement of Railway Catenary Cantilever Devices via 3-D Point-Cloud Segmentation and Axis Refinement",
+      "summary": "Accurate measurement of the structural parameters of railway catenary cantilever-support devices is essential to ensure safe, reliable railway operations. This article proposes an integrated framework",
+      "url": "https://arxiv.org/abs/2612.28440v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Data centres on the distribution grid underuse their connection capacity",
+      "summary": "Data centres are a growing source of electricity demand, yet empirical evidence on their facility-level operation is scarce. Here we analyse three years (2023-2025) of hourly utilisation data for 76 c",
+      "url": "https://arxiv.org/abs/2612.28439v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "summary": "Hey,Long time lurker here.I simply don&#x27;t know where to ask for advice.\nMy company&#x27;s billing email, where ALL subscriptions and bills l",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 657
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Claude Conjectures",
+      "summary": "via www.anthropic.com",
+      "url": "https://www.anthropic.com/conjectures",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 534
+    },
+    {
+      "date": "2026-12-17",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "summary": "via www.terra.security",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 386
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "summary": "via support.google.com",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 130
+    },
     {
       "date": "2026-12-17",
       "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
@@ -313,124 +437,6 @@
       "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
       "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We a",
       "url": "https://arxiv.org/abs/2612.25128v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
-      "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). Ho",
-      "url": "https://arxiv.org/abs/2612.25122v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
-      "summary": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models ",
-      "url": "https://arxiv.org/abs/2612.25112v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
-      "summary": "Continual model merging aims to merge multiple task-specific models in a streaming manner, yielding a merged model that achieves strong overall performance across all tasks. However, existing methods ",
-      "url": "https://arxiv.org/abs/2612.25108v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Go Contributions in the LLM Era",
-      "summary": "via go.dev",
-      "url": "https://go.dev/blog/llm-era",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 459
-    },
-    {
-      "date": "2026-12-15",
-      "title": "AI was cheap until we couldn't work without it",
-      "summary": "via www.thepricer.org",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 297
-    },
-    {
-      "date": "2026-12-15",
-      "title": "The Complexity of ReLU Network Surjectivity",
-      "summary": "A ReLU network is surjective if it attains every real vector in its output space. We prove that deciding surjectivity for a ReLU network with rational weights and biases, one hidden layer, an affine o",
-      "url": "https://arxiv.org/abs/2612.24241v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
-      "summary": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution rema",
-      "url": "https://arxiv.org/abs/2612.24235v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models",
-      "summary": "Text rendering in text-to-image diffusion models has advanced substantially. However, existing open-source models struggle with under-represented scripts such as Arabic, even when their text encoders ",
-      "url": "https://arxiv.org/abs/2612.24234v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "AISS: An Ontology for Aircraft Turnaround Operations and Event Confirmation",
-      "summary": "During aircraft turnaround, airport partners need to know which operations can proceed, which resources they require, and what evidence confirms that their prerequisites have been met. We present the ",
-      "url": "https://arxiv.org/abs/2612.24231v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Optimal Rates for Distribution Learning with Flow Matching on Compact Domains",
-      "summary": "We study flow matching with linear Gaussian interpolation for target densities on $[0,1]^d$, $d\\ge3$, that are bounded away from zero and Hölder smooth of order $s\\ge1$ up to the boundary. As $t\\uparr",
-      "url": "https://arxiv.org/abs/2612.24225v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "A Faster Algorithm and a Lower Bound for Multiplying a Real Matrix by Its Transpose",
-      "summary": "We study the cost of computing $AA^T$ for a real matrix $A$ relative to the cost of a general matrix product when both are computed by Strassen-type recursion. The best published algorithms achieve th",
-      "url": "https://arxiv.org/abs/2612.24224v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "SPOT: Spotting Product incOnsistencies Through Multimodal Representation Learning",
-      "summary": "Grounded multimodal systems presuppose that the evidence they consume is mutually supporting--that visual and textual elements describing the same entity agree. Verifying that this holds is a fundamen",
-      "url": "https://arxiv.org/abs/2612.24215v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality",
-      "summary": "Embodied agents in extended reality (XR) should be able to understand and generate movement, respond to complex requests, and acquire new skills from demonstrations. We propose (1) a modular target ar",
-      "url": "https://arxiv.org/abs/2612.24210v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity",
-      "summary": "Uncertainty in Language Model (LM) answers is commonly decomposed into aleatoric uncertainty, arising from ambiguity in the question, and epistemic uncertainty, arising from missing model knowledge. E",
-      "url": "https://arxiv.org/abs/2612.24203v1",
       "tags": [],
       "source": "arXiv"
     }
