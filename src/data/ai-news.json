@@ -1,60 +1,60 @@
 {
-  "updatedAt": "2026-12-19T06:58:04.680Z",
+  "updatedAt": "2026-12-20T04:31:01.830Z",
   "items": [
     {
       "date": "2026-12-19",
-      "title": "Expanding our safeguards on AI research",
-      "summary": "via www.anthropic.com",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 400
+      "score": 2172
     },
     {
       "date": "2026-12-19",
-      "title": "Ask HN: How can one help improve open models?",
-      "summary": "in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 149
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Anthropic's Rattle Language",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "summary": "via github.com",
-      "url": "https://github.com/anthropics/rattle",
+      "url": "https://github.com/the-shop/mitnc",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 633
+      "score": 1766
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Don't pay Claude API rates",
+      "summary": "via lukasschwab.me",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 564
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "summary": "via en.ara.cat",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 84
     },
     {
       "date": "2026-12-18",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "summary": "via openai.com",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "title": "City Wikis could make the internet kinda fun again",
+      "summary": "via weirdgloop.org",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 428
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "summary": "via modulovalue.com",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 418
+      "score": 223
     },
     {
       "date": "2026-12-17",
@@ -135,6 +135,61 @@
       "url": "https://arxiv.org/abs/2612.29415v1",
       "tags": [],
       "source": "arXiv"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Expanding our safeguards on AI research",
+      "summary": "via www.anthropic.com",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 400
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Ask HN: How can one help improve open models?",
+      "summary": "in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 149
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Anthropic's Rattle Language",
+      "summary": "via github.com",
+      "url": "https://github.com/anthropics/rattle",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 633
+    },
+    {
+      "date": "2026-12-18",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "summary": "via openai.com",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 428
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "summary": "via modulovalue.com",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 418
     },
     {
       "date": "2026-12-17",
@@ -400,46 +455,6 @@
       "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
       "summary": "LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical",
       "url": "https://arxiv.org/abs/2612.26367v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
-      "summary": "Genetic programming (GP) and other evolutionary methods remain widely used for symbolic regression, but their operators and strategies typically remain unchanged throughout a run, and variation pertur",
-      "url": "https://arxiv.org/abs/2612.26359v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models",
-      "summary": "Direct decision models based on candidate matching operate over explicit answer options in the input. Information extraction under dynamic schemas poses a different problem: the model must determine w",
-      "url": "https://arxiv.org/abs/2612.26357v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models",
-      "summary": "Looped Transformers increase effective depth by applying the same layers repeatedly to each token. A prediction from an early loop lets the model start processing the next token while later loops fini",
-      "url": "https://arxiv.org/abs/2612.26350v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts",
-      "summary": "Human values are not single labels, but distributions: they vary across individuals, contexts, and their relationships with other values. Yet most alignment approaches still compress group-level value",
-      "url": "https://arxiv.org/abs/2612.26341v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning",
-      "summary": "Training coding agents with Group Relative Policy Optimization (GRPO) requires costly tool-using rollouts, yet all-failure groups provide no binary reward contrast and sparse-success groups offer few ",
-      "url": "https://arxiv.org/abs/2612.26329v1",
       "tags": [],
       "source": "arXiv"
     }
