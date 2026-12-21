@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-21T04:33:54.802Z",
+  "updatedAt": "2026-12-21T07:53:46.725Z",
   "items": [
+    {
+      "date": "2026-12-21",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "summary": "via www.cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 458
+    },
+    {
+      "date": "2026-12-21",
+      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "summary": "via www.ey.com",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 246
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 235
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Block Anthropic traffic from your websites",
+      "summary": "via github.com",
+      "url": "https://github.com/LEXUGE/robotic",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1530
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Goodbye, Anthropic",
+      "summary": "via verne.sh",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1198
+    },
+    {
+      "date": "2026-12-18",
+      "title": "CaRP: Confidence and Reliability in Parsing",
+      "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite th",
+      "url": "https://arxiv.org/abs/2612.31361v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+      "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fi",
+      "url": "https://arxiv.org/abs/2612.31360v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Optimal Sequential Calibration",
+      "summary": "We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient ",
+      "url": "https://arxiv.org/abs/2612.31356v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+      "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome",
+      "url": "https://arxiv.org/abs/2612.31348v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open ques",
+      "url": "https://arxiv.org/abs/2612.31345v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
+      "summary": "MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test ",
+      "url": "https://arxiv.org/abs/2612.31335v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones",
+      "summary": "In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. It sees a backbone as a path in SE(3) made of the relative motions b",
+      "url": "https://arxiv.org/abs/2612.31333v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottlen",
+      "url": "https://arxiv.org/abs/2612.31328v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach",
+      "summary": "We introduce and investigate the Multi-Compartment Pickup and Delivery Problem with Time Windows and Alternative Destinations (MCPDP-TWAD). Inspired by omnichannel and multi-retail delivery systems, w",
+      "url": "https://arxiv.org/abs/2612.31324v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
+      "summary": "Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task. O",
+      "url": "https://arxiv.org/abs/2612.31316v1",
+      "tags": [],
+      "source": "arXiv"
+    },
     {
       "date": "2026-12-21",
       "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
@@ -22,39 +157,6 @@
       ],
       "source": "HN",
       "score": 306
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary": "via www.cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 216
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Block Anthropic traffic from your websites",
-      "summary": "via github.com",
-      "url": "https://github.com/LEXUGE/robotic",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1465
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Goodbye, Anthropic",
-      "summary": "via verne.sh",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 631
     },
     {
       "date": "2026-12-18",
@@ -358,108 +460,6 @@
       ],
       "source": "HN",
       "score": 432
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "summary": "via support.google.com",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 229
-    },
-    {
-      "date": "2026-12-17",
-      "title": "DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)",
-      "summary": "Contrastive learning has become a prominent deep graph clustering paradigm by aligning augmented views to learn cluster-friendly representations. Despite their success, existing methods still suffer f",
-      "url": "https://arxiv.org/abs/2612.28483v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation",
-      "summary": "Multi-teacher on-policy distillation (MOPD) consolidates the capabilities of multiple domain experts to build a single model that can perform tasks across these domains. However, existing MOPD methods",
-      "url": "https://arxiv.org/abs/2612.28478v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
-      "summary": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing sho",
-      "url": "https://arxiv.org/abs/2612.28470v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
-      "summary": "Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that wh",
-      "url": "https://arxiv.org/abs/2612.28456v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Probabilistic Estimation of Vehicle Speed for Autonomous Vehicles using Deep Kernel Learning",
-      "summary": "Perception systems of autonomous vehicles (AVs) play a crucial role in achieving different levels of autonomy and interpreting information from complex traffic environments. The inherent uncertainties",
-      "url": "https://arxiv.org/abs/2612.28453v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Operator representations of maximal-update limits for neural networks and pathwise continuous couplings with uniform error bounds on compacta",
-      "summary": "We construct the infinite-width activation fields of neural networks trained under the maximal-update parametrization ($μP$) on the entire input domain, and prove a finite-width coupling that is unifo",
-      "url": "https://arxiv.org/abs/2612.28452v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Checking the Statistics Before the Sum: A Statistics-Aware Fault Check for One-Shot Federated Ridge Classification",
-      "summary": "MiniFed2RC trains a federated time series classifier in one step: every client sends ridge sufficient statistics, and the server simply adds them up. That sum is exact for the agreed features, but a f",
-      "url": "https://arxiv.org/abs/2612.28445v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Optimal Acceleration from Arbitrary First-Order Histories",
-      "summary": "We study smooth convex minimization from a finite history of exact function values and gradients collected before the continuation method is chosen. For any prescribed number of further oracle calls, ",
-      "url": "https://arxiv.org/abs/2612.28443v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Accurate Structural Parameter Measurement of Railway Catenary Cantilever Devices via 3-D Point-Cloud Segmentation and Axis Refinement",
-      "summary": "Accurate measurement of the structural parameters of railway catenary cantilever-support devices is essential to ensure safe, reliable railway operations. This article proposes an integrated framework",
-      "url": "https://arxiv.org/abs/2612.28440v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Data centres on the distribution grid underuse their connection capacity",
-      "summary": "Data centres are a growing source of electricity demand, yet empirical evidence on their facility-level operation is scarce. Here we analyse three years (2023-2025) of hourly utilisation data for 76 c",
-      "url": "https://arxiv.org/abs/2612.28439v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "summary": "via proofsandprompts.com",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 238
     }
   ]
 }
