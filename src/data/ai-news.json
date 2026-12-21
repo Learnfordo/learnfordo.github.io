@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-20T07:05:05.309Z",
+  "updatedAt": "2026-12-21T04:33:54.802Z",
   "items": [
+    {
+      "date": "2026-12-21",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "summary": "via danclark.org",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 316
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 306
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "summary": "via www.cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 216
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Block Anthropic traffic from your websites",
+      "summary": "via github.com",
+      "url": "https://github.com/LEXUGE/robotic",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1465
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Goodbye, Anthropic",
+      "summary": "via verne.sh",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 631
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment",
+      "summary": "Web process reward models (WebPRMs) can use candidate actions and their rationales to decide what a web agent should do next. If preferred and rejected actions receive explanations generated under dif",
+      "url": "https://arxiv.org/abs/2612.31173v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents",
+      "summary": "Tool-using agents often face a decision after reading independent systems at different times. When those systems expose only aggregates, the agent must decide which additional counts to request and wh",
+      "url": "https://arxiv.org/abs/2612.31172v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Easy Scaling with Batched Transformers",
+      "summary": "Large language models are usually de-risked by training a ladder of smaller models and extrapolating a scaling law, which is computationally costly and not always reliable. In this paper, we present b",
+      "url": "https://arxiv.org/abs/2612.31170v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Thaw: A Continuous-Time World for Cooperative AI Research",
+      "summary": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained polic",
+      "url": "https://arxiv.org/abs/2612.31169v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "AI Negotiators on eBay: Market Data versus General Intelligence",
+      "summary": "We build AI negotiators for a real market, eBay's Best Offer platform, and measure them against the humans who trade there. Using millions of negotiations, we first fine-tune a language model to repro",
+      "url": "https://arxiv.org/abs/2612.31168v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland",
+      "summary": "Regional climate models (RCMs) remain too coarse for local impact assessments, while km-scale dynamical ensembles remain expensive to run routinely. Machine-learning super-resolution (SR) could bridge",
+      "url": "https://arxiv.org/abs/2612.31163v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
+      "summary": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and ",
+      "url": "https://arxiv.org/abs/2612.31152v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
+      "summary": "The prediction of short-term mid-price movements from the limit order book (LOB) data is a central problem in market microstructure. DeepLOB, a widely used reference architecture, processes LOB featur",
+      "url": "https://arxiv.org/abs/2612.31148v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "FlashTransducer: Memory-Efficient RNN-T with IO Awareness",
+      "summary": "Transducer models are ubiquitous in streaming and low-latency automatic speech recognition (ASR), but are notoriously memory-hungry. Their joint network materialises hidden activations and vocabulary ",
+      "url": "https://arxiv.org/abs/2612.31146v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+      "summary": "Frontier machine learning (ML) labs today increasingly rely on white-box monitoring mechanisms for runtime safety interventions. Such mechanisms introspect into the internals of a model, allowing for ",
+      "url": "https://arxiv.org/abs/2612.31144v1",
+      "tags": [],
+      "source": "arXiv"
+    },
     {
       "date": "2026-12-19",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -325,138 +460,6 @@
       ],
       "source": "HN",
       "score": 238
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean ",
-      "url": "https://arxiv.org/abs/2612.27231v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Sampling a Language Model by Perturbing Its Weights",
-      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while",
-      "url": "https://arxiv.org/abs/2612.27227v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receivin",
-      "url": "https://arxiv.org/abs/2612.27226v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems se",
-      "url": "https://arxiv.org/abs/2612.27220v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-      "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, howe",
-      "url": "https://arxiv.org/abs/2612.27215v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with",
-      "url": "https://arxiv.org/abs/2612.27214v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
-      "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so vi",
-      "url": "https://arxiv.org/abs/2612.27211v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
-      "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generati",
-      "url": "https://arxiv.org/abs/2612.27198v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-      "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered duri",
-      "url": "https://arxiv.org/abs/2612.27189v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
-      "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts ",
-      "url": "https://arxiv.org/abs/2612.27167v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "summary": "via github.com",
-      "url": "https://github.com/saadkamal/opensky",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 498
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "summary": "via www.allstate.com",
-      "url": "https://www.allstate.com/serviceupdate",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 489
-    },
-    {
-      "date": "2026-12-16",
-      "title": "AI undermines decades of research on effective problem solving",
-      "summary": "via www.fast.ai",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 470
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "summary": "via wisdomtable.ai",
-      "url": "https://wisdomtable.ai/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 258
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
-      "summary": "LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical",
-      "url": "https://arxiv.org/abs/2612.26367v1",
-      "tags": [],
-      "source": "arXiv"
     }
   ]
 }
