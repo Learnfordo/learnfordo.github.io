@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-21T07:53:46.725Z",
+  "updatedAt": "2026-12-22T04:30:51.144Z",
   "items": [
+    {
+      "date": "2026-12-21",
+      "title": "OpenAI Voyager",
+      "summary": "via openai.com",
+      "url": "https://openai.com/index/voyager/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 577
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "summary": "via commontraces.org",
+      "url": "https://commontraces.org/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 556
+    },
+    {
+      "date": "2026-12-21",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "summary": "via openai.com",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 351
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "summary": "via www.cam.ac.uk",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 340
+    },
+    {
+      "date": "2026-12-21",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "summary": "via research.jfrog.com",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 290
+    },
+    {
+      "date": "2026-12-20",
+      "title": "A Graded Delegation Architecture for Agentic Commerce",
+      "summary": "Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. Deployments that differ widely in financial exposure are described with one word, although the differ",
+      "url": "https://arxiv.org/abs/2612.31368v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems: A Two-Stage Analysis",
+      "summary": "Constraint Satisfaction Problems (CSPs) can be formulated as discrete Energy-Based Models whose energy equals the number of violated constraints. Under this view, Markov Chain Monte Carlo methods such",
+      "url": "https://arxiv.org/abs/2612.33108v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
+      "summary": "Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a significant challenge. Here, we introduce DNPMorph, a d",
+      "url": "https://arxiv.org/abs/2612.33102v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Frontier vision-language models match specialised models on chest X-rays and locate findings better",
+      "summary": "Frontier vision-language models (VLMs), such as GPT, Claude, and Gemini, now succeed in many fields, from mathematics and coding to science. They also process photographs, documents, and charts, reaso",
+      "url": "https://arxiv.org/abs/2612.33094v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Before, After, and Four Years On: How ChatGPT Changed Global and Sri Lankan IT Careers (2022-2026)",
+      "summary": "Four years after ChatGPT launched in November 2022, debate over IT careers still swings between mass job-loss warnings and claims of effortless speedups. This review synthesizes 51 academic, administr",
+      "url": "https://arxiv.org/abs/2612.33093v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Transformers Are Hard for Machines, Not Only for Circuits",
+      "summary": "Saha, Xu, Ye, and Yu construct a transformer that no extended arithmetic circuit computes in fewer than $LH \\cdot N^{ω- o(1)} - O(LH \\cdot N^2)$ gates when $ω&gt; 2$, and ask whether the bound survive",
+      "url": "https://arxiv.org/abs/2612.33089v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Breaking the High-Frequency Transmission Bottleneck of SAM3 for Complex Scene Segmentation",
+      "summary": "Despite its strong generalization, SAM3 struggles with fine-grained boundaries in complex scenes, particularly for camouflaged and transparent objects. Yet, the factors underlying these difficulties r",
+      "url": "https://arxiv.org/abs/2612.33088v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "How Much Is Inferred? Measuring Lexically-Grounded Inferential Distance in Datasets and Models",
+      "summary": "While much prior work involving the textual entailment relation between pairs of texts focuses on recognizing its existence, or generating texts that satisfy it, little attention has been given to mea",
+      "url": "https://arxiv.org/abs/2612.33079v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "All-amplitude modulation in a joint Fourier-Spatial optical convolutional neural network for multi-task classification",
+      "summary": "Optical convolutional neural networks (OCNNs) have attracted considerable attention due to their advantages in parallel image feature extraction and optical information processing. However, existing o",
+      "url": "https://arxiv.org/abs/2612.33076v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+      "summary": "Coding agents plateau in local optima during kernel optimization because successive edits tune around an unchanged hardware bottleneck. Recursive self-improvement asks whether execution experience can",
+      "url": "https://arxiv.org/abs/2612.33075v1",
+      "tags": [],
+      "source": "arXiv"
+    },
     {
       "date": "2026-12-21",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -316,150 +451,6 @@
       "url": "https://arxiv.org/abs/2612.29444v1",
       "tags": [],
       "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Joint Discrete Diffusion",
-      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra",
-      "url": "https://arxiv.org/abs/2612.29437v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-      "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two",
-      "url": "https://arxiv.org/abs/2612.29435v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Hybrid Analytic Differentiability for Physics Simulation",
-      "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable ",
-      "url": "https://arxiv.org/abs/2612.29429v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, ho",
-      "url": "https://arxiv.org/abs/2612.29424v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-      "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather",
-      "url": "https://arxiv.org/abs/2612.29421v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Executable annotations of SAE features",
-      "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at na",
-      "url": "https://arxiv.org/abs/2612.29416v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during si",
-      "url": "https://arxiv.org/abs/2612.29415v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Expanding our safeguards on AI research",
-      "summary": "via www.anthropic.com",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 400
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Ask HN: How can one help improve open models?",
-      "summary": "in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 149
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Anthropic's Rattle Language",
-      "summary": "via github.com",
-      "url": "https://github.com/anthropics/rattle",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 633
-    },
-    {
-      "date": "2026-12-18",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "summary": "via openai.com",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 428
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "summary": "via modulovalue.com",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 418
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "summary": "Hey,Long time lurker here.I simply don&#x27;t know where to ask for advice.\nMy company&#x27;s billing email, where ALL subscriptions and bills l",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 686
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Claude Conjectures",
-      "summary": "via www.anthropic.com",
-      "url": "https://www.anthropic.com/conjectures",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 563
-    },
-    {
-      "date": "2026-12-17",
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "summary": "via www.terra.security",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 432
     }
   ]
 }
