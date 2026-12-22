@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-22T04:30:51.144Z",
+  "updatedAt": "2026-12-22T05:40:20.091Z",
   "items": [
     {
-      "date": "2026-12-21",
-      "title": "OpenAI Voyager",
-      "summary": "via openai.com",
-      "url": "https://openai.com/index/voyager/",
+      "date": "2026-12-22",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "summary": "via mutable.cc",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 577
+      "score": 309
     },
     {
       "date": "2026-12-21",
@@ -21,7 +21,18 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 556
+      "score": 594
+    },
+    {
+      "date": "2026-12-21",
+      "title": "OpenAI Voyager",
+      "summary": "via openai.com",
+      "url": "https://openai.com/index/voyager/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 592
     },
     {
       "date": "2026-12-21",
@@ -32,7 +43,18 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 351
+      "score": 354
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 322
     },
     {
       "date": "2026-12-21",
@@ -433,22 +455,6 @@
       "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
       "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of di",
       "url": "https://arxiv.org/abs/2612.29450v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-      "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We s",
-      "url": "https://arxiv.org/abs/2612.29447v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error ",
-      "url": "https://arxiv.org/abs/2612.29444v1",
       "tags": [],
       "source": "arXiv"
     }
