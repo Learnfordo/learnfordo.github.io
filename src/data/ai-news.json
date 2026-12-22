@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T05:40:20.091Z",
+  "updatedAt": "2026-12-22T15:20:39.225Z",
   "items": [
+    {
+      "date": "2026-12-22",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "summary": "via www.comentr.com",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1227
+    },
     {
       "date": "2026-12-22",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
@@ -10,7 +21,109 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 309
+      "score": 967
+    },
+    {
+      "date": "2026-12-22",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 906
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 844
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to ",
+      "url": "https://arxiv.org/abs/2612.35528v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading ",
+      "url": "https://arxiv.org/abs/2612.35527v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations)",
+      "url": "https://arxiv.org/abs/2612.35519v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Signals and Limits of Black-Box Text Watermark Detection",
+      "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors ",
+      "url": "https://arxiv.org/abs/2612.35509v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+      "summary": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distribu",
+      "url": "https://arxiv.org/abs/2612.35501v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Langu",
+      "url": "https://arxiv.org/abs/2612.35488v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+      "summary": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Ca",
+      "url": "https://arxiv.org/abs/2612.35479v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "SyncStream: Implicit Two-View Video Streaming",
+      "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames",
+      "url": "https://arxiv.org/abs/2612.35477v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+      "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting acti",
+      "url": "https://arxiv.org/abs/2612.35476v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python",
+      "summary": "scikit-bayes provides a range of semi-naive Bayesian network classifiers in Python that conform to the scikit-learn API. They rely on reducing the estimation of all conditionals given attribute parent",
+      "url": "https://arxiv.org/abs/2612.35475v1",
+      "tags": [],
+      "source": "arXiv"
     },
     {
       "date": "2026-12-21",
@@ -21,7 +134,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 594
+      "score": 866
     },
     {
       "date": "2026-12-21",
@@ -336,125 +449,6 @@
       "title": "Easy Scaling with Batched Transformers",
       "summary": "Large language models are usually de-risked by training a ladder of smaller models and extrapolating a scaling law, which is computationally costly and not always reliable. In this paper, we present b",
       "url": "https://arxiv.org/abs/2612.31170v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Thaw: A Continuous-Time World for Cooperative AI Research",
-      "summary": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained polic",
-      "url": "https://arxiv.org/abs/2612.31169v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "AI Negotiators on eBay: Market Data versus General Intelligence",
-      "summary": "We build AI negotiators for a real market, eBay's Best Offer platform, and measure them against the humans who trade there. Using millions of negotiations, we first fine-tune a language model to repro",
-      "url": "https://arxiv.org/abs/2612.31168v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland",
-      "summary": "Regional climate models (RCMs) remain too coarse for local impact assessments, while km-scale dynamical ensembles remain expensive to run routinely. Machine-learning super-resolution (SR) could bridge",
-      "url": "https://arxiv.org/abs/2612.31163v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
-      "summary": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and ",
-      "url": "https://arxiv.org/abs/2612.31152v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
-      "summary": "The prediction of short-term mid-price movements from the limit order book (LOB) data is a central problem in market microstructure. DeepLOB, a widely used reference architecture, processes LOB featur",
-      "url": "https://arxiv.org/abs/2612.31148v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "FlashTransducer: Memory-Efficient RNN-T with IO Awareness",
-      "summary": "Transducer models are ubiquitous in streaming and low-latency automatic speech recognition (ASR), but are notoriously memory-hungry. Their joint network materialises hidden activations and vocabulary ",
-      "url": "https://arxiv.org/abs/2612.31146v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
-      "summary": "Frontier machine learning (ML) labs today increasingly rely on white-box monitoring mechanisms for runtime safety interventions. Such mechanisms introspect into the internals of a model, allowing for ",
-      "url": "https://arxiv.org/abs/2612.31144v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 2285
-    },
-    {
-      "date": "2026-12-19",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "via github.com",
-      "url": "https://github.com/the-shop/mitnc",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1827
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Don't pay Claude API rates",
-      "summary": "via lukasschwab.me",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 659
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "summary": "via en.ara.cat",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 94
-    },
-    {
-      "date": "2026-12-18",
-      "title": "City Wikis could make the internet kinda fun again",
-      "summary": "via weirdgloop.org",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 246
-    },
-    {
-      "date": "2026-12-17",
-      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of di",
-      "url": "https://arxiv.org/abs/2612.29450v1",
       "tags": [],
       "source": "arXiv"
     }
