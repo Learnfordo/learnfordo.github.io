@@ -1,6 +1,130 @@
 {
-  "updatedAt": "2026-12-23T18:58:44.896Z",
+  "updatedAt": "2026-12-24T04:31:23.043Z",
   "items": [
+    {
+      "date": "2026-12-23",
+      "title": "When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
+      "summary": "Single-cell perturbation assays measure gene-expression responses to genetic interventions, but their condition space precludes exhaustive measurement. Prediction can therefore prioritize unmeasured c",
+      "url": "https://arxiv.org/abs/2612.38866v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series",
+      "summary": "Forecast errors often vary with time of day, so a learned state can improve prediction intervals simply by encoding the daily cycle. This study tests whether grouping forecasts by learned state yields",
+      "url": "https://arxiv.org/abs/2612.38862v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+      "summary": "Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses built around search trees, reaction-template libraries, route retrieval databas",
+      "url": "https://arxiv.org/abs/2612.38860v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
+      "summary": "Activation sparsity speeds up language decoding only when zero inputs are omitted from arithmetic and memory traffic while preserving model quality. SymbolicLight V1 (arXiv:2605.21333) trained at high",
+      "url": "https://arxiv.org/abs/2612.38845v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "The Style-Authorship Trade-off: Stopping Contrastive Content-Robust Authorship learning before style degrades",
+      "summary": "While contrastive authorship learning teaches effective style representations, there is a misalignment between style and authorship. Prior work frequently points out that models wrongly correlate auth",
+      "url": "https://arxiv.org/abs/2612.38836v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "CONO: Chain of Neural Operators",
+      "summary": "Neural operators learn the solution operators of partial differential equations (PDEs) from data. Adding layers could reduce underfitting but could also lead to overfitting. Prior work reduces overfit",
+      "url": "https://arxiv.org/abs/2612.38825v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures",
+      "summary": "Evaluating large language models (LLMs) on frontier scientific research requires moving beyond known-answer tests without prohibitive specialist review costs. Refuting open mathematical conjectures wi",
+      "url": "https://arxiv.org/abs/2612.38824v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering",
+      "summary": "Questions in screenshots, documents, and examination pages require multimodal large language models (MLLMs) to read visual text, locate evidence, and reason over shared visual content. We introduce Ra",
+      "url": "https://arxiv.org/abs/2612.38821v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Fine-Tuning World Models Without Losing Their Sense of External Forces",
+      "summary": "World models give gradients for training controllers and learn from a robot's logs what is hard to model by hand, such as wear. Unlike the equations of an analytical model, a world model has no input ",
+      "url": "https://arxiv.org/abs/2612.38820v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and Correlated Failures",
+      "summary": "AI can raise output while leaving organizations dependent on shared services and workers with fewer chances to practise essential skills. We ask when trained workers shared across two domains make aut",
+      "url": "https://arxiv.org/abs/2612.38810v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "summary": "via www.adriankrebs.ch",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 375
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "summary": "via github.com",
+      "url": "https://github.com/erfanzar/inferrex",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 315
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "summary": "via micjm.com",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 314
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "summary": "via e2b.dev",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 132
+    },
     {
       "date": "2026-12-23",
       "title": "Tell HN: Claude Is Stopping My Everything",
@@ -44,17 +168,6 @@
       ],
       "source": "HN",
       "score": 482
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "summary": "via github.com",
-      "url": "https://github.com/erfanzar/inferrex",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 242
     },
     {
       "date": "2026-12-22",
@@ -347,119 +460,6 @@
       ],
       "source": "HN",
       "score": 290
-    },
-    {
-      "date": "2026-12-20",
-      "title": "A Graded Delegation Architecture for Agentic Commerce",
-      "summary": "Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. Deployments that differ widely in financial exposure are described with one word, although the differ",
-      "url": "https://arxiv.org/abs/2612.31368v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems: A Two-Stage Analysis",
-      "summary": "Constraint Satisfaction Problems (CSPs) can be formulated as discrete Energy-Based Models whose energy equals the number of violated constraints. Under this view, Markov Chain Monte Carlo methods such",
-      "url": "https://arxiv.org/abs/2612.33108v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
-      "summary": "Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a significant challenge. Here, we introduce DNPMorph, a d",
-      "url": "https://arxiv.org/abs/2612.33102v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Frontier vision-language models match specialised models on chest X-rays and locate findings better",
-      "summary": "Frontier vision-language models (VLMs), such as GPT, Claude, and Gemini, now succeed in many fields, from mathematics and coding to science. They also process photographs, documents, and charts, reaso",
-      "url": "https://arxiv.org/abs/2612.33094v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Before, After, and Four Years On: How ChatGPT Changed Global and Sri Lankan IT Careers (2022-2026)",
-      "summary": "Four years after ChatGPT launched in November 2022, debate over IT careers still swings between mass job-loss warnings and claims of effortless speedups. This review synthesizes 51 academic, administr",
-      "url": "https://arxiv.org/abs/2612.33093v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Transformers Are Hard for Machines, Not Only for Circuits",
-      "summary": "Saha, Xu, Ye, and Yu construct a transformer that no extended arithmetic circuit computes in fewer than $LH \\cdot N^{ω- o(1)} - O(LH \\cdot N^2)$ gates when $ω&gt; 2$, and ask whether the bound survive",
-      "url": "https://arxiv.org/abs/2612.33089v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Breaking the High-Frequency Transmission Bottleneck of SAM3 for Complex Scene Segmentation",
-      "summary": "Despite its strong generalization, SAM3 struggles with fine-grained boundaries in complex scenes, particularly for camouflaged and transparent objects. Yet, the factors underlying these difficulties r",
-      "url": "https://arxiv.org/abs/2612.33088v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "How Much Is Inferred? Measuring Lexically-Grounded Inferential Distance in Datasets and Models",
-      "summary": "While much prior work involving the textual entailment relation between pairs of texts focuses on recognizing its existence, or generating texts that satisfy it, little attention has been given to mea",
-      "url": "https://arxiv.org/abs/2612.33079v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "All-amplitude modulation in a joint Fourier-Spatial optical convolutional neural network for multi-task classification",
-      "summary": "Optical convolutional neural networks (OCNNs) have attracted considerable attention due to their advantages in parallel image feature extraction and optical information processing. However, existing o",
-      "url": "https://arxiv.org/abs/2612.33076v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
-      "summary": "Coding agents plateau in local optima during kernel optimization because successive edits tune around an unchanged hardware bottleneck. Recursive self-improvement asks whether execution experience can",
-      "url": "https://arxiv.org/abs/2612.33075v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary": "via www.cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 458
-    },
-    {
-      "date": "2026-12-21",
-      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-      "summary": "via www.ey.com",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 246
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Anthropic designed Rattle to prevent ML research",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 235
     }
   ]
 }
