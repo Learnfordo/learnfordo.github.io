@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-24T04:31:23.043Z",
+  "updatedAt": "2026-12-24T07:50:35.341Z",
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "summary": "via www.reddit.com",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 79
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, bu",
+      "url": "https://arxiv.org/abs/2612.39769v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers ",
+      "url": "https://arxiv.org/abs/2612.39768v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to ex",
+      "url": "https://arxiv.org/abs/2612.39766v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables em",
+      "url": "https://arxiv.org/abs/2612.39754v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial w",
+      "url": "https://arxiv.org/abs/2612.39749v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+      "summary": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does t",
+      "url": "https://arxiv.org/abs/2612.39747v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "summary": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without v",
+      "url": "https://arxiv.org/abs/2612.39744v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supe",
+      "url": "https://arxiv.org/abs/2612.39741v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a fo",
+      "url": "https://arxiv.org/abs/2612.39739v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+      "summary": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causi",
+      "url": "https://arxiv.org/abs/2612.39729v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "summary": "via www.adriankrebs.ch",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 419
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "summary": "via micjm.com",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 416
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "summary": "via e2b.dev",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 160
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Ono-Sendai Model 7",
+      "summary": "via runbeyondreality.com",
+      "url": "https://runbeyondreality.com/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 63
+    },
     {
       "date": "2026-12-23",
       "title": "When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
@@ -83,17 +218,6 @@
     },
     {
       "date": "2026-12-23",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "summary": "via www.adriankrebs.ch",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 375
-    },
-    {
-      "date": "2026-12-23",
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "summary": "via github.com",
       "url": "https://github.com/erfanzar/inferrex",
@@ -102,28 +226,6 @@
       ],
       "source": "HN",
       "score": 315
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "summary": "via micjm.com",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 314
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "summary": "via e2b.dev",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 132
     },
     {
       "date": "2026-12-23",
@@ -346,120 +448,6 @@
       "url": "https://arxiv.org/abs/2612.35509v1",
       "tags": [],
       "source": "arXiv"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
-      "summary": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distribu",
-      "url": "https://arxiv.org/abs/2612.35501v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
-      "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Langu",
-      "url": "https://arxiv.org/abs/2612.35488v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
-      "summary": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Ca",
-      "url": "https://arxiv.org/abs/2612.35479v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "SyncStream: Implicit Two-View Video Streaming",
-      "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames",
-      "url": "https://arxiv.org/abs/2612.35477v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
-      "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting acti",
-      "url": "https://arxiv.org/abs/2612.35476v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python",
-      "summary": "scikit-bayes provides a range of semi-naive Bayesian network classifiers in Python that conform to the scikit-learn API. They rely on reducing the estimation of all conditionals given attribute parent",
-      "url": "https://arxiv.org/abs/2612.35475v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "via commontraces.org",
-      "url": "https://commontraces.org/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 866
-    },
-    {
-      "date": "2026-12-21",
-      "title": "OpenAI Voyager",
-      "summary": "via openai.com",
-      "url": "https://openai.com/index/voyager/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 592
-    },
-    {
-      "date": "2026-12-21",
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "summary": "via openai.com",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 354
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/littmath/status/2135122318204526837",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 322
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "summary": "via www.cam.ac.uk",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 340
-    },
-    {
-      "date": "2026-12-21",
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "summary": "via research.jfrog.com",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 290
     }
   ]
 }
