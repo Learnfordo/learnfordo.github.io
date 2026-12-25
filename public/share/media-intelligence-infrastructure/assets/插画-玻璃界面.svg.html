@@ -1,0 +1,98 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}
+html,body{margin:0}
+.wrap{width:1360px;height:914px;position:relative;overflow:hidden;font-family:-apple-system,"PingFang SC",sans-serif;
+  background:
+    radial-gradient(58% 54% at 50% 47%, #ffffff 0%, #fbfdfe 40%, rgba(247,247,245,0) 74%),
+    radial-gradient(120% 90% at 12% 100%, #e9f4fb 0%, rgba(233,244,251,0) 60%),
+    #f4f6f8}
+
+/* ===== 背板（图标所在的浮层 ✓ 比主窗窄 ✓ 在主窗上方 ✓）===== */
+.back{position:absolute;left:452px;top:128px;width:548px;height:200px;border-radius:26px;
+  background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.85);
+  box-shadow:0 18px 50px rgba(20,52,90,.08);backdrop-filter:blur(14px)}
+
+/* ===== 主窗口（玻璃 ✓ 左边界 228 ✓ 右边界 1107 ✓ 底 773 ✓）===== */
+.win{position:absolute;left:228px;top:242px;width:879px;height:531px;border-radius:26px;
+  background:rgba(255,255,255,.86);border:1px solid rgba(255,255,255,.9);
+  box-shadow:0 30px 80px rgba(20,52,90,.13),0 1px 0 rgba(255,255,255,.8) inset;
+  backdrop-filter:blur(18px)}
+
+/* ===== 侧栏（贴主窗左边界 ✓ 只左上左下圆角 ✓）===== */
+.side{position:absolute;left:228px;top:242px;width:262px;height:531px;border-radius:26px 0 0 26px;
+  background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.8);border-right:1px solid rgba(214,230,242,.7)}
+.side .dots{position:absolute;left:26px;top:30px;display:flex;gap:11px}
+.side .dots i{width:13px;height:13px;border-radius:50%;background:#dbe7f0;display:block}
+.side .pill{position:absolute;left:26px;width:172px;height:26px;border-radius:13px;background:#fff;
+  box-shadow:0 2px 7px rgba(20,52,90,.06);display:flex;align-items:center;padding-left:11px}
+.side .pill b{width:12px;height:12px;border-radius:50%;display:block}
+
+/* ===== 内容区 ===== */
+.content{position:absolute;left:490px;top:242px;width:617px;height:531px}
+.title{position:absolute;left:22px;top:44px;display:flex;align-items:center;gap:13px}
+.title .sq{width:36px;height:36px;border-radius:10px;background:#dfeaf3}
+.title span{font-size:24px;font-weight:600;color:#1a1a1a;letter-spacing:.3px}
+.upline{position:absolute;right:64px;top:52px;width:186px;height:30px;border-radius:15px;background:rgba(255,255,255,.9)}
+.avatar{position:absolute;right:18px;top:47px;width:38px;height:38px;border-radius:50%;background:#e8f0f6;
+  display:flex;align-items:center;justify-content:center;color:#8aa0b4;font-size:15px}
+.card{position:absolute;left:38px;top:150px;width:196px;height:88px;border-radius:13px;background:#fff;
+  box-shadow:0 12px 30px rgba(20,52,90,.10);padding:13px}
+.card .tag{width:21px;height:21px;border-radius:6px;background:#e6f2fa;color:#0086e0;
+  display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700}
+.card .t{font-size:12px;color:#3a4256;margin-top:9px}
+.card .thumb{position:absolute;right:13px;top:13px;width:58px;height:58px;border-radius:9px;background:#eef3f7}
+.spark{position:absolute;left:14px;top:176px;color:#00a9ff;font-size:16px}
+.linebar{position:absolute;left:22px;top:390px;width:560px;height:13px;border-radius:7px;background:rgba(255,255,255,.8)}
+.input{position:absolute;left:22px;bottom:34px;width:560px;height:58px;border-radius:16px;
+  background:rgba(255,255,255,.94);border:1px solid #e6eef4;display:flex;align-items:center;padding:0 18px;
+  box-shadow:0 10px 26px rgba(20,52,90,.08)}
+.input span{font-size:15px;color:#9aa3b8}
+.input .send{position:absolute;right:13px;width:32px;height:32px;border-radius:50%;background:#00a9ff;
+  display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px}
+
+/* ===== 顶部图标条（浮在背板上 ✓ 7 个 ✓ 中间激活 ✓）===== */
+.icons{position:absolute;left:318px;top:148px;display:flex;gap:24px;align-items:center}
+.ic{width:52px;height:52px;border-radius:15px;background:#fff;box-shadow:0 10px 24px rgba(20,52,90,.10);
+  display:flex;align-items:center;justify-content:center;font-size:20px;color:#9fb4c4}
+.ic.on{width:60px;height:60px;border-radius:17px;background:#fff;color:#0086e0;font-weight:700;font-size:19px;
+  box-shadow:0 0 0 3px #fff,0 0 0 6px #7fd0ff,0 14px 30px rgba(0,169,255,.32)}
+.link{position:absolute;left:676px;top:210px;width:2px;height:34px;background:linear-gradient(#bfe2f4,#00a9ff)}
+
+/* ===== 两个漂浮按钮（骑在窗口边缘 ✓）===== */
+.btn{position:absolute;display:flex;align-items:center;gap:11px;padding:16px 26px;border-radius:11px;color:#fff;
+  font-size:17px;font-weight:500;box-shadow:0 18px 40px rgba(0,140,200,.30)}
+.btn.p1{left:432px;top:604px;background:linear-gradient(135deg,#43b8f5,#00a9ff)}
+.btn.p2{left:1048px;top:524px;background:linear-gradient(135deg,#00a9ff,#0083e6)}
+</style></head><body>
+<div class="wrap">
+  <div class="back"></div>
+  <div class="win"></div>
+  <div class="side">
+    <div class="dots"><i></i><i></i><i></i></div>
+    <div class="pill" style="top:120px"><b style="background:#cfe3f2"></b></div>
+    <div class="pill" style="top:166px"><b style="background:#bfdcf0"></b></div>
+    <div class="pill" style="top:212px"><b style="background:#ffd9c2"></b></div>
+    <div class="pill" style="top:258px"><b style="background:#d6efc9"></b></div>
+  </div>
+  <div class="content">
+    <div class="title"><div class="sq"></div><span>文思 · 智能创作</span></div>
+    <div class="upline"></div><div class="avatar">◔</div>
+    <div class="spark">✦</div>
+    <div class="card"><div class="tag">W</div><div class="t">工作总结汇报 PPT</div><div class="thumb"></div></div>
+    <div class="linebar"></div>
+    <div class="input"><span>帮我生成一份年度工作总结汇报</span><div class="send">➤</div></div>
+  </div>
+  <div class="icons">
+    <div class="ic">▢</div>
+    <div class="ic" style="background:#00a9ff;color:#fff">▶</div>
+    <div class="ic" style="background:#2f9fd8;color:#fff">▣</div>
+    <div class="ic on">W</div>
+    <div class="ic">◭</div>
+    <div class="ic" style="color:#0086e0">◕</div>
+    <div class="ic">▢</div>
+  </div>
+  <div class="link"></div>
+  <div class="btn p1">✳ 融合设计规范</div>
+  <div class="btn p2">🔍 自动信息搜索</div>
+</div>
+</body></html>

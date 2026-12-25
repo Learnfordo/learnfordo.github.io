@@ -1,0 +1,1278 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>从单点到全链，从被动到主动 · 打造全国媒体公共技术服务基础设施</title>
+<style>
+
+
+/* ===== 设计令牌（内联） ===== */
+/* ============================================================
+   设计令牌（Semantic Design Tokens）—— 唯一源
+   规则：所有排版数值必须引用这里；不要在页面里写死颜色/字号。
+   换品牌 = 在页面里多引一个 skin css（见 05-brand-skins/）
+   ============================================================ */
+:root{
+  /* —— 面 —— */
+  --paper:      #f7f7f5;   /* 页面底色（暖白纸感） */
+  --surface:    #ffffff;   /* 卡片 / 内容面 */
+  --wash:       #eaf2f6;   /* 强调底色区（浅色高亮块） */
+  --tint:       #f0f0ef;   /* 次级面 / 胶囊底 */
+
+  /* —— 字 —— */
+  --ink:        #1a1a1a;   /* 主文字 */
+  --muted:      #656565;   /* 次要文字（正文说明） */
+  --faint:      rgba(26,26,26,.45); /* 注释 / 页码 / 弱化信息 */
+
+  /* —— 线 —— */
+  --line:       #ddddd9;   /* 发丝线（首选分隔手段） */
+  --line-strong:#c9c9c5;   /* 强分隔 / 图形描边 */
+
+  /* —— 强调 —— */
+  --accent:     #00a9ff;   /* 主强调（大数字、关键动词、下划线） */
+  --accent-ink: #0086e0;   /* 强调色深调（小字/描边，保证对比度） */
+
+  /* —— 字体（默认走开源，无授权风险）—— */
+  --serif: "Source Han Serif SC","Noto Serif CJK SC","Songti SC",serif;
+  --sans:  "Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:  "JetBrains Mono","SFMono-Regular",Consolas,var(--sans);
+
+  /* —— 尺度 —— */
+  --slide-w: 1280px;
+  --slide-h: 720px;
+  --pad:     64px;    /* 左右安全边距 */
+  --safe-bottom: 655px; /* 内容底安全线（720 - 页码区） */
+  --gap:     16px;
+  --gap-lg:  24px;
+
+  /* —— 圆角 —— */
+  --r-sm:    8px;
+  --r-card:  14px;
+  --r-card-lg: 18px;
+  --r-chip:  50px;
+
+  /* —— 字阶（跟 1280×720 强绑定）—— */
+  --fs-h1:   76px;   /* 封面主标题 */
+  --fs-h2:   52px;   /* 页面主标题 */
+  --fs-h3:   26px;   /* 卡片标题 / 主张句 */
+  --fs-lead: 18px;   /* 导语 */
+  --fs-body: 13px;   /* 正文 */
+  --fs-small: 11.5px;/* 说明 */
+  --fs-label: 10.5px;/* 等宽标签 */
+
+  /* —— 行高 —— */
+  --lh-tight: 1.15;  /* 大标题 */
+  --lh-snug:  1.35;  /* 小标题 */
+  --lh-body:  1.75;  /* 正文 */
+}
+
+/* ============================================================
+   版式基础设施（所有 layout 都引用；不要在各页重复定义）
+   ============================================================ */
+*{ box-sizing:border-box; }
+html,body{ margin:0; padding:0; }
+body{
+  background:#9a9a96;
+  font-family:var(--sans);
+  -webkit-font-smoothing:antialiased;
+}
+
+/* 幻灯片容器：一页一个 .slide */
+.slide{
+  position:relative;
+  width:var(--slide-w); height:var(--slide-h);
+  background:var(--paper);
+  padding:0 var(--pad);
+  display:flex; flex-direction:column;
+  margin:0 auto 24px;
+  overflow:hidden;
+}
+
+/* 顶栏 */
+.nav{
+  height:64px; flex:0 0 64px;
+  display:flex; align-items:center; justify-content:space-between;
+}
+.nav>span{display:flex;align-items:center}
+.nav .logo{display:block}
+.nav .topic{
+  font-family:var(--mono); font-size:var(--fs-label);
+  letter-spacing:.14em; text-transform:uppercase; color:var(--faint);
+}
+.nav .logo{ height:26px; width:auto; }
+
+/* 标题区 */
+.head{
+  display:flex; align-items:flex-end; justify-content:space-between;
+  gap:var(--gap-lg); padding-top:10px;
+}
+.head h1{
+  font-family:var(--serif); font-size:var(--fs-h1); font-weight:700;
+  line-height:var(--lh-tight); letter-spacing:-.02em; color:var(--ink); margin:0;
+}
+.head h2{
+  font-family:var(--serif); font-size:var(--fs-h2); font-weight:700;
+  line-height:var(--lh-tight); letter-spacing:-.02em; color:var(--ink); margin:0;
+}
+.head .sub{
+  font-size:var(--fs-small); color:var(--muted); text-align:right;
+  white-space:nowrap; padding-bottom:6px;
+}
+hr.rule{ border:0; border-top:1px solid var(--line); margin:14px 0 0; flex:0 0 auto; }
+
+/* 正文区：flex:1 且必须允许收缩（否则页脚会被顶下去） */
+.body{ flex:1; display:flex; flex-direction:column; min-height:0; padding-top:18px; }
+
+/* 页脚 */
+.foot{
+  height:56px; flex:0 0 56px;
+  display:flex; align-items:center; justify-content:space-between;
+  border-top:1px solid var(--line);
+  font-family:var(--mono); font-size:var(--fs-label); color:var(--faint);
+  letter-spacing:.1em;
+}
+
+/* 通用元件 */
+.card{
+  background:var(--surface); border:1px solid var(--line);
+  border-radius:var(--r-card); padding:20px 22px;
+}
+.chip{
+  display:inline-block; font-size:var(--fs-small); color:var(--muted);
+  background:var(--tint); border-radius:var(--r-chip);
+  padding:5px 13px; white-space:nowrap;
+}
+.metric{
+  font-family:var(--serif); font-weight:700; color:var(--accent);
+  line-height:1; letter-spacing:-.02em;
+}
+.metric-lg{ font-size:44px; }
+.metric-md{ font-size:34px; }
+.label{
+  font-family:var(--mono); font-size:var(--fs-label);
+  letter-spacing:.12em; color:var(--faint);
+}
+.grid-2{ display:grid; grid-template-columns:1fr 1fr; gap:var(--gap); }
+.grid-3{ display:grid; grid-template-columns:repeat(3,1fr); gap:var(--gap); }
+.grid-4{ display:grid; grid-template-columns:repeat(4,1fr); gap:var(--gap); }
+
+/* 大数字单位（跟随 .metric 使用） */
+.unit{ font-size:20px; margin-left:2px; letter-spacing:0; font-family:var(--serif); }
+
+/* ===== 皮肤（传播大脑） ===== */
+/* ============================================================
+   传播大脑皮肤（内部版）
+   用法：tokens.css 之后引入；字体若本机未安装，用下面 @font-face 指到公司字体文件
+   ============================================================ */
+:root{
+  --paper:#f7f7f5; --surface:#ffffff; --wash:#eaf2f6; --tint:#f0f0ef;
+  --ink:#1a1a1a; --muted:#656565; --faint:rgba(26,26,26,.45);
+  --line:#ddddd9; --line-strong:#c9c9c5;
+  --accent:#00a9ff; --accent-ink:#0086e0;
+  --serif:"Step Serif","Songti SC",serif;      /* ← 换成公司自有字体名 */
+  --sans:"Step Sans","PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:"Step Mono","Step Sans",SFMono-Regular,Consolas,monospace;
+}
+
+/* 若公司字体文件随包分发，取消注释并改路径（务必确认授权范围） */
+/*
+@font-face{font-family:"MediaSans";src:url("../05-brand-skins/fonts/MediaSans-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"MediaSans";src:url("../05-brand-skins/fonts/MediaSans-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"MediaSerif";src:url("../05-brand-skins/fonts/MediaSerif-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+*/
+
+@page{ size:1280px 720px; margin:0 }
+@media print{
+  html,body{background:#fff;margin:0;padding:0}
+  #stage{display:flex!important;flex-direction:column!important;gap:0!important;padding:0!important}
+  .slide{display:flex!important;position:relative!important;width:1280px!important;height:720px!important;inset:auto!important;page-break-after:always;break-after:page;margin:0!important}
+  .slide:last-of-type{page-break-after:auto;break-after:auto}
+}
+body{margin:0;background:#8f8f8b}
+#stage{display:flex;flex-direction:column;align-items:center;gap:22px;padding:22px 0}
+.slide{margin:0}
+/* 组件 */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);padding:18px 20px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.grid-5{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.rowline{display:grid;grid-template-columns:76px 1fr;gap:20px;align-items:baseline;
+  border-top:1px solid var(--line);padding-top:14px}
+.k{font-family:var(--mono);font-size:var(--fs-label);letter-spacing:.12em;color:var(--accent)}
+.h3s{font-family:var(--serif);font-size:19px;font-weight:700;line-height:1.35;color:var(--ink);margin:0}
+.ps{font-size:12.5px;color:var(--muted);line-height:1.8;margin:6px 0 0}
+.pb{font-size:var(--fs-body);color:var(--muted);line-height:var(--lh-body);margin:10px 0 0}
+.statement{font-family:var(--serif);font-weight:700;letter-spacing:-.01em;color:var(--ink);line-height:1.45}
+.flow{display:flex;align-items:stretch;gap:10px}
+.flow > .step{flex:1;border:1px solid var(--line);border-radius:var(--r-card);background:var(--surface);padding:14px 16px}
+.flow > .arrow{display:flex;align-items:center;color:var(--line-strong);font-size:15px}
+.takeaway{margin-top:20px;border-top:1px solid var(--line);padding-top:14px;
+  font-size:13.5px;color:var(--ink);line-height:1.6}
+.takeaway b{color:var(--accent);font-weight:600}
+.takeaway .lb{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--faint);margin-right:10px}
+
+/* ===== 版式组件（v2 新增，参考厂商官网的视觉元素） ===== */
+/* 分屏对比 */
+.split{display:grid;grid-template-columns:1fr 1px 1fr;gap:0;align-items:stretch}
+.split .divider{background:var(--line)}
+.split .side{padding:26px 28px}
+.split .side.l{padding-left:0}
+.split .side.r{padding-right:0}
+/* 分层带状 */
+.bands{display:flex;flex-direction:column;gap:12px}
+.band{border:1px solid var(--line);border-radius:var(--r-card);background:var(--surface);
+  padding:16px 20px;display:grid;grid-template-columns:120px 1fr auto;gap:20px;align-items:center}
+.band .tag{font-family:var(--mono);font-size:var(--fs-label);letter-spacing:.12em;color:var(--accent)}
+.band .t{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink)}
+.band .d{font-size:12px;color:var(--muted)}
+.band.accent{background:var(--wash);border-color:rgba(0,169,255,.32)}
+/* 节点连线流程 */
+.flowline{display:flex;align-items:center;gap:0}
+.flowline .node{flex:1;text-align:center;position:relative}
+.flowline .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);
+  margin:0 auto 12px;box-shadow:0 0 0 5px rgba(0,169,255,.12)}
+.flowline .node.sub .dot{background:var(--surface);border:2px solid var(--line-strong);box-shadow:none}
+.flowline .line{height:1px;background:var(--line);flex:0 0 26px;margin-bottom:44px}
+.flowline .nt{font-family:var(--serif);font-size:17px;font-weight:700;color:var(--ink)}
+.flowline .nd{font-size:11.5px;color:var(--muted);margin-top:6px;line-height:1.7}
+/* 编号矩阵 */
+.mx{display:grid;gap:12px}
+.mx5{grid-template-columns:repeat(5,1fr)}
+.mx6{grid-template-columns:repeat(3,1fr)}
+.tile{border:1px solid var(--line);border-radius:var(--r-card);background:var(--surface);padding:16px 16px}
+.tile .n{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--accent)}
+.tile .ic{width:26px;height:26px;border-radius:7px;background:var(--wash);margin:10px 0 10px;
+  border:1px solid rgba(0,169,255,.25)}
+.tile .tt{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink);line-height:1.35}
+.tile .td{font-size:11.5px;color:var(--muted);margin-top:7px;line-height:1.75}
+/* 阶梯 */
+.stair{display:flex;align-items:flex-end;gap:10px}
+.st{flex:1;border:1px solid var(--line);border-radius:10px 10px 0 0;background:var(--surface);
+  padding:14px 14px 16px;display:flex;flex-direction:column;justify-content:flex-end}
+.st.a{background:var(--wash);border-color:rgba(0,169,255,.3)}
+/* 窗口 mock */
+.win{border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}
+.win .bar{height:24px;background:var(--tint);border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:5px;padding:0 10px}
+.win .bar i{width:6px;height:6px;border-radius:50%;background:var(--line-strong);display:block}
+.win .ct{padding:14px 14px 16px}
+/* 大按钮演示 */
+.btnwrap{display:flex;justify-content:center;margin:8px 0 0}
+.btnbig{border:1px solid rgba(0,169,255,.45);background:var(--wash);color:var(--accent-ink);
+  border-radius:999px;padding:14px 38px;font-size:16px;letter-spacing:.04em;
+  box-shadow:0 10px 26px rgba(0,169,255,.18)}
+/* 编号清单（非卡片） */
+.numlist{display:flex;flex-direction:column}
+.numlist .item{display:grid;grid-template-columns:52px 150px 1fr;gap:18px;align-items:baseline;
+  border-top:1px solid var(--line);padding:13px 0}
+.numlist .item:last-child{border-bottom:1px solid var(--line)}
+.numlist .no{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.numlist .nm{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink)}
+.numlist .ds{font-size:12.5px;color:var(--muted);line-height:1.75}
+/* 分层堆叠 */
+.stack{display:flex;flex-direction:column;gap:10px}
+.slab{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 18px;
+  display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center}
+.slab .sn{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink)}
+.slab .sd{font-size:12px;color:var(--muted);line-height:1.7}
+/* 时间轴 */
+.tl{display:flex;align-items:flex-start;position:relative;padding-top:26px}
+.tl .tln{flex:1;position:relative;padding-top:18px}
+.tl .tln::before{content:'';position:absolute;left:0;top:0;width:100%;height:1px;background:var(--line)}
+.tl .tln:first-child::before{background:var(--accent)}
+.tl .kd{position:absolute;left:0;top:-5px;width:10px;height:10px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(0,169,255,.14)}
+.tl .ph{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--accent)}
+.tl .tt{font-family:var(--serif);font-size:17px;font-weight:700;color:var(--ink);margin:8px 0 6px}
+.tl .td{font-size:11.5px;color:var(--muted);line-height:1.75;padding-right:18px}
+/* 大数字 */
+.bignum{font-family:var(--serif);font-size:46px;font-weight:700;color:var(--accent);line-height:1;letter-spacing:-.02em}
+
+
+/* ===== App 界面 mock ===== */
+.phone{border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden;
+  padding:10px 12px 8px;position:relative;min-height:270px;display:flex;flex-direction:column}
+.phone.acc{border-color:rgba(0,169,255,.35);background:#fbfdfe}
+.pstatus{display:flex;justify-content:space-between;align-items:center;font-size:8px;color:#a8a8a4;
+  font-family:var(--mono);padding:0 2px 8px}
+.pdots{display:flex;gap:2px}.pdots::before,.pdots::after{content:'';width:9px;height:5px;border-radius:1px;background:#ddddd9}
+.phead{font-family:var(--serif);font-size:13.5px;font-weight:700;color:var(--ink);margin-bottom:8px}
+.psearch{background:var(--tint);border-radius:20px;padding:5px 10px;font-size:8.5px;color:#a8a8a4;margin-bottom:9px}
+.prow{display:flex;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid #f2f2f0}
+.pthumb{width:26px;height:26px;border-radius:6px;background:linear-gradient(135deg,#eaf2f6,#d8e8f4);flex:none;
+  border:1px solid #e3eef6}
+.pt{font-size:9.5px;font-weight:600;color:var(--ink);line-height:1.3}
+.pd{font-size:8px;color:#8b8b88;margin-top:2px}
+.ptabs{display:flex;justify-content:space-around;margin-top:auto;padding-top:9px;border-top:1px solid #f2f2f0}
+.ptabs i{width:16px;height:3px;border-radius:2px;background:#e3e3e0;display:block}
+.ptag{position:absolute;bottom:26px;left:12px;font-size:7.5px;color:#0086e0;font-family:var(--mono);letter-spacing:.02em}
+
+/* ===== P11 复刻晋升 P09 的成果卡样式 ===== */
+.hsup{height:100%;display:flex;align-items:center}
+.hsup-card{display:grid;grid-template-columns:repeat(4,1fr);width:100%;background:#fff;
+  border:1px solid var(--line);border-radius:18px;margin-top:44px}
+.hsup-col{position:relative;text-align:center;padding:70px 18px 30px;display:flex;flex-direction:column}
+.hsup-col + .hsup-col{border-left:1px solid var(--line)}
+.hsup-ico{position:absolute;top:-52px;left:50%;width:84px;height:102px;
+  border-radius:11px;overflow:hidden;background:#fff;border:1px solid var(--line);
+  box-shadow:0 9px 20px rgba(12,44,84,.15);display:flex;align-items:center;justify-content:center;
+  transform:translateX(-50%) rotate(-6deg)}
+.hsup-col:nth-child(2n) .hsup-ico{transform:translateX(-50%) rotate(5deg)}
+.hsup-ico img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.hsup-ico svg{width:84px;height:102px;display:block}
+.hsup-nm{font-family:var(--serif);font-size:17px;font-weight:700;color:var(--ink);margin-bottom:12px;letter-spacing:-.01em}
+.hsup-mt{font-family:var(--serif);font-size:28px;font-weight:700;color:var(--accent);line-height:1;letter-spacing:-.02em}
+.hsup-ml{font-size:10.5px;color:#a8a8a4;margin:7px 0 13px}
+.hsup-div{height:1px;background:var(--line);margin:0 4px 13px}
+.hsup-ds{font-size:11px;color:var(--muted);line-height:1.75;text-align:center}
+
+/* ===== P12 PC 窗口 ===== */
+.pcwin{flex:1;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;
+  box-shadow:0 14px 34px rgba(12,44,84,.10)}
+.pcbar{height:30px;background:var(--tint);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:5px;padding:0 12px}
+.pcbar i{width:7px;height:7px;border-radius:50%;background:var(--line-strong);display:block}
+.pcbar .url{margin-left:14px;background:#fff;border:1px solid var(--line);border-radius:20px;
+  padding:3px 12px;font-size:9px;color:#a8a8a4;font-family:var(--mono)}
+.pcbody{display:grid;grid-template-columns:1fr 236px;min-height:300px}
+.pcmain{padding:22px 26px;border-right:1px solid var(--line)}
+.pckicker{font-size:9.5px;color:var(--accent);font-family:var(--mono);letter-spacing:.1em}
+.pctitle{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink);line-height:1.45;margin:10px 0 8px}
+.pcmeta{font-size:9.5px;color:#a8a8a4;margin-bottom:14px}
+.pcline{height:7px;background:#f0f0ef;border-radius:4px;margin-bottom:8px}
+.pcbtn{display:inline-block;margin-top:10px;background:var(--wash);border:1px solid rgba(0,169,255,.45);
+  color:var(--accent-ink);border-radius:999px;padding:9px 26px;font-size:12.5px;
+  box-shadow:0 8px 20px rgba(0,169,255,.16)}
+.pcside{padding:18px 18px;background:#fbfcfd}
+.pcsh{font-size:10px;color:var(--accent);font-family:var(--mono);letter-spacing:.08em;margin-bottom:12px}
+.pcsitem{display:flex;flex-direction:column;gap:3px;padding:9px 0;border-top:1px solid var(--line)}
+.pcsitem b{font-size:11.5px;color:var(--ink);font-weight:700}
+.pcsitem span{font-size:9.5px;color:#8b8b88}
+.pcsitem.b b{color:var(--accent-ink)}
+/* 真实截图框 */
+.phone.shot{padding:0;overflow:hidden;height:310px;display:flex;flex-direction:column}
+.shotbar{height:22px;background:var(--tint);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:4px;padding:0 8px}
+.shotbar i{width:5px;height:5px;border-radius:50%;background:var(--line-strong);display:block}
+.shotbar span{margin-left:6px;font-size:7.5px;color:#8b8b88;font-family:var(--mono)}
+.phone.shot img{width:100%;height:288px;object-fit:cover;object-position:top center;display:block}
+/* 结构保障：nav 顶 / foot 底 */
+.slide > .nav{flex:0 0 64px}
+.slide > .foot{flex:0 0 56px}
+/* 导语（lede） */
+.lede{font-size:12.5px;line-height:1.85;color:var(--muted);margin:14px 0 0;max-width:1080px}
+.lede b{color:var(--ink);font-weight:600}
+/* 标题单行保护 */
+.head h1,.head h2{white-space:nowrap}
+
+
+/* 大标题行高：让字形完整落在盒内，细线不再压字 */
+.head h2{ line-height:1.34 !important; padding-top:2px; }
+
+</style></head><body><div id="stage">
+<!-- 01 封面 -->
+<!-- 01 封面 -->
+<section class="slide">
+  <div class="nav"><span><img class="logo" src="assets/logo-primary.png" alt="传播大脑"></span><span class="topic">浙报集团 · 技术体系升级</span></div>
+  <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:0;min-height:0">
+    <div style="padding-right:20px;margin-left:-40px">
+      <div class="label" style="color:var(--accent);margin-bottom:16px">MEDIA INFRASTRUCTURE · 2026</div>
+      <h1 style="font-family:var(--serif);font-size:40px;font-weight:700;line-height:1.3;letter-spacing:-.02em;margin:0;color:var(--ink);white-space:nowrap">
+        从单点到全链，从被动到主动</h1>
+      <hr class="rule" style="margin:22px 0 16px;max-width:460px">
+      <div style="font-size:16px;color:var(--ink);line-height:1.7">打造全国媒体公共技术服务基础设施</div>
+      <div class="label" style="margin-top:9px;color:#8b8b88">万媒 · 传播大模型 · 灵思　三件套体系化升级战略方案</div>
+      <div class="label" style="margin-top:22px;color:var(--accent)">传播大脑　·　2026.10</div>
+    </div>
+    <div style="position:relative;height:100%;display:flex;align-items:center;justify-content:flex-end">
+      <img src="assets/hero-commind-tech.png" alt="" style="width:112%;height:auto;object-fit:contain;margin-right:-9%">
+    </div>
+  </div>
+</section>
+
+<!-- 02 金句 -->
+<section class="slide">
+  <div class="nav"><span class="topic">判断 / THE POINT</span><span><img class="logo" src="assets/logo-primary.png" alt="传播大脑"></span></div>
+  <div style="margin:auto 0">
+    <div class="statement" style="font-size:58px">工具不该是三个孤岛。</div>
+    <div style="height:1px;background:var(--line);margin:28px 0 22px;max-width:520px"></div>
+    <div class="pb" style="max-width:820px;font-size:15px;line-height:2">
+      <b style="color:var(--ink)">万媒</b>是业务底座，<b style="color:var(--ink)">传播大模型</b>是智能引擎，<b style="color:var(--ink)">灵思</b>是入口与编排——<br>
+      三者长在一起，才叫基础设施。
+    </div>
+  </div>
+  <div class="foot"><span>传播大脑</span><span>02 / 14</span></div>
+</section>
+
+<!-- 03 四个转变 -->
+<section class="slide">
+  <div class="nav"><span class="topic">理念 / FOUR SHIFTS</span><span><img class="logo" src="assets/logo-primary.png" alt="传播大脑"></span></div>
+  <div class="head"><h2>四个转变</h2><span class="sub">以用为本 · 业务驱动 · 体系赋能 · 生态共赢</span></div>
+  <hr class="rule">
+  <div class="lede">跳出单一工具建设的线性思维，以媒体内容生产全业务链路为主轴，重构工具与业务、技术与采编、内部与外部的关系。</div>
+  <div class="body" style="justify-content:center">
+    <div class="hsup" style="margin-top:0">
+      <div class="hsup-card">
+        <div class="hsup-col">
+          <div class="hsup-ico" style="display:flex;align-items:center;justify-content:center"><span style="font-family:var(--serif);font-size:26px;font-weight:700;color:var(--accent)">01</span></div>
+          <div class="hsup-nm">单点工具 → 全链体系</div>
+          <div class="hsup-mt">4 支柱</div>
+          <div class="hsup-ml">平台 · 数据 · 场景 · 技术</div>
+          <div class="hsup-div"></div>
+          <div class="hsup-ds">解决「入口分散、数据割裂、场景脱节、协同不足」</div>
+        </div>
+        <div class="hsup-col">
+          <div class="hsup-ico" style="display:flex;align-items:center;justify-content:center"><span style="font-family:var(--serif);font-size:26px;font-weight:700;color:var(--accent)">02</span></div>
+          <div class="hsup-nm">被动支撑 → 主动服务</div>
+          <div class="hsup-mt">下沉一线</div>
+          <div class="hsup-ml">挖掘痛点 · 前置方案</div>
+          <div class="hsup-div"></div>
+          <div class="hsup-ds">从「等需求、做支撑」到主动驱动生产流程重构</div>
+        </div>
+        <div class="hsup-col">
+          <div class="hsup-ico" style="display:flex;align-items:center;justify-content:center"><span style="font-family:var(--serif);font-size:26px;font-weight:700;color:var(--accent)">03</span></div>
+          <div class="hsup-nm">角色割裂 → 共创融合</div>
+          <div class="hsup-mt">FDE</div>
+          <div class="hsup-ml">技术 + 采编双向融合</div>
+          <div class="hsup-div"></div>
+          <div class="hsup-ds">采编深度参与产品定义、场景设计、测试验证全周期</div>
+        </div>
+        <div class="hsup-col">
+          <div class="hsup-ico" style="display:flex;align-items:center;justify-content:center"><span style="font-family:var(--serif);font-size:26px;font-weight:700;color:var(--accent)">04</span></div>
+          <div class="hsup-nm">内部自用 → 生态共赢</div>
+          <div class="hsup-mt">3 步放大</div>
+          <div class="hsup-ml">内部打磨 · 全省验证 · 外部放大</div>
+          <div class="hsup-div"></div>
+          <div class="hsup-ds">用得越多、融合越深、能力越强</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>传播大脑</span><span>03 / 14</span></div>
+</section>
+
+<!-- 04 三件套架构（等距图） -->
+<section class="slide">
+  <div class="nav"><span class="topic">体系 / ONE SYSTEM</span><span><img class="logo" src="assets/logo-primary.png" alt="传播大脑"></span></div>
+  <div class="head"><h2>一个体系：三件套长在一起</h2><span class="sub">一个入口 · 一套体系 · 全省贯通</span></div>
+  <hr class="rule">
+  <div class="body" style="justify-content:center">
+    <svg viewBox="0 0 1152 470" style="width:100%;height:auto;display:block" font-family="Step Sans,PingFang SC,sans-serif">
+  <defs>
+    <marker id="a1" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 1 L7 4.5 L0 8" fill="none" stroke="#9fc8de" stroke-width="1.3"/></marker>
+    <linearGradient id="upG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#bfe2f4"/><stop offset="1" stop-color="#00a9ff"/></linearGradient>
+    <filter id="sd" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0c2c54" flood-opacity=".07"/></filter>
+  </defs>
+
+  <!-- ===== 左：一个基座（三层堆叠） ===== -->
+  <rect x="0" y="0" width="636" height="470" rx="16" fill="#fff" stroke="#e3e8ee"/>
+  <text x="22" y="26" font-size="9" fill="#a8a8a4" font-family="Step Mono,monospace" letter-spacing="1.2">ONE PLATFORM · 统一智能采编工作台</text>
+
+  <!-- 灵思层 -->
+  <g filter="url(#sd)">
+    <rect x="18" y="38" width="600" height="86" rx="12" fill="#eaf2f6" stroke="#bfe2f4"/>
+  </g>
+  <image href="assets/灵思.png" x="40" y="52" width="30" height="30"/>
+  <text x="86" y="66" font-size="15" font-weight="700" fill="#1a1a1a">灵思 · 全场景智能应用入口</text>
+  <text x="86" y="84" font-size="9" fill="#0086e0" font-family="Step Mono,monospace" letter-spacing=".8">ENTRY &amp; ORCHESTRATION</text>
+  <g font-size="9.5" fill="#0086e0">
+    <rect x="330" y="52" width="76" height="24" rx="12" fill="#fff" stroke="#cfe0ee"/><text x="368" y="68" text-anchor="middle">技能编排</text>
+    <rect x="412" y="52" width="76" height="24" rx="12" fill="#fff" stroke="#cfe0ee"/><text x="450" y="68" text-anchor="middle">场景专家</text>
+    <rect x="494" y="52" width="76" height="24" rx="12" fill="#fff" stroke="#cfe0ee"/><text x="532" y="68" text-anchor="middle">效果追踪</text>
+    <rect x="330" y="82" width="106" height="24" rx="12" fill="#fff" stroke="#cfe0ee"/><text x="383" y="98" text-anchor="middle">统一工作台入口</text>
+    <rect x="442" y="82" width="128" height="24" rx="12" fill="#fff" stroke="#cfe0ee"/><text x="506" y="98" text-anchor="middle">一句话说需求</text>
+  </g>
+
+  <path d="M318 150v-9" stroke="#8fc4dd" stroke-width="1.5"/>
+  <polygon points="318,132 313,141 323,141" fill="#00a9ff"/>
+  <text x="330" y="142" font-size="8.5" fill="#a8a8a4">提供编排与入口能力 ↑</text>
+
+  <!-- 万媒层 -->
+  <g filter="url(#sd)">
+    <rect x="18" y="152" width="600" height="86" rx="12" fill="#fff" stroke="#ddddd9"/>
+  </g>
+  <image href="assets/万媒.png" x="38" y="162" width="30" height="25"/>
+  <text x="80" y="180" font-size="15" font-weight="700" fill="#1a1a1a">万媒 · 业务底座</text>
+  <text x="80" y="198" font-size="9" fill="#a8a8a4" font-family="Step Mono,monospace" letter-spacing=".8">BUSINESS FOUNDATION</text>
+  <g font-size="9.5" fill="#656565">
+    <rect x="330" y="166" width="60" height="24" rx="12" fill="#f7f7f5"/><text x="360" y="182" text-anchor="middle">素材库</text>
+    <rect x="396" y="166" width="60" height="24" rx="12" fill="#f7f7f5"/><text x="426" y="182" text-anchor="middle">采编</text>
+    <rect x="462" y="166" width="60" height="24" rx="12" fill="#f7f7f5"/><text x="492" y="182" text-anchor="middle">媒资</text>
+    <rect x="528" y="166" width="60" height="24" rx="12" fill="#f7f7f5"/><text x="558" y="182" text-anchor="middle">分发</text>
+    <rect x="330" y="196" width="76" height="24" rx="12" fill="#f7f7f5"/><text x="368" y="212" text-anchor="middle">蜂鸟审校</text>
+    <rect x="412" y="196" width="86" height="24" rx="12" fill="#f7f7f5"/><text x="455" y="212" text-anchor="middle">效果统计</text>
+    <rect x="504" y="196" width="84" height="24" rx="12" fill="#f7f7f5"/><text x="546" y="212" text-anchor="middle">业务数据</text>
+  </g>
+
+  <path d="M318 264v-9" stroke="#8fc4dd" stroke-width="1.5"/>
+  <polygon points="318,246 313,255 323,255" fill="#00a9ff"/>
+  <text x="330" y="256" font-size="8.5" fill="#a8a8a4">提供业务流程与数据 ↑</text>
+
+  <!-- 大模型层 -->
+  <g filter="url(#sd)">
+    <rect x="18" y="266" width="600" height="94" rx="12" fill="#fff" stroke="#ddddd9"/>
+  </g>
+  <image href="assets/传播大模型.png" x="38" y="282" width="26" height="26"/>
+  <text x="74" y="292" font-size="15" font-weight="700" fill="#1a1a1a">传播大模型 · 智能引擎</text>
+  <text x="74" y="310" font-size="9" fill="#a8a8a4" font-family="Step Mono,monospace" letter-spacing=".8">INTELLIGENCE ENGINE</text>
+  <g font-size="9.5" fill="#656565">
+    <rect x="330" y="280" width="80" height="24" rx="12" fill="#f7f7f5"/><text x="370" y="296" text-anchor="middle">多体裁写作</text>
+    <rect x="416" y="280" width="80" height="24" rx="12" fill="#f7f7f5"/><text x="456" y="296" text-anchor="middle">多模态生成</text>
+    <rect x="502" y="280" width="80" height="24" rx="12" fill="#f7f7f5"/><text x="542" y="296" text-anchor="middle">智能编审</text>
+    <rect x="330" y="310" width="92" height="24" rx="12" fill="#f7f7f5"/><text x="376" y="326" text-anchor="middle">本地知识图谱</text>
+    <rect x="428" y="310" width="86" height="24" rx="12" fill="#f7f7f5"/><text x="471" y="326" text-anchor="middle">多智能体调度</text>
+    <rect x="520" y="310" width="62" height="24" rx="12" fill="#f7f7f5"/><text x="551" y="326" text-anchor="middle">模型路由</text>
+  </g>
+
+  <!-- 数据层 -->
+  <path d="M318 382v-8" stroke="#8fc4dd" stroke-width="1.5"/>
+  <polygon points="318,364 313,373 323,373" fill="#00a9ff"/>
+  <rect x="18" y="384" width="600" height="70" rx="12" fill="#f7f7f5" stroke="#e3e8ee"/>
+  <text x="40" y="408" font-size="12.5" font-weight="700" fill="#1a1a1a">统一媒体数据资产池</text>
+  <text x="40" y="426" font-size="9" fill="#a8a8a4" font-family="Step Mono,monospace" letter-spacing=".8">DATA ASSET POOL · 生产 → 分发 → 效果 → 优化</text>
+  <g font-size="9" fill="#656565">
+    <rect x="330" y="396" width="66" height="22" rx="11" fill="#fff" stroke="#ddddd9"/><text x="363" y="411" text-anchor="middle">素材资源库</text>
+    <rect x="402" y="396" width="66" height="22" rx="11" fill="#fff" stroke="#ddddd9"/><text x="435" y="411" text-anchor="middle">内容成品库</text>
+    <rect x="474" y="396" width="66" height="22" rx="11" fill="#fff" stroke="#ddddd9"/><text x="507" y="411" text-anchor="middle">传播效果库</text>
+    <rect x="546" y="396" width="66" height="22" rx="11" fill="#fff" stroke="#ddddd9"/><text x="579" y="411" text-anchor="middle">用户画像库</text>
+  </g>
+
+  <!-- ===== 中间：交付 ===== -->
+  <line x1="636" y1="236" x2="672" y2="236" stroke="#c9dcec" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <circle cx="636" cy="236" r="3.5" fill="#00a9ff"/><circle cx="672" cy="236" r="3.5" fill="#00a9ff"/>
+  <rect x="676" y="170" width="114" height="136" rx="12" fill="#fbfdfe" stroke="#bfe2f4"/>
+  <text x="733" y="190" font-size="8.5" fill="#7ba9c4" text-anchor="middle" font-family="Step Mono,monospace" letter-spacing=".8">DELIVERY</text>
+  <text x="733" y="210" font-size="12" font-weight="700" fill="#1a1a1a" text-anchor="middle">统一工作台</text>
+  <g font-size="8.5" fill="#656565">
+    <rect x="688" y="222" width="90" height="20" rx="10" fill="#fff" stroke="#dbe6f0"/><text x="733" y="236" text-anchor="middle">嵌入业务流</text>
+    <rect x="688" y="248" width="90" height="20" rx="10" fill="#fff" stroke="#dbe6f0"/><text x="733" y="262" text-anchor="middle">SaaS 下沉</text>
+    <rect x="688" y="274" width="90" height="20" rx="10" fill="#fff" stroke="#dbe6f0"/><text x="733" y="288" text-anchor="middle">本地部署</text>
+  </g>
+
+  <!-- ===== 右侧：五个场景（曲线连接） ===== -->
+  <path d="M790 236 C 830 236, 820 74, 860 74" stroke="#7fd0ff" stroke-width="1.3" fill="none"/>
+  <path d="M790 236 C 830 236, 820 150, 860 150" stroke="#7fd0ff" stroke-width="1.3" fill="none"/>
+  <path d="M790 236 C 830 236, 820 236, 860 236" stroke="#7fd0ff" stroke-width="1.3" fill="none"/>
+  <path d="M790 236 C 830 236, 820 322, 860 322" stroke="#7fd0ff" stroke-width="1.3" fill="none"/>
+  <path d="M790 236 C 830 236, 820 398, 860 398" stroke="#7fd0ff" stroke-width="1.3" fill="none"/>
+  <g>
+    <circle cx="790" cy="236" r="2.5" fill="#00a9ff"/>
+    <circle cx="860" cy="74" r="2.5" fill="#7fd0ff"/><circle cx="860" cy="150" r="2.5" fill="#7fd0ff"/>
+    <circle cx="860" cy="236" r="2.5" fill="#00a9ff"/>
+    <circle cx="860" cy="322" r="2.5" fill="#7fd0ff"/><circle cx="860" cy="398" r="2.5" fill="#7fd0ff"/>
+  </g>
+  <text x="860" y="30" font-size="9" fill="#a8a8a4" font-family="Step Mono,monospace" letter-spacing="1">FIVE SCENES · 五大生产场景</text>
+  <g font-family="Step Serif,Songti SC,serif" font-size="13.5" font-weight="700" fill="#1a1a1a">
+    <rect x="862" y="46" width="288" height="56" rx="11" fill="#fff" stroke="#e3e8ee"/><text x="880" y="72">选题策划</text>
+    <rect x="862" y="122" width="288" height="56" rx="11" fill="#fff" stroke="#e3e8ee"/><text x="880" y="148">图文快讯</text>
+    <rect x="862" y="194" width="288" height="56" rx="11" fill="#eaf2f6" stroke="#bfe2f4"/><text x="880" y="220">短视频新闻</text>
+    <rect x="862" y="294" width="288" height="56" rx="11" fill="#fff" stroke="#e3e8ee"/><text x="880" y="320">审核校对</text>
+    <rect x="862" y="370" width="288" height="56" rx="11" fill="#fff" stroke="#e3e8ee"/><text x="880" y="396">好作品策划</text>
+  </g>
+  <g font-size="8.5" fill="#8b8b88" font-family="Step Sans,PingFang SC,sans-serif">
+    <text x="880" y="88">经验拍板 → 数据驱动</text>
+    <text x="880" y="164">逐端撰写 → 一稿多发</text>
+    <text x="880" y="236">逐帧制作 → 分钟级量产</text>
+    <text x="880" y="336">人工逐审 → 智能初筛</text>
+    <text x="880" y="412">零散拼凑 → 全链路精品</text>
+  </g>
+</svg>
+  </div>
+  <div class="foot"><span>传播大脑</span><span>04 / 14</span></div>
+</section>
+
+<!-- 05 四大支柱 -->
+<!-- 05 四大支柱 -->
+<section class="slide">
+  <div class="nav"><span class="topic">体系 / FOUR PILLARS</span><span><img class="logo" src="assets/logo-primary.png" alt="传播大脑"></span></div>
+  <div class="head"><h2>四大核心支柱</h2><span class="sub">围绕策采编发评全流程，打通能力、数据、入口</span></div>
+  <hr class="rule">
+  <div class="lede">系统重构三件套的产品形态与能力边界，夯实全链能力底座，支撑「主动服务」升级。</div>
+  <div class="body" style="justify-content:center">
+    <div style="display:flex;gap:10px;margin-bottom:14px">
+      <div style="flex:1;background:#eaf2f6;border:1px solid #bfe2f4;border-radius:10px;padding:10px 14px;text-align:center">
+        <div style="font-family:var(--serif);font-size:20px;font-weight:700;color:var(--accent)">1 个</div>
+        <div style="font-size:9.5px;color:#656565;margin-top:1px">统一智能采编工作台</div></div>
+      <div style="flex:1;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-align:center">
+        <div style="font-family:var(--serif);font-size:20px;font-weight:700;color:var(--ink)">4 大</div>
+        <div style="font-size:9.5px;color:#656565;margin-top:1px">核心数据库</div></div>
+      <div style="flex:1;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-align:center">
+        <div style="font-family:var(--serif);font-size:20px;font-weight:700;color:var(--ink)">5 个</div>
+        <div style="font-size:9.5px;color:#656565;margin-top:1px">核心生产场景</div></div>
+      <div style="flex:1;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-align:center">
+        <div style="font-family:var(--serif);font-size:20px;font-weight:700;color:var(--ink)">4 层</div>
+        <div style="font-size:9.5px;color:#656565;margin-top:1px">技术体系</div></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+      <div style="border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px 18px">
+        <div style="display:flex;align-items:center;gap:9px;margin-bottom:9px">
+          <span style="width:28px;height:28px;border-radius:8px;background:#eaf2f6;border:1px solid #bfe2f4;
+            display:flex;align-items:center;justify-content:center">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11"/></svg></span>
+          <span style="font-family:var(--mono);font-size:9px;color:var(--accent);letter-spacing:.12em">PILLAR 01</span>
+          <span style="margin-left:auto;font-family:var(--mono);font-size:9px;color:#c9c9c5">01</span></div>
+        <div style="font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink)">平台统一</div>
+        <div style="font-size:10.5px;color:#8b8b88;margin:3px 0 8px">筑牢全省一张网的载体底座</div>
+        <div style="font-size:11.5px;color:var(--muted);line-height:1.8">万媒业务底座 + 大模型智能内核 + 灵思统一入口 → <b style="color:var(--ink)">统一智能采编工作台</b>；对内打通各子媒体，对外连通全省市县融媒体。</div>
+      </div>
+      <div style="border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px 18px">
+        <div style="display:flex;align-items:center;gap:9px;margin-bottom:9px">
+          <span style="width:28px;height:28px;border-radius:8px;background:#eaf2f6;border:1px solid #bfe2f4;
+            display:flex;align-items:center;justify-content:center">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></span>
+          <span style="font-family:var(--mono);font-size:9px;color:var(--accent);letter-spacing:.12em">PILLAR 02</span>
+          <span style="margin-left:auto;font-family:var(--mono);font-size:9px;color:#c9c9c5">02</span></div>
+        <div style="font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink)">数据整合</div>
+        <div style="font-size:10.5px;color:#8b8b88;margin:3px 0 8px">夯实业务跑通的底层根基</div>
+        <div style="font-size:11.5px;color:var(--muted);line-height:1.8">打通业务流程 / 模型数据 / 应用运营数据 → <b style="color:var(--ink)">统一媒体数据资产池</b>：素材资源库、内容成品库、传播效果库、用户画像库。</div>
+      </div>
+      <div style="border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px 18px">
+        <div style="display:flex;align-items:center;gap:9px;margin-bottom:9px">
+          <span style="width:28px;height:28px;border-radius:8px;background:#eaf2f6;border:1px solid #bfe2f4;
+            display:flex;align-items:center;justify-content:center">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="8" cy="7" r="1.6" fill="#0086e0"/><circle cx="15" cy="12" r="1.6" fill="#0086e0"/><circle cx="11" cy="17" r="1.6" fill="#0086e0"/></svg></span>
+          <span style="font-family:var(--mono);font-size:9px;color:var(--accent);letter-spacing:.12em">PILLAR 03</span>
+          <span style="margin-left:auto;font-family:var(--mono);font-size:9px;color:#c9c9c5">03</span></div>
+        <div style="font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink)">场景融合</div>
+        <div style="font-size:10.5px;color:#8b8b88;margin:3px 0 8px">以角色锚定场景，以场景串联能力</div>
+        <div style="font-size:11.5px;color:var(--muted);line-height:1.8">锁定核心角色 → 拆解真实痛点 → 整合三件套能力 → 共创迭代优化；聚焦 <b style="color:var(--ink)">五大核心生产场景</b>，开箱即用。</div>
+      </div>
+      <div style="border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px 18px">
+        <div style="display:flex;align-items:center;gap:9px;margin-bottom:9px">
+          <span style="width:28px;height:28px;border-radius:8px;background:#eaf2f6;border:1px solid #bfe2f4;
+            display:flex;align-items:center;justify-content:center">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg></span>
+          <span style="font-family:var(--mono);font-size:9px;color:var(--accent);letter-spacing:.12em">PILLAR 04</span>
+          <span style="margin-left:auto;font-family:var(--mono);font-size:9px;color:#c9c9c5">04</span></div>
+        <div style="font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink)">技术聚合</div>
+        <div style="font-size:10.5px;color:#8b8b88;margin:3px 0 8px">分层构建技术底座，模块化赋能</div>
+        <div style="font-size:11.5px;color:var(--muted);line-height:1.8">底座能力中台化 · 技术能力模块化 · 业务应用场景化；向内融合（媒立方 / 浙报智慧）→ 全省贯通 → 全国推广。</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>传播大脑</span><span>05 / 14</span></div>
+</section>
+
+<!-- 06 支柱一 平台统一 -->
+<section class="slide">
+  <div class="nav"><span class="topic">支柱一 / 平台统一</span><span><img class="logo" src="assets/logo-primary.png" alt="传播大脑"></span></div>
+  <div class="head"><h2>一个入口，全省贯通</h2><span class="sub">筑牢全省一张网的载体底座</span></div>
+  <hr class="rule">
+  <div class="lede">以万媒为业务底座、传播大模型为智能内核、灵思为统一应用入口，打造<b>浙报集团统一智能采编工作台</b>。</div>
+  <div class="body" style="justify-content:center">
+    <div style="display:grid;grid-template-columns:1fr 1.15fr;gap:26px;align-items:stretch">
+      <div style="display:flex;flex-direction:column">
+        <div style="display:flex;flex-direction:column;gap:0;height:100%;flex:1;justify-content:space-between">
+          <div style="display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;border-top:1px solid var(--line);padding-top:18px">
+            <span style="font-family:var(--mono);font-size:10px;color:var(--accent);padding-top:2px">01</span>
+            <div><div style="font-family:var(--serif);font-size:15px;font-weight:700;color:var(--ink)">对内：打通集团各子媒体、各采编条线</div>
+              <div style="font-size:11.5px;color:var(--muted);line-height:1.75;margin-top:3px">统一账号权限 · 统一任务流程 · 统一分发渠道 · 统一效果统计</div></div>
+          </div>
+          <div style="display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;border-top:1px solid var(--line);padding-top:18px">
+            <span style="font-family:var(--mono);font-size:10px;color:var(--accent);padding-top:2px">02</span>
+            <div><div style="font-family:var(--serif);font-size:15px;font-weight:700;color:var(--ink)">对外：连通全省市县融媒体中心</div>
+              <div style="font-size:11.5px;color:var(--muted);line-height:1.75;margin-top:3px">作为全省媒体智能生产的统一入口与能力输出枢纽，避免各地重复建设</div></div>
+          </div>
+          <div style="display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;border-top:1px solid var(--line);padding-top:18px">
+            <span style="font-family:var(--mono);font-size:10px;color:var(--accent);padding-top:2px">03</span>
+            <div><div style="font-family:var(--serif);font-size:15px;font-weight:700;color:var(--ink)">能力全部下沉，嵌入工作台</div>
+              <div style="font-size:11.5px;color:var(--muted);line-height:1.75;margin-top:3px">采编无需跳转多个产品，在日常工作流中即可调用万媒素材与大模型能力</div></div>
+          </div>
+        </div>
+        <div style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap">
+          <span class="chip">11 地市</span><span class="chip">重点区县融媒体</span><span class="chip">全省一张网</span>
+        </div>
+      </div>
+      <div style="border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(12,44,84,.10)">
+        <div style="height:26px;background:var(--tint);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:5px;padding:0 10px">
+          <i style="width:6px;height:6px;border-radius:50%;background:var(--line-strong);display:block"></i>
+          <i style="width:6px;height:6px;border-radius:50%;background:var(--line-strong);display:block"></i>
+          <i style="width:6px;height:6px;border-radius:50%;background:var(--line-strong);display:block"></i>
+          <span style="margin-left:8px;font-size:9px;color:#8b8b88;font-family:var(--mono)">万媒 · 统一智能采编工作台 · 应用中心</span>
+        </div>
+        <img src="assets/万媒工作台-裁.png" alt="万媒工作台" style="display:block;width:100%;height:auto">
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>传播大脑</span><span>06 / 14</span></div>
+</section>
+
+<!-- 07 支柱二 数据整合 -->
+<!-- 07 数据整合（环形闭环） -->
+<!-- 07 数据整合（玻璃面板） -->
+<!-- 07 数据整合（玻璃面板 · 克制版） -->
+<section class="slide">
+  <div class="nav"><span class="topic">支柱二 / 数据整合</span><span><img class="logo" src="assets/logo-primary.png" alt="传播大脑"></span></div>
+  <div class="head"><h2>数据是燃料，不是副产品</h2><span class="sub">没有数据打通，所有场景都是空中楼阁</span></div>
+  <hr class="rule">
+  <div class="body" style="justify-content:center">
+    <div style="display:grid;grid-template-columns:1fr 340px;gap:26px;align-items:start;position:relative">
+
+      <!-- ===== 左：玻璃面板 ===== -->
+      <div style="position:relative;height:396px">
+        <!-- 主玻璃窗（淡到几乎看不见的底 ✓ 靠阴影立起来 ✓）-->
+        <div style="position:absolute;left:0;top:0;right:0;height:344px;border-radius:20px;
+          background:rgba(255,255,255,.9);border:1px solid rgba(255,255,255,.95);
+          box-shadow:0 26px 64px rgba(20,52,90,.10),0 1px 0 rgba(255,255,255,.9) inset">
+          <!-- 窗口标题栏 -->
+          <div style="position:absolute;left:22px;top:18px;display:flex;align-items:center;gap:7px">
+            <i style="width:8px;height:8px;border-radius:50%;background:#e2ebf2;display:block"></i>
+            <i style="width:8px;height:8px;border-radius:50%;background:#e2ebf2;display:block"></i>
+            <i style="width:8px;height:8px;border-radius:50%;background:#e2ebf2;display:block"></i>
+            <span style="margin-left:12px;font-size:9px;color:#a8a8a4;font-family:var(--mono);letter-spacing:.08em">数据资产池 · 工作台</span>
+          </div>
+          <!-- 标题 -->
+          <div style="position:absolute;left:24px;top:48px;display:flex;align-items:center;gap:10px">
+            <span style="width:30px;height:30px;border-radius:9px;background:#eaf2f6;border:1px solid #bfe2f4;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.6" rx="7.8" ry="2.9"/><path d="M4.2 5.6v6c0 1.6 3.5 2.9 7.8 2.9s7.8-1.3 7.8-2.9v-6"/><path d="M4.2 11.6v6c0 1.6 3.5 2.9 7.8 2.9s7.8-1.3 7.8-2.9v-6"/></svg></span>
+            <div>
+              <div style="font-family:var(--serif);font-size:17px;font-weight:700;color:var(--ink)">统一媒体数据资产池</div>
+              <div style="font-size:8.5px;color:#a8a8a4;font-family:var(--mono);letter-spacing:.1em;margin-top:2px">ASSET POOL · 4 CORE DATABASES</div>
+            </div>
+          </div>
+          <!-- 四个库卡 -->
+          <div style="position:absolute;left:24px;right:24px;top:112px;display:grid;grid-template-columns:1fr 1fr;gap:10px">
+            <div style="border:1px solid #eef4f8;border-radius:11px;background:#fff;padding:14px 15px;box-shadow:0 6px 16px rgba(20,52,90,.05)">
+              <div style="display:flex;align-items:center;gap:7px"><span style="width:24px;height:24px;border-radius:7px;background:#eaf2f6;border:1px solid #bfe2f4;display:flex;align-items:center;justify-content:center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 7.5l9 4.5 9-4.5L12 3z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5 12 21l9-4.5"/></svg></span>
+                <span style="font-size:12.5px;font-weight:700;color:var(--ink)">素材资源库</span></div>
+              <div style="font-size:10px;color:#8b8b88;margin-top:8px">图文 · 视频 · 音频 · 政策文件</div></div>
+            <div style="border:1px solid #eef4f8;border-radius:11px;background:#fff;padding:14px 15px;box-shadow:0 6px 16px rgba(20,52,90,.05)">
+              <div style="display:flex;align-items:center;gap:7px"><span style="width:24px;height:24px;border-radius:7px;background:#eaf2f6;border:1px solid #bfe2f4;display:flex;align-items:center;justify-content:center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5L13.5 3z"/><path d="M13.5 3v5.5H19"/><path d="M8.8 15.2l2.1 2.1 4.3-4.3"/></svg></span>
+                <span style="font-size:12.5px;font-weight:700;color:var(--ink)">内容成品库</span></div>
+              <div style="font-size:10px;color:#8b8b88;margin-top:8px">图文 · 短视频 · 专题 · 深度稿</div></div>
+            <div style="border:1px solid #bfe2f4;border-radius:11px;background:#eaf2f6;padding:14px 15px;box-shadow:0 8px 20px rgba(0,169,255,.12)">
+              <div style="display:flex;align-items:center;gap:7px"><span style="width:24px;height:24px;border-radius:7px;background:#fff;border:1px solid #bfe2f4;display:flex;align-items:center;justify-content:center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20V4.5"/><path d="M3.5 20h17"/><path d="M7 16.5l4.2-4.6 3 2.6L20 8"/><circle cx="20" cy="8" r="1.3" fill="#0086e0" stroke="none"/></svg></span>
+                <span style="font-size:12.5px;font-weight:700;color:#0086e0">传播效果库</span></div>
+              <div style="font-size:10px;color:#5f89a3;margin-top:8px">阅读 · 转发 · 完播 · 涨粉</div></div>
+            <div style="border:1px solid #eef4f8;border-radius:11px;background:#fff;padding:14px 15px;box-shadow:0 6px 16px rgba(20,52,90,.05)">
+              <div style="display:flex;align-items:center;gap:7px"><span style="width:24px;height:24px;border-radius:7px;background:#eaf2f6;border:1px solid #bfe2f4;display:flex;align-items:center;justify-content:center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.2" cy="8.2" r="3.4"/><path d="M2.8 20c0-3.5 2.9-5.9 6.4-5.9s6.4 2.4 6.4 5.9"/><path d="M16.8 5.6a3 3 0 0 1 0 5.4"/><path d="M18.4 20c0-2.1-.6-3.8-1.7-4.9"/></svg></span>
+                <span style="font-size:12.5px;font-weight:700;color:var(--ink)">用户画像库</span></div>
+              <div style="font-size:10px;color:#8b8b88;margin-top:8px">人群 · 偏好 · 地域 · 活跃度</div></div>
+          </div>
+          <!-- 闭环流程条（在面板内部 ✓ 不飘 ✓）-->
+          <div style="position:absolute;left:24px;right:24px;bottom:16px;height:40px;border-radius:11px;
+            background:#f7f9fb;border:1px solid #eef4f8;display:flex;align-items:center;justify-content:center;gap:0">
+            <span style="font-size:10.5px;color:#1a1a1a;font-weight:600;padding:0 10px">生产</span>
+            <span style="color:#7fd0ff;font-size:11px">→</span>
+            <span style="font-size:10.5px;color:#1a1a1a;font-weight:600;padding:0 10px">分发</span>
+            <span style="color:#7fd0ff;font-size:11px">→</span>
+            <span style="font-size:10.5px;color:#0086e0;font-weight:700;padding:0 10px">效果</span>
+            <span style="color:#7fd0ff;font-size:11px">→</span>
+            <span style="font-size:10.5px;color:#1a1a1a;font-weight:600;padding:0 10px">优化</span>
+            <span style="color:#c9c9c5;font-size:11px;margin-left:8px">↺</span>
+            <span style="font-size:9px;color:#a8a8a4;margin-left:6px">每轮更准</span>
+          </div>
+        </div>
+        <!-- 底部：反哺三出口 -->
+        <div style="position:absolute;left:0;right:0;bottom:0;display:flex;gap:9px">
+          <div style="flex:1;border:1px solid #eef4f8;border-radius:10px;background:#fff;padding:9px 12px;box-shadow:0 6px 16px rgba(20,52,90,.05)">
+            <div style="display:flex;align-items:center;gap:6px"><span style="display:flex"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12a8.5 8.5 0 0 1 14.6-5.9"/><path d="M20.5 3.4v5.2h-5.2"/><path d="M20.5 12a8.5 8.5 0 0 1-14.6 5.9"/><path d="M3.5 20.6v-5.2h5.2"/></svg></span><span style="font-size:10px;font-weight:700;color:var(--ink)">反哺素材库</span></div>
+            <div style="font-size:8.5px;color:#8b8b88;margin-top:3px">标注高传播价值特征</div></div>
+          <div style="flex:1;border:1px solid #eef4f8;border-radius:10px;background:#fff;padding:9px 12px;box-shadow:0 6px 16px rgba(20,52,90,.05)">
+            <div style="display:flex;align-items:center;gap:6px"><span style="display:flex"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2.5"/><rect x="10.4" y="10.4" width="3.2" height="3.2" rx=".8"/><path d="M10 7V4.2M14 7V4.2M10 19.8V17M14 19.8V17M7 10H4.2M7 14H4.2M19.8 10H17M19.8 14H17"/></svg></span><span style="font-size:10px;font-weight:700;color:var(--ink)">优化大模型</span></div>
+            <div style="font-size:8.5px;color:#8b8b88;margin-top:3px">生成逻辑 · 标题 · 选题模型</div></div>
+          <div style="flex:1;border:1px solid #eef4f8;border-radius:10px;background:#fff;padding:9px 12px;box-shadow:0 6px 16px rgba(20,52,90,.05)">
+            <div style="display:flex;align-items:center;gap:6px"><span style="display:flex"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="4.8"/><path d="M12 3.4V12"/><circle cx="12" cy="12" r="1.5" fill="#0086e0" stroke="none"/></svg></span><span style="font-size:10px;font-weight:700;color:var(--ink)">校准灵思预判</span></div>
+            <div style="font-size:8.5px;color:#8b8b88;margin-top:3px">热点洞察准确率提升</div></div>
+        </div>
+        <!-- 两个漂浮胶囊（骑在主窗边缘 ✓ 只两个 ✓）-->
+      </div>
+
+      <!-- 连接箭头：从面板右沿 → 右栏左沿（横跨 26px 缝 ✓）-->
+      <div style="position:absolute;left:786px;top:196px;display:flex;align-items:center">
+        <span style="width:20px;height:1.5px;background:linear-gradient(90deg,#bfe2f4,#00a9ff)"></span>
+        <svg width="9" height="9" viewBox="0 0 9 9" style="margin-left:-1px"><path d="M0 1 L7 4.5 L0 8 z" fill="#00a9ff"/></svg>
+      </div>
+      <!-- ===== 右：说明 ===== -->
+      <div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--accent);letter-spacing:.12em;margin-bottom:9px">统一口径 · 三大统一</div>
+        <div style="display:flex;flex-direction:column;gap:0;margin-bottom:14px">
+          <div style="display:flex;align-items:baseline;gap:10px;border-top:1px solid var(--line);padding:8px 0">
+            <span style="font-size:11.5px;font-weight:700;color:var(--ink)">统一数据标准</span>
+            <span style="font-size:9.5px;color:#8b8b88">同一份素材只入一次</span></div>
+          <div style="display:flex;align-items:baseline;gap:10px;border-top:1px solid var(--line);padding:8px 0">
+            <span style="font-size:11.5px;font-weight:700;color:var(--ink)">统一标签体系</span>
+            <span style="font-size:9.5px;color:#8b8b88">跨库检索不失联</span></div>
+          <div style="display:flex;align-items:baseline;gap:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0">
+            <span style="font-size:11.5px;font-weight:700;color:var(--ink)">统一统计口径</span>
+            <span style="font-size:9.5px;color:#8b8b88">全省数据可对齐</span></div>
+        </div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--accent);letter-spacing:.12em;margin-bottom:7px">闭环为什么重要</div>
+        <div style="font-size:10.5px;color:var(--muted);line-height:1.95">
+          没有效果回流，数据就是死档案；<br>
+          有了回流，每一轮分发都让下一轮生产更准。<br>
+          这也是三件套能"越用越强"的原因。
+        </div>
+        <div style="margin-top:12px;border:1px solid #bfe2f4;background:#eaf2f6;border-radius:10px;padding:10px 12px">
+          <div style="display:flex;align-items:center;gap:7px;margin-bottom:7px">
+            <span style="width:5px;height:5px;border-radius:50%;background:#00a9ff"></span>
+            <span style="font-size:8.5px;color:#0086e0;font-family:var(--mono);letter-spacing:.1em">文思 · 语料库运营平台 / 语料广场</span></div>
+          <div style="border:1px solid #d7e9f6;border-radius:8px;overflow:hidden;background:#fff">
+            <img src="assets/语料广场.png" style="display:block;width:100%;height:104px;object-fit:cover;object-position:top center">
+          </div>
+          <div style="display:flex;gap:14px;margin-top:8px;flex-wrap:wrap">
+            <span style="font-size:9.5px;color:#656565">数据源 <b style="font-family:var(--serif);font-size:13px;color:#0086e0">8000+</b></span>
+            <span style="font-size:9.5px;color:#656565">原始 <b style="font-family:var(--serif);font-size:13px;color:#1a1a1a">120亿+</b></span>
+            <span style="font-size:9.5px;color:#656565">语料库 <b style="font-family:var(--serif);font-size:13px;color:#1a1a1a">5 大类</b></span>
+            <span style="font-size:9.5px;color:#656565">精品 <b style="font-family:var(--serif);font-size:13px;color:#1a1a1a">200万+</b></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>传播大脑</span><span>07 / 14</span></div>
+</section>
+
+<!-- 08 五大场景 -->
+<section class="slide">
+  <div class="nav"><span class="topic">支柱三 / 场景融合</span><span><img class="logo" src="assets/logo-primary.png" alt="传播大脑"></span></div>
+  <div class="head"><h2>五个场景，五种角色</h2><span class="sub">以角色锚定场景，以场景串联技术能力</span></div>
+  <hr class="rule">
+  <div class="lede">锁定核心角色 → 拆解真实痛点 → 整合三件套能力 → 共创迭代优化。</div>
+  <div class="body" style="justify-content:flex-start;padding-top:10px">
+    <div class="mx mx5" style="margin-top:8px">
+      <div class="tile" style="min-height:196px;padding:20px 18px"><div class="n" style="font-size:10.5px">SCENE 01</div><div class="ic" style="display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><path d="M15.6 8.4 13.9 13.9 8.4 15.6 10.1 10.1z"/></svg></div>
+        <div class="tt" style="font-size:19px;margin-top:12px">选题策划</div><div class="td" style="font-size:11px;margin-top:9px;line-height:1.8">选题编辑 / 策划岗<br><b style="color:var(--ink)">经验拍板 → 数据驱动</b></div></div>
+      <div class="tile" style="min-height:196px;padding:20px 18px"><div class="n" style="font-size:10.5px">SCENE 02</div><div class="ic" style="display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 2.5 5.5 13.6h5.4l-1.3 7.9 8-11.2h-5.4l1.2-7.8z"/></svg></div>
+        <div class="tt" style="font-size:19px;margin-top:12px">图文快讯</div><div class="td" style="font-size:11px;margin-top:9px;line-height:1.8">快讯编辑 / 新媒体运营<br><b style="color:var(--ink)">逐端撰写 → 一稿多发</b></div></div>
+      <div class="tile" style="min-height:196px;padding:20px 18px"><div class="n" style="font-size:10.5px">SCENE 03</div><div class="ic" style="display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.8" y="4.6" width="18.4" height="14.8" rx="3.2"/><path d="M10.2 9.2l5 2.8-5 2.8z"/></svg></div>
+        <div class="tt" style="font-size:19px;margin-top:12px">短视频新闻</div><div class="td" style="font-size:11px;margin-top:9px;line-height:1.8">短视频编导 / 新媒体记者<br><b style="color:var(--ink)">逐帧制作 → 分钟级量产</b></div></div>
+      <div class="tile" style="min-height:196px;padding:20px 18px"><div class="n" style="font-size:10.5px">SCENE 04</div><div class="ic" style="display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.6c0 4.5 2.9 8.2 7 9.4 4.1-1.2 7-4.9 7-9.4V6l-7-3z"/><path d="M9.2 12.2l2 2 3.8-3.8"/></svg></div>
+        <div class="tt" style="font-size:19px;margin-top:12px">审核校对</div><div class="td" style="font-size:11px;margin-top:9px;line-height:1.8">编审 / 内容风控岗<br><b style="color:var(--ink)">人工逐审 → 智能初筛</b></div></div>
+      <div class="tile" style="min-height:196px;padding:20px 18px"><div class="n" style="font-size:10.5px">SCENE 05</div><div class="ic" style="display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9.4" r="5.6"/><path d="M8.6 14.2 7.4 21l4.6-2.6 4.6 2.6-1.2-6.8"/></svg></div>
+        <div class="tt" style="font-size:19px;margin-top:12px">好作品策划</div><div class="td" style="font-size:11px;margin-top:9px;line-height:1.8">深度报道编辑 / 项目负责人<br><b style="color:var(--ink)">零散拼凑 → 全链路精品</b></div></div>
+    </div>
+    <div style="margin-top:20px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+      <div style="border:1px solid var(--line);border-top:2px solid #00a9ff;border-radius:0 0 10px 10px;background:#fff;padding:16px 18px">
+        <div style="display:flex;align-items:center;gap:8px">
+          <span style="width:22px;height:22px;border-radius:6px;background:#eaf2f6;border:1px solid #bfe2f4;display:flex;align-items:center;justify-content:center">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 7.5l9 4.5 9-4.5L12 3z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5 12 21l9-4.5"/></svg></span>
+          <span style="font-family:var(--mono);font-size:10px;color:var(--accent);letter-spacing:.1em">万媒 · 业务底座</span></div>
+        <div style="font-size:11.5px;color:var(--muted);line-height:1.95;margin-top:9px">
+          统一资讯中心 · 素材库<br>分发通道 · 蜂鸟审校<br><b style="color:var(--ink)">供给：素材与业务流程</b></div>
+      </div>
+      <div style="border:1px solid var(--line);border-top:2px solid #00a9ff;border-radius:0 0 10px 10px;background:#fff;padding:16px 18px">
+        <div style="display:flex;align-items:center;gap:8px">
+          <span style="width:22px;height:22px;border-radius:6px;background:#eaf2f6;border:1px solid #bfe2f4;display:flex;align-items:center;justify-content:center">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2.5"/><path d="M10 7V4.2M14 7V4.2M10 19.8V17M14 19.8V17M7 10H4.2M7 14H4.2M19.8 10H17M19.8 14H17"/></svg></span>
+          <span style="font-family:var(--mono);font-size:10px;color:var(--accent);letter-spacing:.1em">传播大模型 · 智能引擎</span></div>
+        <div style="font-size:11.5px;color:var(--muted);line-height:1.95;margin-top:9px">
+          热点监测 · 初稿生成<br>脚本配音 · 多体裁写作<br><b style="color:var(--ink)">供给：智能生成能力</b></div>
+      </div>
+      <div style="border:1px solid var(--line);border-top:2px solid #00a9ff;border-radius:0 0 10px 10px;background:#fff;padding:16px 18px">
+        <div style="display:flex;align-items:center;gap:8px">
+          <span style="width:22px;height:22px;border-radius:6px;background:#eaf2f6;border:1px solid #bfe2f4;display:flex;align-items:center;justify-content:center">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h6l2 3h8"/><path d="M4 12h16M4 18h16"/><circle cx="8" cy="12" r="1.4" fill="#0086e0" stroke="none"/></svg></span>
+          <span style="font-family:var(--mono);font-size:10px;color:var(--accent);letter-spacing:.1em">灵思 · 编排枢纽</span></div>
+        <div style="font-size:11.5px;color:var(--muted);line-height:1.95;margin-top:9px">
+          同类对标 · 效果追踪<br>发布时机 · 场景专家<br><b style="color:var(--ink)">供给：编排与最佳实践</b></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>传播大脑</span><span>08 / 14</span></div>
+</section>
+
+<!-- 09 三个真实产品 -->
+<!-- 09 三个真实产品 -->
+<section class="slide">
+  <div class="nav"><span class="topic">场景 / PRODUCTS</span><span><img class="logo" src="assets/logo-primary.png" alt="传播大脑"></span></div>
+  <div class="head"><h2>三个真实落地的产品</h2><span class="sub">灵思 · 蜂鸟审校 · 播说新闻</span></div>
+  <hr class="rule">
+  <div class="lede">不是演示，是已经在跑的界面——分别对应「选题与快讯」「审核校对」「短视频生产」三个场景。</div>
+  <div class="body" style="justify-content:flex-start;padding-top:14px">
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+      <div>
+        <div style="border:1px solid var(--line);border-radius:11px;overflow:hidden;box-shadow:0 10px 26px rgba(12,44,84,.10);background:#fff">
+          <img src="assets/灵思助手.png" style="display:block;width:100%;height:214px;object-fit:cover;object-position:left top">
+        </div>
+        <div style="display:flex;align-items:baseline;gap:8px;margin-top:12px">
+          <span style="font-family:var(--mono);font-size:9px;color:var(--accent);letter-spacing:.12em">SCENE 01</span>
+          <span style="font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink)">灵思 · 智能应用入口</span></div>
+        <div style="font-size:11px;color:var(--muted);line-height:1.8;margin-top:5px">
+          <b style="color:var(--ink)">潮新闻助理 / 青年说助理 / 直播助理</b>三个场景专家；汇总长文、写信、解释代码、制定计划——<b style="color:var(--ink)">一句话说需求</b>。<br>
+          对应场景：选题策划 · 图文快讯</div>
+      </div>
+      <div>
+        <div style="border:1px solid var(--line);border-radius:11px;overflow:hidden;box-shadow:0 10px 26px rgba(12,44,84,.10);background:#fff">
+          <img src="assets/蜂鸟审校.png" style="display:block;width:100%;height:214px;object-fit:cover;object-position:left top">
+        </div>
+        <div style="display:flex;align-items:baseline;gap:8px;margin-top:12px">
+          <span style="font-family:var(--mono);font-size:9px;color:var(--accent);letter-spacing:.12em">SCENE 02</span>
+          <span style="font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink)">蜂鸟审校 · 审核校对</span></div>
+        <div style="font-size:11px;color:var(--muted);line-height:1.8;margin-top:5px">
+          <b style="color:var(--ink)">40+ 校对标准 · 100+ 校对规则</b>；核对最新权威事实、按发布时间回溯巡检，覆盖五级体系信源。<br>
+          对应场景：审核校对</div>
+      </div>
+      <div>
+        <div style="border:1px solid var(--line);border-radius:11px;overflow:hidden;box-shadow:0 10px 26px rgba(12,44,84,.10);background:#fff">
+          <img src="assets/播说新闻.png" style="display:block;width:100%;height:214px;object-fit:cover;object-position:left top">
+        </div>
+        <div style="display:flex;align-items:baseline;gap:8px;margin-top:12px">
+          <span style="font-family:var(--mono);font-size:9px;color:var(--accent);letter-spacing:.12em">SCENE 03</span>
+          <span style="font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink)">播说新闻 · 短视频生产</span></div>
+        <div style="font-size:11px;color:var(--muted);line-height:1.8;margin-top:5px">
+          <b style="color:var(--ink)">主播报播 / 纯场景播报</b>两种形态；输入主题即生成旁白文案，9:16 竖屏 · 30s · 新闻播报 · 可引用素材库。<br>
+          对应场景：短视频新闻</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>传播大脑</span><span>09 / 14</span></div>
+</section>
+
+<!-- 10 四层技术体系 -->
+<section class="slide">
+  <div class="nav"><span class="topic">支柱四 / 技术聚合</span><span><img class="logo" src="assets/logo-primary.png" alt="传播大脑"></span></div>
+  <div class="head"><h2>四层技术体系</h2><span class="sub">打破三件套产品边界，以场景需求调度技术能力</span></div>
+  <hr class="rule">
+  <div class="body" style="justify-content:center">
+    <div style="display:flex;gap:22px;margin:0 auto;width:100%;align-items:stretch">
+      <div style="flex:none;width:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px">
+        <svg width="18" height="250" viewBox="0 0 18 250" fill="none">
+          <path d="M9 8v234" stroke="#00a9ff" stroke-opacity=".5" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M2.5 18L9 6l6.5 12" stroke="#00a9ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="9" cy="242" r="2.6" fill="#00a9ff" fill-opacity=".5"/></svg>
+        <div style="font-family:var(--mono);font-size:8px;color:var(--accent);letter-spacing:.1em;text-align:center;line-height:1.5">业务<br>向上</div>
+      </div>
+      <div style="flex:1;display:flex;flex-direction:column;gap:10px">
+        <div style="border:1px solid #bfe2f4;border-radius:12px;background:#eaf2f6;padding:14px 18px;box-shadow:0 6px 20px rgba(0,169,255,.10)">
+          <div style="display:flex;align-items:baseline;gap:10px">
+            <span style="font-family:var(--mono);font-size:8.5px;color:#0086e0;letter-spacing:.12em">LAYER 04 · 场景落地</span>
+            <span style="margin-left:auto;font-size:9px;color:#7ba9c4">直接面向采编</span></div>
+          <div style="font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink);margin:5px 0 8px">业务场景 · 五大场景专家智能体</div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap">
+            <span class="chip" style="font-size:9px;background:#fff;border:1px solid #cfe0ee;color:#0086e0">选题策划</span>
+            <span class="chip" style="font-size:9px;background:#fff;border:1px solid #cfe0ee;color:#0086e0">图文快讯</span>
+            <span class="chip" style="font-size:9px;background:#fff;border:1px solid #cfe0ee;color:#0086e0">短视频新闻</span>
+            <span class="chip" style="font-size:9px;background:#fff;border:1px solid #cfe0ee;color:#0086e0">审核校对</span>
+            <span class="chip" style="font-size:9px;background:#fff;border:1px solid #cfe0ee;color:#0086e0">好作品策划</span>
+          </div>
+        </div>
+        <div style="border:1px solid #ddddd9;border-radius:12px;background:#fff;padding:14px 18px;box-shadow:0 4px 14px rgba(20,52,90,.05)">
+          <div style="font-family:var(--mono);font-size:8.5px;color:#a8a8a4;letter-spacing:.12em">LAYER 03 · 灵思技能编排</div>
+          <div style="font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink);margin:5px 0 8px">原子化技能模块 · 像搭积木一样组合</div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap">
+            <span class="chip" style="font-size:9px">热点监测</span><span class="chip" style="font-size:9px">素材聚合</span>
+            <span class="chip" style="font-size:9px">文稿生成</span><span class="chip" style="font-size:9px">合规审核</span>
+            <span class="chip" style="font-size:9px">效果复盘</span><span class="chip" style="font-size:9px">+ 更多</span>
+          </div>
+        </div>
+        <div style="border:1px solid #ddddd9;border-radius:12px;background:#fff;padding:14px 18px;box-shadow:0 4px 14px rgba(20,52,90,.05)">
+          <div style="font-family:var(--mono);font-size:8.5px;color:#a8a8a4;letter-spacing:.12em">LAYER 02 · 中台能力聚合</div>
+          <div style="font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink);margin:5px 0 8px">统一媒体大模型能力中台</div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:2px">
+            <div style="border-top:1px solid var(--line);padding-top:6px"><div style="font-size:10px;font-weight:700;color:var(--ink)">内容生成域</div>
+              <div style="font-size:9.5px;color:var(--muted);margin-top:2px">多体裁写作 · 标题优化 · 多模态生成</div></div>
+            <div style="border-top:1px solid var(--line);padding-top:6px"><div style="font-size:10px;font-weight:700;color:var(--ink)">素材检索域</div>
+              <div style="font-size:9.5px;color:var(--muted);margin-top:2px">热点洞察 · 跨模态检索 · 信源校验</div></div>
+            <div style="border-top:1px solid var(--line);padding-top:6px"><div style="font-size:10px;font-weight:700;color:var(--ink)">数据运营域</div>
+              <div style="font-size:9.5px;color:var(--muted);margin-top:2px">效果分析 · 受众画像 · 爆款规律</div></div>
+          </div>
+        </div>
+        <div style="border:1px solid #ddddd9;border-radius:12px;background:#fafbfc;padding:14px 18px;box-shadow:0 4px 14px rgba(20,52,90,.05)">
+          <div style="font-family:var(--mono);font-size:8.5px;color:#a8a8a4;letter-spacing:.12em">LAYER 01 · 底层技术底座</div>
+          <div style="display:flex;align-items:center;gap:10px;margin-top:6px">
+            <img src="assets/传播大模型.png" style="width:22px;height:22px">
+            <div style="font-family:var(--serif);font-size:15px;font-weight:700;color:var(--ink)">传播大模型 · 浙江本地知识图谱 · 多智能体调度引擎</div>
+            <span style="margin-left:auto;font-size:9.5px;color:#656565">万媒业务流程能力 + 灵思应用编排能力</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>传播大脑</span><span>10 / 14</span></div>
+</section>
+
+<!-- 11 FDE -->
+<!-- 11 FDE -->
+<section class="slide">
+  <div class="nav"><span class="topic">机制 / FDE</span><span><img class="logo" src="assets/logo-primary.png" alt="传播大脑"></span></div>
+  <div class="head"><h2>FDE：把工程师派到编辑身边</h2><span class="sub">前沿部署工程师 · 打通技术与业务的人才边界</span></div>
+  <hr class="rule">
+  <div class="lede">把工具能力带进去，赋能采编；把真实需求带回来，驱动迭代——从根源上解决「技术做出来、业务用不起来」。</div>
+  <div class="body" style="justify-content:flex-start;padding-top:10px;gap:16px">
+
+    <!-- 上半：左右对照 -->
+    <div class="split" style="align-items:center">
+      <div class="side l" style="padding:14px 22px 14px 0">
+        <div class="label">传统模式</div>
+        <div class="h3s" style="font-size:18px;margin-top:8px">「等需求、做支撑」</div>
+        <div class="ps" style="line-height:1.9;margin-top:8px;font-size:11px">
+          技术部门在后端被动响应 · 需求经多轮转述后失真<br>做出来才发现不合用 · 产品与业务两条平行线</div>
+      </div>
+      <div class="divider"></div>
+      <div class="side r" style="padding:14px 0 14px 22px">
+        <div class="label" style="color:var(--accent)">FDE 模式</div>
+        <div class="h3s" style="font-size:18px;margin-top:8px">「带能力下沉一线」</div>
+        <div class="ps" style="line-height:1.9;margin-top:8px;font-size:11px">
+          派驻核心采编条线长期驻场 · 参与产品定义、场景设计、测试验证全周期<br>既懂采编逻辑、又懂技术产品、还懂运营交付</div>
+      </div>
+    </div>
+
+    <!-- 下半：FDE 工作回路（玻璃面板 ✓）-->
+    <div style="position:relative;flex:1;min-height:0">
+      <div style="position:absolute;left:0;top:0;right:0;height:100%;border-radius:16px;
+        background:rgba(255,255,255,.9);border:1px solid rgba(255,255,255,.95);
+        box-shadow:0 18px 48px rgba(20,52,90,.09)">
+        <div style="position:absolute;left:20px;top:14px;display:flex;align-items:center;gap:7px">
+          <i style="width:7px;height:7px;border-radius:50%;background:#e2ebf2;display:block"></i>
+          <i style="width:7px;height:7px;border-radius:50%;background:#e2ebf2;display:block"></i>
+          <i style="width:7px;height:7px;border-radius:50%;background:#e2ebf2;display:block"></i>
+          <span style="margin-left:10px;font-size:8.5px;color:#a8a8a4;font-family:var(--mono);letter-spacing:.08em">FDE 工作回路 · 需求当天带回，次日可验</span>
+        </div>
+        <svg viewBox="0 0 1100 196" style="position:absolute;left:0;top:36px;width:100%;height:calc(100% - 36px)" font-family="Step Sans,PingFang SC,sans-serif">
+          <defs>
+            <marker id="fa" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 1 L7 4.5 L0 8" fill="none" stroke="#00a9ff" stroke-width="1.4"/></marker>
+            <filter id="fs" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#0c2c54" flood-opacity=".10"/></filter>
+          </defs>
+          <!-- 三个主体 -->
+          <g filter="url(#fs)"><rect x="40" y="52" width="200" height="82" rx="14" fill="#fff" stroke="#ddddd9"/></g>
+          <text x="140" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">技术团队</text>
+          <text x="140" y="104" text-anchor="middle" font-size="9.5" fill="#8b8b88">算法 · 产品 · 工程</text>
+          <text x="140" y="120" text-anchor="middle" font-size="9.5" fill="#8b8b88">制定能力路线</text>
+
+          <g filter="url(#fs)"><rect x="450" y="40" width="200" height="106" rx="16" fill="#eaf2f6" stroke="#bfe2f4"/></g>
+          <text x="550" y="66" text-anchor="middle" font-size="9" fill="#0086e0" font-family="Step Mono,monospace" letter-spacing="1">ON SITE</text>
+          <text x="550" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">FDE</text>
+          <text x="550" y="112" text-anchor="middle" font-size="9.5" fill="#5f89a3">驻场 · 陪跑 · 现场配置</text>
+          <text x="550" y="130" text-anchor="middle" font-size="9.5" fill="#5f89a3">当天验证 · 当天反馈</text>
+
+          <g filter="url(#fs)"><rect x="860" y="52" width="200" height="82" rx="14" fill="#fff" stroke="#ddddd9"/></g>
+          <text x="960" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">采编一线</text>
+          <text x="960" y="104" text-anchor="middle" font-size="9.5" fill="#8b8b88">选题 · 快讯 · 短视频 · 审校</text>
+          <text x="960" y="120" text-anchor="middle" font-size="9.5" fill="#8b8b88">真实痛点在这里</text>
+
+          <!-- 上：能力带进去 -->
+          <path d="M240 78 H446" stroke="#00a9ff" stroke-width="1.6" marker-end="url(#fa)"/>
+          <path d="M650 78 H856" stroke="#00a9ff" stroke-width="1.6" marker-end="url(#fa)"/>
+          <text x="343" y="68" text-anchor="middle" font-size="9.5" fill="#0086e0">把能力带进去 →</text>
+          <text x="753" y="68" text-anchor="middle" font-size="9.5" fill="#0086e0">现场教 / 配技能 →</text>
+          <!-- 下：需求带回来 -->
+          <path d="M856 112 H654" stroke="#7fd0ff" stroke-width="1.6" marker-end="url(#fa)"/>
+          <path d="M446 112 H244" stroke="#7fd0ff" stroke-width="1.6" marker-end="url(#fa)"/>
+          <text x="753" y="130" text-anchor="middle" font-size="9.5" fill="#3f8fbd">← 痛点 / 反馈</text>
+          <text x="343" y="130" text-anchor="middle" font-size="9.5" fill="#3f8fbd">← 进需求池 / 排期</text>
+          <!-- 底部一句 -->
+          <text x="550" y="176" text-anchor="middle" font-size="9.5" fill="#a8a8a4" font-family="Step Mono,monospace" letter-spacing="1">能力向下 · 需求向上 · 每天闭环一次</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>传播大脑</span><span>11 / 14</span></div>
+</section>
+
+<!-- 12 生态化运营 -->
+<!-- 12 生态化运营（同心圆 + 编号清单） -->
+<!-- 12 生态化运营（玻璃面板 + 同心圆） -->
+<!-- 12 生态化运营（玻璃面板 + 三圈 + 数据条） -->
+<section class="slide">
+  <div class="nav"><span class="topic">运营 / ECOSYSTEM</span><span><img class="logo" src="assets/logo-primary.png" alt="传播大脑"></span></div>
+  <div class="head"><h2>用得越多，能力越强</h2><span class="sub">内部打磨 → 全省验证 → 外部放大</span></div>
+  <hr class="rule">
+  <div class="lede">坚持「用起来才是硬道理」：用真实业务场景驱动产品迭代，形成「用得越多、融合越深、能力越强」的正向循环。</div>
+  <div class="body" style="justify-content:flex-start;padding-top:8px">
+    <div style="display:grid;grid-template-columns:1fr 318px;gap:22px;align-items:start">
+
+      <!-- 左：玻璃面板 -->
+      <div style="position:relative;height:398px">
+        <div style="position:absolute;left:0;top:0;right:0;height:320px;border-radius:18px;
+          background:rgba(255,255,255,.9);border:1px solid rgba(255,255,255,.95);
+          box-shadow:0 22px 56px rgba(20,52,90,.10)">
+          <div style="position:absolute;left:20px;top:14px;display:flex;align-items:center;gap:7px">
+            <i style="width:7px;height:7px;border-radius:50%;background:#e2ebf2;display:block"></i>
+            <i style="width:7px;height:7px;border-radius:50%;background:#e2ebf2;display:block"></i>
+            <i style="width:7px;height:7px;border-radius:50%;background:#e2ebf2;display:block"></i>
+            <span style="margin-left:10px;font-size:8.5px;color:#a8a8a4;font-family:var(--mono);letter-spacing:.08em">生态放大路径 · 三圈辐射</span>
+          </div>
+          <svg viewBox="0 0 700 274" style="position:absolute;left:0;top:40px;width:700px;height:274px" font-family="Step Sans,PingFang SC,sans-serif">
+            <defs>
+              <radialGradient id="g12" cx="50%" cy="50%" r="52%"><stop offset="0%" stop-color="#eaf6fd" stop-opacity=".92"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+              <linearGradient id="r12a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00a9ff" stop-opacity=".5"/><stop offset="1" stop-color="#7fd0ff" stop-opacity=".18"/></linearGradient>
+              <linearGradient id="r12b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00a9ff" stop-opacity=".26"/><stop offset="1" stop-color="#7fd0ff" stop-opacity=".08"/></linearGradient>
+              <filter id="s12" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0c2c54" flood-opacity=".12"/></filter>
+            </defs>
+            <circle cx="196" cy="137" r="128" fill="url(#g12)"/>
+            <circle cx="196" cy="137" r="118" fill="#fff" fill-opacity=".5" stroke="#cfe0ee"/>
+            <circle cx="196" cy="137" r="118" fill="none" stroke="url(#r12b)" stroke-width="12"/>
+            <circle cx="196" cy="137" r="82" fill="#fff" fill-opacity=".7" stroke="#bfe2f4"/>
+            <circle cx="196" cy="137" r="82" fill="none" stroke="url(#r12a)" stroke-width="11"/>
+            <circle cx="196" cy="137" r="46" fill="#eaf2f6" stroke="#bfe2f4"/>
+            <g filter="url(#s12)"><circle cx="196" cy="137" r="30" fill="#00a9ff"/></g>
+            <text x="196" y="133" font-size="8" fill="#d6efff" text-anchor="middle" font-family="Step Mono,monospace" letter-spacing="1">CORE</text>
+            <text x="196" y="147" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">内部共建</text>
+            <g fill="#00a9ff" opacity=".5">
+              <circle cx="196" cy="19" r="2.8"/><circle cx="256" cy="31" r="2.8"/><circle cx="300" cy="72" r="2.8"/>
+              <circle cx="312" cy="137" r="2.8"/><circle cx="300" cy="202" r="2.8"/><circle cx="256" cy="243" r="2.8"/>
+              <circle cx="196" cy="255" r="2.8"/><circle cx="136" cy="243" r="2.8"/><circle cx="92" cy="202" r="2.8"/>
+              <circle cx="80" cy="137" r="2.8"/><circle cx="92" cy="72" r="2.8"/><circle cx="136" cy="31" r="2.8"/>
+            </g>
+            <g fill="#00a9ff" opacity=".38"><circle cx="243" cy="137" r="2.6"/><circle cx="219" cy="173" r="2.6"/><circle cx="173" cy="173" r="2.6"/><circle cx="149" cy="137" r="2.6"/><circle cx="173" cy="101" r="2.6"/><circle cx="219" cy="101" r="2.6"/></g>
+            <rect x="146" y="2" width="100" height="20" rx="10" fill="#fff" stroke="#dbe6f0"/>
+            <text x="196" y="16" font-size="9" fill="#1a1a1a" text-anchor="middle" font-weight="600">省外试验田</text>
+            <rect x="156" y="47" width="80" height="20" rx="10" fill="#fff" stroke="#cfe0ee"/>
+            <text x="196" y="61" font-size="9" fill="#1a1a1a" text-anchor="middle" font-weight="600">全省一张网</text>
+            <text x="196" y="92" font-size="8.5" fill="#0086e0" text-anchor="middle" font-weight="600">集团各采编队伍</text>
+            <!-- 右侧三段说明 -->
+            <g>
+              <circle cx="360" cy="42" r="4" fill="#00a9ff"/><text x="374" y="46" font-size="11" font-weight="700" fill="#1a1a1a">核心圈 · 集团内部</text>
+              <text x="374" y="64" font-size="9" fill="#8b8b88">各子媒体与采编条线深度共创，FDE 派驻一线</text>
+
+              <circle cx="360" cy="112" r="4" fill="#00a9ff" opacity=".7"/><text x="374" y="116" font-size="11" font-weight="700" fill="#1a1a1a">中圈 · 全省一张网</text>
+              <text x="374" y="134" font-size="9" fill="#8b8b88">11 地市及重点区县融媒体接入，素材共享 · 选题联动</text>
+              <text x="374" y="150" font-size="9" fill="#8b8b88">生产协同，验证可复制性</text>
+
+              <circle cx="360" cy="182" r="4" fill="#00a9ff" opacity=".45"/><text x="374" y="186" font-size="11" font-weight="700" fill="#1a1a1a">外圈 · 省外试验田</text>
+              <text x="374" y="204" font-size="9" fill="#8b8b88">省外头部兄弟媒体与重点行业客户，差异化需求反哺迭代</text>
+              <text x="374" y="220" font-size="9" fill="#8b8b88">验证行业普适性，为全国化输出积累经验</text>
+
+              <rect x="360" y="240" width="316" height="26" rx="8" fill="#eaf2f6" stroke="#bfe2f4"/>
+              <text x="374" y="257" font-size="9" fill="#0086e0">每一圈都在为下一圈提供"已验证的能力"</text>
+            </g>
+          </svg>
+        </div>
+        <!-- 底部数据条（与 P07 同款 ✓）-->
+        <div style="position:absolute;left:0;right:0;bottom:0;display:flex;gap:9px">
+          <div style="flex:1;border:1px solid var(--line);border-top:2px solid #00a9ff;border-radius:0 0 9px 9px;background:#fff;padding:10px 14px">
+            <div style="font-family:var(--serif);font-size:16px;font-weight:700;color:var(--accent)">1</div>
+            <div style="font-size:9.5px;color:#656565;margin-top:2px">个集团 · 起步于此</div></div>
+          <div style="flex:1;border:1px solid var(--line);border-top:2px solid #00a9ff;border-radius:0 0 9px 9px;background:#fff;padding:10px 14px">
+            <div style="font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink)">11<span style="font-size:10px"> 地市</span></div>
+            <div style="font-size:9.5px;color:#656565;margin-top:2px">+ 重点区县融媒体</div></div>
+          <div style="flex:1;border:1px solid var(--line);border-top:2px solid #00a9ff;border-radius:0 0 9px 9px;background:#fff;padding:10px 14px">
+            <div style="font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink)">省外</div>
+            <div style="font-size:9.5px;color:#656565;margin-top:2px">头部媒体与行业客户</div></div>
+        </div>
+      </div>
+
+      <!-- 右：三阶段清单 -->
+      <div style="display:flex;flex-direction:column;gap:9px">
+        <div style="border:1px solid #bfe2f4;border-radius:11px;background:#fff;padding:13px 15px;box-shadow:0 8px 20px rgba(0,169,255,.08)">
+          <div style="display:flex;align-items:center;gap:8px">
+            <span style="width:20px;height:20px;border-radius:6px;background:#eaf2f6;border:1px solid #bfe2f4;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:8.5px;color:#0086e0">01</span>
+            <span style="font-family:var(--serif);font-size:14px;font-weight:700;color:var(--ink)">内部深度共建</span>
+            <span style="margin-left:auto;font-family:var(--mono);font-size:8px;color:#a8a8a4">INSIDE</span></div>
+          <div style="font-size:10px;color:var(--muted);line-height:1.8;margin-top:6px">
+            全流程共创机制；FDE 派驻核心采编条线，采编深度参与产品定义、场景设计、测试验证。<b style="color:var(--ink)">打牢产品适配性</b></div>
+        </div>
+        <div style="border:1px solid var(--line);border-radius:11px;background:#fff;padding:13px 15px">
+          <div style="display:flex;align-items:center;gap:8px">
+            <span style="width:20px;height:20px;border-radius:6px;background:#f0f0ef;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:8.5px;color:#8b8b88">02</span>
+            <span style="font-family:var(--serif);font-size:14px;font-weight:700;color:var(--ink)">全省一张网整合</span>
+            <span style="margin-left:auto;font-family:var(--mono);font-size:8px;color:#a8a8a4">PROVINCE</span></div>
+          <div style="font-size:10px;color:var(--muted);line-height:1.8;margin-top:6px">
+            依托万媒底座与灵思统一入口构建全省协同网络；SaaS 快速下沉基层。<b style="color:var(--ink)">放大协同价值</b></div>
+        </div>
+        <div style="border:1px solid var(--line);border-radius:11px;background:#fff;padding:13px 15px">
+          <div style="display:flex;align-items:center;gap:8px">
+            <span style="width:20px;height:20px;border-radius:6px;background:#f0f0ef;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:8.5px;color:#8b8b88">03</span>
+            <span style="font-family:var(--serif);font-size:14px;font-weight:700;color:var(--ink)">省外重点客户</span>
+            <span style="margin-left:auto;font-family:var(--mono);font-size:8px;color:#a8a8a4">NATIONWIDE</span></div>
+          <div style="font-size:10px;color:var(--muted);line-height:1.8;margin-top:6px">
+            把外部差异化需求与行业先进实践作为迭代输入，验证产品行业普适性。<b style="color:var(--ink)">驱动能力升级</b></div>
+        </div>
+        <!-- 正循环提示 -->
+        <div style="border:1px solid #bfe2f4;background:#eaf2f6;border-radius:11px;padding:12px 15px">
+          <div style="display:flex;align-items:center;gap:7px">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0086e0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12a8.5 8.5 0 0 1 14.6-5.9"/><path d="M20.5 3.4v5.2h-5.2"/><path d="M20.5 12a8.5 8.5 0 0 1-14.6 5.9"/><path d="M3.5 20.6v-5.2h5.2"/></svg>
+            <span style="font-size:9px;color:#0086e0;font-family:var(--mono);letter-spacing:.1em">正循环</span></div>
+          <div style="font-size:10px;color:#2f88b0;line-height:1.8;margin-top:6px">
+            用的人越多 → 反馈越多 → 迭代越快 → 能力越强 →<b style="color:#0086e0">用的人更多</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>传播大脑</span><span>12 / 14</span></div>
+</section>
+
+<!-- 13 三阶段 -->
+<!-- 13 三阶段（版本式时间轴） -->
+<section class="slide">
+  <div class="nav"><span class="topic">路径 / ROADMAP</span><span><img class="logo" src="assets/logo-primary.png" alt="传播大脑"></span></div>
+  <div class="head"><h2>三阶段，15 个月</h2><span class="sub">内部打牢基础 → 全省协同验证 → 全国底座升级</span></div>
+  <hr class="rule">
+  <div class="lede">按「内部打牢基础—全省协同验证—全国底座升级」递进推进，用 15 个月完成从单点工具到全国性公共技术服务基础设施的层级跃升。</div>
+  <div class="body" style="justify-content:center">
+    <div style="position:relative;width:100%">
+      <!-- 时间主轴 -->
+      <div style="position:relative;height:2px;background:linear-gradient(90deg,#bfe2f4 0%,#00a9ff 55%,#00a9ff 100%);margin:0 0 0 0;border-radius:2px"></div>
+      <!-- 三个节点 -->
+      <div style="position:absolute;left:0;top:-6px;width:14px;height:14px;border-radius:50%;background:#00a9ff;box-shadow:0 0 0 5px rgba(0,169,255,.14)"></div>
+      <div style="position:absolute;left:33.3%;top:-6px;width:14px;height:14px;border-radius:50%;background:#00a9ff;box-shadow:0 0 0 5px rgba(0,169,255,.14)"></div>
+      <div style="position:absolute;left:66.6%;top:-6px;width:14px;height:14px;border-radius:50%;background:#00a9ff;box-shadow:0 0 0 5px rgba(0,169,255,.14)"></div>
+      <div style="position:absolute;right:0;top:-5px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid #00a9ff"></div>
+      <!-- 三列内容 -->
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:22px">
+        <div>
+          <div class="label" style="color:var(--accent)">3 - 6 个月</div>
+          <div style="font-family:var(--serif);font-size:20px;font-weight:700;color:var(--ink);margin-top:8px">基础整合期</div>
+          <div style="font-size:10px;color:#8b8b88;margin-top:2px">筑牢底座 · 跑通闭环</div>
+          <div style="border-top:1px solid var(--line);margin:10px 0 9px"></div>
+          <div style="font-size:10.5px;color:var(--muted);line-height:1.85">
+            统一智能采编工作台搭建<br>三件套底层数据与能力链路打通<br>媒立方、浙报智慧升级融合<br>跑通选题策划、图文快讯两大场景<br>FDE 初始队伍派驻
+          </div>
+        </div>
+        <div>
+          <div class="label" style="color:var(--accent)">6 - 12 个月</div>
+          <div style="font-family:var(--serif);font-size:20px;font-weight:700;color:var(--ink);margin-top:8px">全省协同期</div>
+          <div style="font-size:10px;color:#8b8b88;margin-top:2px">全域覆盖 · 验证价值</div>
+          <div style="border-top:1px solid var(--line);margin:10px 0 9px"></div>
+          <div style="font-size:10.5px;color:var(--muted);line-height:1.85">
+            五大场景全能力落地<br>11 地市及重点区县统一接入<br>素材共享 · 选题联动 · 生产协同<br>沉淀可量化效率数据与标杆案例<br>形成省内可复制标准模式
+          </div>
+        </div>
+        <div>
+          <div class="label" style="color:var(--accent)">12 - 18 个月</div>
+          <div style="font-family:var(--serif);font-size:20px;font-weight:700;color:var(--ink);margin-top:8px">开放放大期</div>
+          <div style="font-size:10px;color:#8b8b88;margin-top:2px">全国布局 · 底座升级</div>
+          <div style="border-top:1px solid var(--line);margin:10px 0 9px"></div>
+          <div style="font-size:10.5px;color:var(--muted);line-height:1.85">
+            全国媒体公共技术服务基础设施<br>开放标准化能力与运营服务<br>统一技术标准与开放接口<br>跨机构资源调度与数据互通<br>探索商业化与行业标准输出
+          </div>
+        </div>
+        <div>
+          <div class="label" style="color:#a8a8a4">持续迭代</div>
+          <div style="font-family:var(--serif);font-size:20px;font-weight:700;color:#8b8b88;margin-top:8px">能力持续扩展中</div>
+          <div style="font-size:10px;color:#a8a8a4;margin-top:2px">用得越多 · 能力越强</div>
+          <div style="border-top:1px solid var(--line);margin:10px 0 9px"></div>
+          <div style="font-size:10.5px;color:#a8a8a4;line-height:1.85">
+            以多元需求驱动能力迭代<br>「底座聚生态 · 生态育能力」<br>形成正向循环
+          </div>
+        </div>
+      </div>
+      <!-- 底部标注 -->
+      <div style="display:flex;align-items:center;gap:14px;margin-top:22px">
+        <span style="font-family:var(--mono);font-size:9.5px;color:#a8a8a4;letter-spacing:.1em">路径节奏</span>
+        <span style="flex:1;height:1px;background:var(--line)"></span>
+        <span style="font-size:10px;color:#656565">内部打磨 → 全省验证 → 外部放大 · 用得越多，融合越深，能力越强</span>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>传播大脑</span><span>13 / 14</span></div>
+</section>
+
+<!-- 14 收尾 -->
+<!-- 14 尾页 -->
+<!-- 14 尾页（内容不变 ✓ 晋升样式 ✓） -->
+<section class="slide">
+  <div class="nav"><span class="topic">总结 / TAKEAWAY</span><span><img class="logo" src="assets/logo-primary.png" alt="传播大脑"></span></div>
+  <div style="flex:1;position:relative;min-height:0">
+    <div style="position:absolute;left:0;top:50%;transform:translateY(-50%);max-width:720px">
+      <div class="statement" style="font-size:42px;margin-top:16px;line-height:1.45">技术自主 · 内容提效<br>服务普惠 · 价值引领</div>
+      <div style="width:520px;height:1px;background:var(--line);margin:26px 0 20px"></div>
+      <div class="pb" style="font-size:13.5px;line-height:2;max-width:640px">
+        从单点工具的零散布局，到全链路体系化能力的深度重构，再到全国性媒体公共技术服务基础设施的能级跃升——<br>
+        以<b style="color:var(--ink)">传播大模型</b>为核心引擎、<b style="color:var(--ink)">万媒</b>为业务载体、<b style="color:var(--ink)">灵思</b>为应用枢纽，
+        为全国主流媒体智能化转型提供坚实的公共技术支撑与<b style="color:var(--ink)">可复制的实践范式</b>。
+      </div>
+      <div class="label" style="margin-top:28px;color:#8b8b88">传播大脑　·　Q &amp; A</div>
+    </div>
+    <!-- 右侧几何装饰（晋升尾页同款 ✓）-->
+    <div style="position:absolute;right:20px;top:50%;transform:translateY(-50%);width:340px;height:290px">
+      <svg viewBox="0 0 340 290" style="width:100%;height:100%">
+        <circle cx="186" cy="112" r="92" fill="none" stroke="#cfe0ee" stroke-width="1.2"/>
+        <circle cx="186" cy="112" r="68" fill="none" stroke="#e3eef6" stroke-width="1"/>
+        <circle cx="268" cy="226" r="32" fill="#dfeaf3"/>
+        <circle cx="112" cy="226" r="4" fill="#00a9ff"/>
+        <path d="M92 186 L186 22 L280 186" fill="none" stroke="#eef4f8" stroke-width="1"/>
+      </svg>
+      <div class="label" style="position:absolute;right:30px;bottom:10px;color:#a8a8a4">2026.10</div>
+    </div>
+  </div>
+  <div class="foot"><span>传播大脑</span><span>14 / 14</span></div>
+</section>
+
+</div></body></html>
