@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>分享汇总 · Learnfordo</title>
-<meta name="description" content="高佳强所有分享过的 PPT、信息页、长图与 Demo 的汇总入口。">
+<title>对外分享 PPT · Learnfordo</title>
+<meta name="description" content="高佳强对外分享过的 PPT 汇总入口。">
 <style>
 :root{
   color-scheme: light dark;
@@ -73,22 +73,9 @@ footer a{color:var(--accent)}
 <body>
 <div class="wrap">
   <header>
-    <div class="kicker">Shares · Summary</div>
-    <h1>分享汇总</h1>
-    <p class="sub">每次分享的 PPT、信息页、长图与 Demo 都汇总在这里，点击卡片直接打开 · 共 <b id="total">0</b> 期</p>
-    <div class="controls">
-      <div class="search">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-        <input id="q" type="search" placeholder="搜索标题、描述、关键词…" autocomplete="off">
-      </div>
-      <div class="chips" id="chips">
-        <button class="chip active" data-cat="all">全部</button>
-        <button class="chip" data-cat="deck">演示 Deck</button>
-        <button class="chip" data-cat="info">信息页</button>
-        <button class="chip" data-cat="long">长图</button>
-        <button class="chip" data-cat="demo">Demo</button>
-      </div>
-    </div>
+    <div class="kicker">Talks · Decks</div>
+    <h1>对外分享 PPT</h1>
+    <p class="sub">对外分享过的 PPT 汇总在这里，点击卡片直接打开 · 共 <b id="total">0</b> 期</p>
   </header>
 
   <main class="grid" id="grid"></main>
@@ -100,71 +87,26 @@ footer a{color:var(--accent)}
 
 <script>
 const ITEMS = [
-  { date:'2026-12-24', cat:'deck',  title:'灵思实操培训 · 浙江在线', desc:'浙江在线灵思实操培训课件：带着业务问题来，现场搭出可用的专家智能体。', url:'./lingsi-practice-deck/' },
-  { date:'2026-12-22', cat:'deck',  title:'基于灵思智能体的媒体办公实践', desc:'第二届（2026）AIGC 与数智传播年会分享 deck，含演示视频。', url:'./lingsi-annual/' },
-  { date:'2026-12-07', cat:'deck',  title:'万媒 · AI 时代的国企办公 Agent 底座', desc:'行业大会 deck（16 页）：国企办公 Agent 的底座与实践。', url:'./guoqi-agent-base/' },
-  { date:'2026-12-03', cat:'deck',  title:'FDE 前沿部署工程师 · 灵思用户数据分析报告', desc:'灵思用户数据分析报告（公开版，手机号已脱敏）。', url:'./fde-user-analysis/' },
-  { date:'2026-11-23', cat:'deck',  title:'从「会聊天」到「能顶岗」：万媒灵思的媒体办公 Agent 实践', desc:'Octop 圆桌分享：媒体办公 Agent 的落地路径与案例。', url:'./octop-roundtable/' },
-  { date:'2026-11-19', cat:'deck',  title:'浙数文化「一核五线」AI 办公智能体 · 建设方案汇报', desc:'浙数文化 AI 办公智能体建设方案（万媒灵 / 灵思）。', url:'./zheshu-ai-report/' },
-  { date:'2026-11-14', cat:'deck',  title:'从业务痛点到专家智能体 · 媒体 FDE 实战共创营', desc:'媒体 FDE 实战共创营：需求转任务单与 SOP、验收标准，走通 FDE 五步路径。', url:'./fde-media-agent/' },
-
-  { date:'2026-11-09', cat:'info',  title:'信息页合集 · 2026-11-09', desc:'3 篇信息页合集：黄乐、黄仁勋公开信、英伟达夜盘。', url:'./2026-11-09/' },
-  { date:'2026-11-09', cat:'info',  title:'黄乐是谁：绯闻、芯片与 48 亿美元', desc:'人物信息页：黄乐与芯片行业的故事。', url:'./huang-le-profile/' },
-  { date:'2026-11-09', cat:'info',  title:'黄仁勋承认出轨 英伟达启动独立调查', desc:'黄仁勋致全员信承认不忠并道歉，英伟达启动独立调查。', url:'./huang-renxun-letter/' },
-  { date:'2026-11-09', cat:'info',  title:'英伟达夜盘跌 2% 特朗普挺黄仁勋', desc:'英伟达股价与黄仁勋相关动态信息页。', url:'./nvidia-night-session/' },
-
-  { date:'2026-11-05', cat:'info',  title:'信息页合集 · 2026-11-05', desc:'6 篇信息页合集：敦煌文博会、杭州文博会、江苏银行、服务零售、Transformer、黄佐临。', url:'./2026-11-05/' },
-  { date:'2026-11-05', cat:'info',  title:'探馆第九届敦煌文博会', desc:'解锁千年石窟保护，感受非遗新潮表达。', url:'./dunhuang-expo/' },
-  { date:'2026-11-05', cat:'info',  title:'第二十届杭州文博会今天开幕', desc:'茶马古道和“琥珀之路”在这里交会。', url:'./hangzhou-culture-fair/' },
-  { date:'2026-11-05', cat:'info',  title:'上市城商行「一哥」业绩说明会', desc:'江苏银行业绩说明会，管理层透露这些信息。', url:'./jiangsu-bank/' },
-  { date:'2026-11-05', cat:'info',  title:'服务零售额增长 5%，折射消费之变', desc:'前三季度服务零售额增长 5.0%，拆解背后的结构之变。', url:'./service-retail/' },
-  { date:'2026-11-05', cat:'info',  title:'Transformer — 用注意力取代循环的架构', desc:'Transformer 架构科普信息页。', url:'./transformer/' },
-  { date:'2026-11-05', cat:'info',  title:'纪念黄佐临诞辰 120 周年展', desc:'四个板块、四把椅子，还原现代戏剧巨匠的艺术人生。', url:'./huang-zuolin/' },
-  { date:'2026-11-05', cat:'demo',  title:'大会集锦 · 中国新媒体大会', desc:'新媒体大会直播监控 H5 Demo：最新动态、高光图片与视频。', url:'./new-media-monitor/' },
-
-  { date:'2026-11-04', cat:'long',  title:'长图分享 · 2026-11-04', desc:'4 张长图：江苏学校、李开复、央行 FX、乌镇峰会。', url:'./longshots-2026-11-04/' },
-  { date:'2026-11-04', cat:'info',  title:'对话李开复：敢做有胜算的梦', desc:'零一万物总部落户杭州临平，李开复谈二次创业、企业决策 AI 与 AI 普惠。', url:'./likai-fu/' },
+  { date:'2026-12-24', title:'灵思实操培训 · 浙江在线', desc:'浙江在线灵思实操培训课件：带着业务问题来，现场搭出可用的专家智能体。', url:'./lingsi-practice-deck/' },
+  { date:'2026-12-22', title:'基于灵思智能体的媒体办公实践', desc:'第二届（2026）AIGC 与数智传播年会分享 deck，含演示视频。', url:'./lingsi-annual/' },
+  { date:'2026-12-07', title:'万媒 · AI 时代的国企办公 Agent 底座', desc:'行业大会 deck（16 页）：国企办公 Agent 的底座与实践。', url:'./guoqi-agent-base/' },
+  { date:'2026-11-23', title:'从「会聊天」到「能顶岗」：万媒灵思的媒体办公 Agent 实践', desc:'Octop 圆桌分享：媒体办公 Agent 的落地路径与案例。', url:'./octop-roundtable/' },
+  { date:'2026-11-14', title:'从业务痛点到专家智能体 · 媒体 FDE 实战共创营', desc:'媒体 FDE 实战共创营：需求转任务单与 SOP、验收标准，走通 FDE 五步路径。', url:'./fde-media-agent/' },
 ];
 
-const CAT_LABEL = { deck:'演示 Deck', info:'信息页', long:'长图', demo:'Demo' };
 const grid = document.getElementById('grid');
-const qInput = document.getElementById('q');
-const chips = document.getElementById('chips');
-let activeCat = 'all';
-
-// 按日期倒序
 ITEMS.sort((a,b) => b.date.localeCompare(a.date));
 document.getElementById('total').textContent = ITEMS.length;
-
-function render(){
-  const q = qInput.value.trim().toLowerCase();
-  const list = ITEMS.filter(it => {
-    const matchCat = activeCat === 'all' || it.cat === activeCat;
-    const matchQ = !q || (it.title + ' ' + it.desc + ' ' + it.date + ' ' + CAT_LABEL[it.cat]).toLowerCase().includes(q);
-    return matchCat && matchQ;
-  });
-  grid.innerHTML = list.length ? list.map(it => `
+grid.innerHTML = ITEMS.map((it, i) => `
     <a class="card" href="${it.url}">
       <div class="meta">
         <span class="date">${it.date}</span>
-        <span class="badge b-${it.cat}">${CAT_LABEL[it.cat]}</span>
+        <span class="badge b-deck">分享 PPT</span>
       </div>
       <h2>${it.title}</h2>
       <p>${it.desc}</p>
       <span class="go">打开 →</span>
-    </a>`).join('') : '<div class="empty">没有匹配的分享，换个关键词试试。</div>';
-}
-
-qInput.addEventListener('input', render);
-chips.addEventListener('click', e => {
-  const btn = e.target.closest('.chip');
-  if (!btn) return;
-  activeCat = btn.dataset.cat;
-  chips.querySelectorAll('.chip').forEach(c => c.classList.toggle('active', c === btn));
-  render();
-});
-
-render();
+    </a>`).join('');
 </script>
 </body>
 </html>
