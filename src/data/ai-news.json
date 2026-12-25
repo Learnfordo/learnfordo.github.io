@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-24T07:50:35.341Z",
+  "updatedAt": "2026-12-25T04:14:58.717Z",
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
+      "summary": "Even with recent advances in reasoning capabilities, large language models (LLMs) often exhibit greedy behavior when faced with the exploration$\\unicode{x2013}$exploitation (EE) dilemma, prematurely c",
+      "url": "https://arxiv.org/abs/2612.40806v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Manushya-7B: Full-Duplex Spoken Dialogue in Hindi",
+      "summary": "Full-duplex speech models listen while they speak, but building one for a new language has so far required thousands of hours of natively recorded two-channel conversation. We show that speaker-separa",
+      "url": "https://arxiv.org/abs/2612.40799v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "summary": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action m",
+      "url": "https://arxiv.org/abs/2612.40796v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Distribution-Aware Feature Response Explanations",
+      "summary": "Understanding the predictions of a machine learning model can be critical in areas where accountability and transparency are required. Many techniques aim to explain the predictions of black-box model",
+      "url": "https://arxiv.org/abs/2612.40779v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
+      "summary": "Plant diseases pose a serious threat to agricultural productivity, highlighting the necessity of accurate disease detection and easily accessible decision-support resources. This study presents PlantT",
+      "url": "https://arxiv.org/abs/2612.40773v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation",
+      "summary": "Multi-step LLM systems now research a market, generate product concepts, rank them and write the report with little supervision. Their builders add automated gates between steps, and a run in which ev",
+      "url": "https://arxiv.org/abs/2612.40769v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "A Tropical Linear Approximation Framework and the Tropical Inversion Problem",
+      "summary": "This paper presents a unified framework for several approximation problems involving data described by tropical mappings, viewed as vectors of tropical polynomials. At the center of the framework is t",
+      "url": "https://arxiv.org/abs/2612.40768v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
+      "summary": "Personal data is shared across organisations, borders, and increasingly, AI agents and models, under laws that differ by jurisdiction and sector but share a common foundation: a stated purpose, a lawf",
+      "url": "https://arxiv.org/abs/2612.40764v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
+      "summary": "The evolution of LLM-based agents is essential, as it enables sustained improvement in their problem-solving abilities. Prior work has focused on leveraging training data derived either from an agent'",
+      "url": "https://arxiv.org/abs/2612.40763v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+      "summary": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes fr",
+      "url": "https://arxiv.org/abs/2612.40754v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "via vectorwire.ai",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1126
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "summary": "via rewirenewsgroup.com",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 211
+    },
+    {
+      "date": "2026-12-24",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "summary": "via calif.io",
+      "url": "https://calif.io/research/airdrop",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 192
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "summary": "via www.semafor.com",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1209
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Getting Started with Open Models",
+      "summary": "via gist.github.com",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 826
+    },
     {
       "date": "2026-12-24",
       "title": "Did OpenAI just ban Codex from composing music through code?",
@@ -308,144 +443,6 @@
       "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
       "summary": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distribut",
       "url": "https://arxiv.org/abs/2612.37718v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
-      "summary": "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework th",
-      "url": "https://arxiv.org/abs/2612.37709v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "VoxWM: A Self-Evolving Voxel World Model",
-      "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines enta",
-      "url": "https://arxiv.org/abs/2612.37697v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Learning Conditional and Joint Transmitter Placement from City Maps",
-      "summary": "Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instea",
-      "url": "https://arxiv.org/abs/2612.37681v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media",
-      "summary": "A surrogate for a localized source must predict how the entire solution field changes when the source moves. We study how to communicate the source position to a convolutional network that also receiv",
-      "url": "https://arxiv.org/abs/2612.37678v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
-      "summary": "Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because",
-      "url": "https://arxiv.org/abs/2612.37674v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "summary": "via metr.org",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 55
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "via mistral.ai",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1460
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "via www.comentr.com",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1227
-    },
-    {
-      "date": "2026-12-22",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "via mutable.cc",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 967
-    },
-    {
-      "date": "2026-12-22",
-      "title": "I'm canceling my Anthropic Max subscription",
-      "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 906
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 844
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to ",
-      "url": "https://arxiv.org/abs/2612.35528v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading ",
-      "url": "https://arxiv.org/abs/2612.35527v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-      "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations)",
-      "url": "https://arxiv.org/abs/2612.35519v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Signals and Limits of Black-Box Text Watermark Detection",
-      "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors ",
-      "url": "https://arxiv.org/abs/2612.35509v1",
       "tags": [],
       "source": "arXiv"
     }
