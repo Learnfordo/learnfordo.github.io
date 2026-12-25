@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-25T04:30:59.763Z",
+  "updatedAt": "2026-12-25T05:34:24.863Z",
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In ",
+      "url": "https://arxiv.org/abs/2612.41408v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees ",
+      "url": "https://arxiv.org/abs/2612.41406v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Distance based feature selection for microRNA-cancer classification",
+      "summary": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel se",
+      "url": "https://arxiv.org/abs/2612.41404v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Improved Analysis of Stein Variational Gradient Descent",
+      "summary": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting upda",
+      "url": "https://arxiv.org/abs/2612.41400v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, ",
+      "url": "https://arxiv.org/abs/2612.41397v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Waterproof River: An AI Tutor for Waterproof",
+      "summary": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives add",
+      "url": "https://arxiv.org/abs/2612.41392v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "CoreCalc: A Core Sequent Calculus Tool",
+      "summary": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof sys",
+      "url": "https://arxiv.org/abs/2612.41391v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and contex",
+      "url": "https://arxiv.org/abs/2612.41368v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "summary": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for",
+      "url": "https://arxiv.org/abs/2612.41344v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+      "summary": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, t",
+      "url": "https://arxiv.org/abs/2612.41338v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "via vectorwire.ai",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1147
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "summary": "via rewirenewsgroup.com",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 247
+    },
+    {
+      "date": "2026-12-24",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "summary": "via calif.io",
+      "url": "https://calif.io/research/airdrop",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 227
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "summary": "via www.semafor.com",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1289
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Getting Started with Open Models",
+      "summary": "via gist.github.com",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 878
+    },
     {
       "date": "2026-12-24",
       "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
@@ -80,61 +215,6 @@
       "url": "https://arxiv.org/abs/2612.40754v1",
       "tags": [],
       "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "via vectorwire.ai",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1129
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "summary": "via rewirenewsgroup.com",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 220
-    },
-    {
-      "date": "2026-12-24",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "summary": "via calif.io",
-      "url": "https://calif.io/research/airdrop",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 199
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "via www.semafor.com",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1227
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Getting Started with Open Models",
-      "summary": "via gist.github.com",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 833
     },
     {
       "date": "2026-12-24",
@@ -348,101 +428,6 @@
       "title": "Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and Correlated Failures",
       "summary": "AI can raise output while leaving organizations dependent on shared services and workers with fewer chances to practise essential skills. We ask when trained workers shared across two domains make aut",
       "url": "https://arxiv.org/abs/2612.38810v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "summary": "via github.com",
-      "url": "https://github.com/erfanzar/inferrex",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 315
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1502
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "On December 8, the page said:&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry th",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 787
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "summary": "via www.notebookcheck.net",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 521
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 482
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tie",
-      "url": "https://arxiv.org/abs/2612.37744v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
-      "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupati",
-      "url": "https://arxiv.org/abs/2612.37735v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-      "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp thr",
-      "url": "https://arxiv.org/abs/2612.37731v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
-      "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs alre",
-      "url": "https://arxiv.org/abs/2612.37726v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
-      "summary": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distribut",
-      "url": "https://arxiv.org/abs/2612.37718v1",
       "tags": [],
       "source": "arXiv"
     }
