@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-25T05:45:43.216Z",
+  "updatedAt": "2026-12-25T08:03:39.705Z",
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con",
+      "url": "https://arxiv.org/abs/2612.41455v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled",
+      "url": "https://arxiv.org/abs/2612.41454v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use conte",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Strongly Language-Centric Causal World Models",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a ",
+      "url": "https://arxiv.org/abs/2612.41447v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks withi",
+      "url": "https://arxiv.org/abs/2612.41437v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large ",
+      "url": "https://arxiv.org/abs/2612.41435v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a bloc",
+      "url": "https://arxiv.org/abs/2612.41432v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it cha",
+      "url": "https://arxiv.org/abs/2612.41429v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection ",
+      "url": "https://arxiv.org/abs/2612.41428v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about aty",
+      "url": "https://arxiv.org/abs/2612.41423v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "via vectorwire.ai",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1181
+    },
+    {
+      "date": "2026-12-24",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "summary": "via calif.io",
+      "url": "https://calif.io/research/airdrop",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 269
+    },
+    {
+      "date": "2026-12-24",
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "summary": "via arstechnica.com",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 165
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "summary": "via www.semafor.com",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1452
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Getting Started with Open Models",
+      "summary": "via gist.github.com",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 968
+    },
     {
       "date": "2026-12-24",
       "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
@@ -83,17 +218,6 @@
     },
     {
       "date": "2026-12-24",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "via vectorwire.ai",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1149
-    },
-    {
-      "date": "2026-12-24",
       "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
       "summary": "via rewirenewsgroup.com",
       "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
@@ -102,39 +226,6 @@
       ],
       "source": "HN",
       "score": 253
-    },
-    {
-      "date": "2026-12-24",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "summary": "via calif.io",
-      "url": "https://calif.io/research/airdrop",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 228
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "via www.semafor.com",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1303
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Getting Started with Open Models",
-      "summary": "via gist.github.com",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 885
     },
     {
       "date": "2026-12-24",
@@ -339,97 +430,6 @@
       ],
       "source": "HN",
       "score": 160
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Ono-Sendai Model 7",
-      "summary": "via runbeyondreality.com",
-      "url": "https://runbeyondreality.com/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 63
-    },
-    {
-      "date": "2026-12-23",
-      "title": "When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
-      "summary": "Single-cell perturbation assays measure gene-expression responses to genetic interventions, but their condition space precludes exhaustive measurement. Prediction can therefore prioritize unmeasured c",
-      "url": "https://arxiv.org/abs/2612.38866v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series",
-      "summary": "Forecast errors often vary with time of day, so a learned state can improve prediction intervals simply by encoding the daily cycle. This study tests whether grouping forecasts by learned state yields",
-      "url": "https://arxiv.org/abs/2612.38862v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
-      "summary": "Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses built around search trees, reaction-template libraries, route retrieval databas",
-      "url": "https://arxiv.org/abs/2612.38860v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
-      "summary": "Activation sparsity speeds up language decoding only when zero inputs are omitted from arithmetic and memory traffic while preserving model quality. SymbolicLight V1 (arXiv:2605.21333) trained at high",
-      "url": "https://arxiv.org/abs/2612.38845v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "The Style-Authorship Trade-off: Stopping Contrastive Content-Robust Authorship learning before style degrades",
-      "summary": "While contrastive authorship learning teaches effective style representations, there is a misalignment between style and authorship. Prior work frequently points out that models wrongly correlate auth",
-      "url": "https://arxiv.org/abs/2612.38836v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "CONO: Chain of Neural Operators",
-      "summary": "Neural operators learn the solution operators of partial differential equations (PDEs) from data. Adding layers could reduce underfitting but could also lead to overfitting. Prior work reduces overfit",
-      "url": "https://arxiv.org/abs/2612.38825v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures",
-      "summary": "Evaluating large language models (LLMs) on frontier scientific research requires moving beyond known-answer tests without prohibitive specialist review costs. Refuting open mathematical conjectures wi",
-      "url": "https://arxiv.org/abs/2612.38824v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering",
-      "summary": "Questions in screenshots, documents, and examination pages require multimodal large language models (MLLMs) to read visual text, locate evidence, and reason over shared visual content. We introduce Ra",
-      "url": "https://arxiv.org/abs/2612.38821v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Fine-Tuning World Models Without Losing Their Sense of External Forces",
-      "summary": "World models give gradients for training controllers and learn from a robot's logs what is hard to model by hand, such as wear. Unlike the equations of an analytical model, a world model has no input ",
-      "url": "https://arxiv.org/abs/2612.38820v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and Correlated Failures",
-      "summary": "AI can raise output while leaving organizations dependent on shared services and workers with fewer chances to practise essential skills. We ask when trained workers shared across two domains make aut",
-      "url": "https://arxiv.org/abs/2612.38810v1",
-      "tags": [],
-      "source": "arXiv"
     }
   ]
 }
