@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:30:44.181Z",
+  "updatedAt": "2026-12-26T07:48:31.342Z",
   "items": [
     {
       "date": "2026-12-25",
@@ -10,18 +10,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 603
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "summary": "Just read through Anthropic’s privacy policyhttps:&#x2F;&#x2F;",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 276
+      "score": 634
     },
     {
       "date": "2026-12-25",
@@ -32,29 +21,29 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 268
+      "score": 341
     },
     {
       "date": "2026-12-25",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "summary": "via www.washingtonpost.com",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "summary": "Just read through Anthropic’s privacy policyhttps:&#x2F;&#x2F;",
+      "url": "https://news.ycombinator.com/item?id=51050528",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 144
+      "score": 298
     },
     {
       "date": "2026-12-25",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "summary": "via github.com",
-      "url": "https://github.com/daedlock/hyperbox",
+      "title": "Evil Attractor States in LLMs",
+      "summary": "via www.lesswrong.com",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 143
+      "score": 172
     },
     {
       "date": "2026-12-24",
@@ -137,6 +126,39 @@
       "source": "arXiv"
     },
     {
+      "date": "2026-12-23",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "summary": "via www.semafor.com",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1919
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "summary": "via www.washingtonpost.com",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 144
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "summary": "via github.com",
+      "url": "https://github.com/daedlock/hyperbox",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 143
+    },
+    {
       "date": "2026-12-24",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "summary": "via vectorwire.ai",
@@ -168,17 +190,6 @@
       ],
       "source": "HN",
       "score": 165
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "via www.semafor.com",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1452
     },
     {
       "date": "2026-12-21",
@@ -426,14 +437,6 @@
       "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
       "summary": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without v",
       "url": "https://arxiv.org/abs/2612.39744v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-      "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supe",
-      "url": "https://arxiv.org/abs/2612.39741v1",
       "tags": [],
       "source": "arXiv"
     }
