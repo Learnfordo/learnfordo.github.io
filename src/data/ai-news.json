@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T05:12:52.883Z",
+  "updatedAt": "2026-12-27T07:45:28.191Z",
   "items": [
+    {
+      "date": "2026-12-27",
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "summary": "via osaidefense.org",
+      "url": "https://osaidefense.org/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 103
+    },
     {
       "date": "2026-12-26",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -10,7 +21,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 895
+      "score": 969
     },
     {
       "date": "2026-12-26",
@@ -21,7 +32,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 199
+      "score": 216
     },
     {
       "date": "2026-12-26",
@@ -32,7 +43,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 167
+      "score": 182
     },
     {
       "date": "2026-12-24",
@@ -438,14 +449,6 @@
       "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
       "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to ex",
       "url": "https://arxiv.org/abs/2612.39766v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-      "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables em",
-      "url": "https://arxiv.org/abs/2612.39754v1",
       "tags": [],
       "source": "arXiv"
     }
