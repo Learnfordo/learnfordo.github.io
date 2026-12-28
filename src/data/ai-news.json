@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T04:33:11.312Z",
+  "updatedAt": "2026-12-28T08:49:48.077Z",
   "items": [
     {
       "date": "2026-12-28",
@@ -10,7 +10,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 408
+      "score": 1230
     },
     {
       "date": "2026-12-28",
@@ -21,18 +21,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 65
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "summary": "via echo.ls",
-      "url": "https://echo.ls/smb1-ace/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 52
+      "score": 122
     },
     {
       "date": "2026-12-27",
@@ -43,7 +32,18 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 378
+      "score": 402
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 335
     },
     {
       "date": "2026-12-27",
@@ -54,7 +54,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 238
+      "score": 263
     },
     {
       "date": "2026-12-24",
@@ -135,6 +135,17 @@
       "url": "https://arxiv.org/abs/2612.41423v1",
       "tags": [],
       "source": "arXiv"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "summary": "via echo.ls",
+      "url": "https://echo.ls/smb1-ace/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 52
     },
     {
       "date": "2026-12-27",
@@ -453,14 +464,6 @@
       "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
       "summary": "Personal data is shared across organisations, borders, and increasingly, AI agents and models, under laws that differ by jurisdiction and sector but share a common foundation: a stated purpose, a lawf",
       "url": "https://arxiv.org/abs/2612.40764v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
-      "summary": "The evolution of LLM-based agents is essential, as it enables sustained improvement in their problem-solving abilities. Prior work has focused on leveraging training data derived either from an agent'",
-      "url": "https://arxiv.org/abs/2612.40763v1",
       "tags": [],
       "source": "arXiv"
     }
