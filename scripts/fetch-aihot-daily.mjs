@@ -300,6 +300,51 @@ console.log(
     : `🌐 git 经本地代理 127.0.0.1:${PROXY_PORT}`,
 );
 
+// Clash 选中的节点隔几天就挂，症状是 `Connection closed by UNKNOWN port 65535`
+// 或 `curl -x` 对任何外网都返 000。与其人工切节点，推送失败时直接切到
+// URLTest 分组「♻️ 自动选择」，让 Clash 自己挑延迟最低的活节点。
+// 注：Clash Verge 的 external-controller 开在 unix socket（不是 TCP 9097）。
+const CLASH_SELECTOR_GROUP = '🔰 节点选择';
+const CLASH_AUTO_GROUP = '♻️ 自动选择';
+
+function clashSocketPath() {
+  try {
+    const out = execSync('ls /var/folders/*/*/T/verge-mihomo.sock 2>/dev/null | head -1', {
+      encoding: 'utf-8',
+      timeout: 5000,
+    }).trim();
+    return out || null;
+  } catch {
+    return null;
+  }
+}
+
+/** 把 Clash 主选择分组切到自动选择（URLTest）；返回是否真的切了。 */
+function healProxyNode() {
+  const sock = clashSocketPath();
+  if (sock === null) return false;
+  try {
+    const raw = execSync(`curl -sS -m 8 --unix-socket "${sock}" http://localhost/proxies`, {
+      encoding: 'utf-8',
+      timeout: 12000,
+    });
+    const group = JSON.parse(raw).proxies?.[CLASH_SELECTOR_GROUP];
+    if (group === undefined) return false;
+    if (group.now === CLASH_AUTO_GROUP) return false; // 已经是自动选择，没啥可切的
+    const encoded = encodeURIComponent(CLASH_SELECTOR_GROUP);
+    execSync(
+      `curl -sS -m 8 --unix-socket "${sock}" -X PUT ` +
+        `"http://localhost/proxies/${encoded}" -H 'Content-Type: application/json' ` +
+        `-d '{"name":"${CLASH_AUTO_GROUP}"}' -o /dev/null`,
+      { encoding: 'utf-8', timeout: 12000 },
+    );
+    console.log(`🔀 Clash 节点从「${group.now}」切到「${CLASH_AUTO_GROUP}」`);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 function fetchRemoteMain(timeoutMs) {
   const strategies = [
     `git fetch "${PUSH_SSH_URL}" main:refs/remotes/origin/main`,
@@ -361,6 +406,10 @@ function gitPush() {
       return;
     } catch (e) {
       console.error(`🔄 推送第 ${attempt}/${PUSH_MAX_ATTEMPTS} 次失败: ${e.message.split('\n')[0]}`);
+      // 若是「代理节点挂了」这类连接失败，先自动切节点再重试
+      if (/Connection closed|UNKNOWN port|Could not read from remote/i.test(e.message)) {
+        healProxyNode();
+      }
       try {
         fetchRemoteMain(30000);
         // partial clone（blob:none）需要懒加载对象，rebase 可能比普通仓库慢
