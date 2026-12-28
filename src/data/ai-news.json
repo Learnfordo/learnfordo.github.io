@@ -1,49 +1,60 @@
 {
-  "updatedAt": "2026-12-27T07:45:28.191Z",
+  "updatedAt": "2026-12-28T04:33:11.312Z",
   "items": [
     {
+      "date": "2026-12-28",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 408
+    },
+    {
+      "date": "2026-12-28",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "summary": "via royalsociety.org",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 65
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "summary": "via echo.ls",
+      "url": "https://echo.ls/smb1-ace/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 52
+    },
+    {
       "date": "2026-12-27",
-      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-      "summary": "via osaidefense.org",
-      "url": "https://osaidefense.org/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 103
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "summary": "via epoch.ai",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 969
+      "score": 378
     },
     {
-      "date": "2026-12-26",
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "summary": "via archaeologymag.com",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "date": "2026-12-27",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "summary": "via events.ccc.de",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 216
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "summary": "via www.stepsecurity.io",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 182
+      "score": 238
     },
     {
       "date": "2026-12-24",
@@ -124,6 +135,50 @@
       "url": "https://arxiv.org/abs/2612.41423v1",
       "tags": [],
       "source": "arXiv"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "summary": "via osaidefense.org",
+      "url": "https://osaidefense.org/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 103
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "summary": "via epoch.ai",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 969
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "summary": "via archaeologymag.com",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 216
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "summary": "via www.stepsecurity.io",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 182
     },
     {
       "date": "2026-12-25",
@@ -406,49 +461,6 @@
       "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
       "summary": "The evolution of LLM-based agents is essential, as it enables sustained improvement in their problem-solving abilities. Prior work has focused on leveraging training data derived either from an agent'",
       "url": "https://arxiv.org/abs/2612.40763v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
-      "summary": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes fr",
-      "url": "https://arxiv.org/abs/2612.40754v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "summary": "via www.reddit.com",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 79
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-      "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, bu",
-      "url": "https://arxiv.org/abs/2612.39769v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers ",
-      "url": "https://arxiv.org/abs/2612.39768v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to ex",
-      "url": "https://arxiv.org/abs/2612.39766v1",
       "tags": [],
       "source": "arXiv"
     }
