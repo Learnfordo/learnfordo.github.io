@@ -1,16 +1,96 @@
 {
-  "updatedAt": "2026-12-29T04:30:48.058Z",
+  "updatedAt": "2026-12-29T08:49:13.328Z",
   "items": [
     {
-      "date": "2026-12-28",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "date": "2026-12-29",
+      "title": "Removing a fraud prevention test from Claude",
+      "summary": "via support.claude.com",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "tags": [
         "Hacker News"
       ],
       "source": "HN",
-      "score": 1913
+      "score": 533
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
+      "summary": "Large language models (LLMs) are often less accurate on factual questions outside English. We examine whether inference-time reasoning narrows this gap using IndicQuest-v2, a parallel benchmark of 3,4",
+      "url": "https://arxiv.org/abs/2612.45210v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
+      "summary": "Agent frameworks let large language models (LLMs) write, select and execute code, so a probabilistic component performs work that regulated settings require to be reproducible and validated. Wepropose",
+      "url": "https://arxiv.org/abs/2612.45209v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Data-Computed Low-Order Predictors as Inductive Biases for Neural Network Training",
+      "summary": "Neural networks are known to learn low-complexity components of a target function preferentially during training. Motivated by this observation, we ask whether such components can instead be estimated",
+      "url": "https://arxiv.org/abs/2612.45204v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
+      "summary": "Security teams protecting Digital Public Infrastructure in resource-constrained regions, such as much of sub-Saharan Africa, face far more SIEM alerts than they can read, with few analysts and little ",
+      "url": "https://arxiv.org/abs/2612.45199v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG",
+      "summary": "Generative forecasters for rare events are often given extra structure, such as a topological description of the event, on the assumption that structure helps where data are scarce. We describe Tailra",
+      "url": "https://arxiv.org/abs/2612.45194v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents",
+      "summary": "Robot-use agents let general language models control robots through code and tool calls, without robot-specific training. Their success depends on both the model and the harness around it, yet it rema",
+      "url": "https://arxiv.org/abs/2612.45193v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Learn from Your Better Self: On-Policy Recovery for Sparse Language Models",
+      "summary": "Sparse attention reduces inference cost but can induce sparse reasoning drift, where early token deviations compound through autoregressive feedback, degrading reasoning and prolonging generation. We ",
+      "url": "https://arxiv.org/abs/2612.45180v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Pre-training, Learning Rate and Annotation Budget in Amodal Instance Segmentation: A Controlled Study on Apples and Broccoli",
+      "summary": "Amodal instance segmentation predicts the complete outline of an object, including the part hidden behind another, which fruit sizing needs and ordinary segmentation does not give. Obtaining it is usu",
+      "url": "https://arxiv.org/abs/2612.45179v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Real Work Takes Time: Durable Event-Driven Continuation for AI Agents",
+      "summary": "An agent need not run continuously to keep a long-lived objective. We propose TriggerDSL, a restricted contract for future continuation conditions. A conventional control plane owns checkpoints, obser",
+      "url": "https://arxiv.org/abs/2612.45175v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Regime-Adaptive Tensor Methods under Gradient-Dependent Higher-Order Smoothness",
+      "summary": "We consider regularized tensor methods for minimizing a smooth function bounded below. We assume that the variation of the derivative of order $p$ along a segment is controlled by a coefficient that d",
+      "url": "https://arxiv.org/abs/2612.45170v1",
+      "tags": [],
+      "source": "arXiv"
     },
     {
       "date": "2026-12-28",
@@ -21,7 +101,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 1416
+      "score": 1657
     },
     {
       "date": "2026-12-28",
@@ -32,7 +112,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 946
+      "score": 1047
     },
     {
       "date": "2026-12-28",
@@ -43,7 +123,7 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 786
+      "score": 927
     },
     {
       "date": "2026-12-28",
@@ -54,7 +134,18 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 691
+      "score": 788
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1913
     },
     {
       "date": "2026-12-26",
@@ -369,115 +460,6 @@
       ],
       "source": "HN",
       "score": 172
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "via www.semafor.com",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1919
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "summary": "via www.washingtonpost.com",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 144
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "summary": "via github.com",
-      "url": "https://github.com/daedlock/hyperbox",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 143
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "via vectorwire.ai",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1181
-    },
-    {
-      "date": "2026-12-24",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "summary": "via calif.io",
-      "url": "https://calif.io/research/airdrop",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 269
-    },
-    {
-      "date": "2026-12-24",
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "summary": "via arstechnica.com",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 165
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Getting Started with Open Models",
-      "summary": "via gist.github.com",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 968
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
-      "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In ",
-      "url": "https://arxiv.org/abs/2612.41408v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
-      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees ",
-      "url": "https://arxiv.org/abs/2612.41406v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Distance based feature selection for microRNA-cancer classification",
-      "summary": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel se",
-      "url": "https://arxiv.org/abs/2612.41404v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Improved Analysis of Stein Variational Gradient Descent",
-      "summary": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting upda",
-      "url": "https://arxiv.org/abs/2612.41400v1",
-      "tags": [],
-      "source": "arXiv"
     }
   ]
 }
