@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-28T08:49:48.077Z",
+  "updatedAt": "2026-12-29T04:30:48.058Z",
   "items": [
+    {
+      "date": "2026-12-28",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1913
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Time to DeClaude",
+      "summary": "via de-claude.net",
+      "url": "https://de-claude.net/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1416
+    },
+    {
+      "date": "2026-12-28",
+      "title": "US launches airstrikes on Cuba",
+      "summary": "via apnews.com",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 946
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "summary": "via github.com",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 786
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "summary": "via lwn.net",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 691
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Shape-Morphing Mechanisms with Freeform Plates",
+      "summary": "Shape-morphing mechanisms composed of rigid links and revolute joints can approximate shape changes through relative motion of the links. Existing shape-morphing mechanisms generally model each link a",
+      "url": "https://arxiv.org/abs/2612.42515v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "LLMs and Formal Grammar",
+      "summary": "Do large language models (LLMs) genuinely understand language, or are they merely stochastic parrots? We take the position that this is a false dichotomy. Externally, the token-generation process of a",
+      "url": "https://arxiv.org/abs/2612.42512v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation",
+      "summary": "Artisan-type manufacturing is flexible but depends on skilled operators, which limits its throughput and repeatability. Automating it with a robot raises two challenges: solving a complex inverse prob",
+      "url": "https://arxiv.org/abs/2612.42508v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Dynamic Perception Model (DPM): A Hybrid Physics and Deep Learning Approach for Interpretable Car-Following Modeling",
+      "summary": "Car-following (CF) models are the core of microscopic traffic simulation, which is used to evaluate traffic management and automated driving before deployment. On multi-lane freeways, drivers adjust t",
+      "url": "https://arxiv.org/abs/2612.42503v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Limits of peer review: Persistent misalignment with later scientific attention and methodological gaps",
+      "summary": "Peer review relies on a few experts judging a manuscript within weeks, yet how closely those early judgments align with later scientific attention and methodological scrutiny remains unclear. This stu",
+      "url": "https://arxiv.org/abs/2612.42500v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Beyond Answer Correctness: Executable Derivation Faithfulness for Urban Spatial Reasoning",
+      "summary": "Urban spatial reasoning typically relies on external tools to acquire spatial evidence and on multi-step derivations to reach final decisions. However, answer correctness does not imply derivation fai",
+      "url": "https://arxiv.org/abs/2612.42497v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Curvature-Aware Federated Edge Fine-Tuning: An Adaptive Sparse Framework with Fisher Information for Wireless Embodied Agents",
+      "summary": "Deploying large foundation models in embodied federated edge networks faces a dual bottleneck: the uplink volume of parameter-efficient fine-tuning exceeds the capacity of bandwidth-constrained wirele",
+      "url": "https://arxiv.org/abs/2612.42494v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
+      "summary": "Personal LLM agents operate in dynamic multi-session workflows where user preferences and needs evolve and agents must proactively address unstated requirements. Existing personal-agent harnesses stac",
+      "url": "https://arxiv.org/abs/2612.42491v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "How Much Review Is Left for the Teacher? Checkable Rules for Small Offline Models That Adapt Reading and Math Materials",
+      "summary": "Agentic AI tools could help K-12 teachers adapt reading passages and math word problems for learners with dyslexia and dyscalculia. In low-resource schools, such a tool may have to run offline on a sh",
+      "url": "https://arxiv.org/abs/2612.42486v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+      "summary": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or m",
+      "url": "https://arxiv.org/abs/2612.42483v1",
+      "tags": [],
+      "source": "arXiv"
+    },
     {
       "date": "2026-12-28",
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
@@ -341,129 +476,6 @@
       "title": "Improved Analysis of Stein Variational Gradient Descent",
       "summary": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting upda",
       "url": "https://arxiv.org/abs/2612.41400v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-      "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, ",
-      "url": "https://arxiv.org/abs/2612.41397v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Waterproof River: An AI Tutor for Waterproof",
-      "summary": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives add",
-      "url": "https://arxiv.org/abs/2612.41392v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "CoreCalc: A Core Sequent Calculus Tool",
-      "summary": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof sys",
-      "url": "https://arxiv.org/abs/2612.41391v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and contex",
-      "url": "https://arxiv.org/abs/2612.41368v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
-      "summary": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for",
-      "url": "https://arxiv.org/abs/2612.41344v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
-      "summary": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, t",
-      "url": "https://arxiv.org/abs/2612.41338v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "summary": "via rewirenewsgroup.com",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 253
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
-      "summary": "Even with recent advances in reasoning capabilities, large language models (LLMs) often exhibit greedy behavior when faced with the exploration$\\unicode{x2013}$exploitation (EE) dilemma, prematurely c",
-      "url": "https://arxiv.org/abs/2612.40806v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Manushya-7B: Full-Duplex Spoken Dialogue in Hindi",
-      "summary": "Full-duplex speech models listen while they speak, but building one for a new language has so far required thousands of hours of natively recorded two-channel conversation. We show that speaker-separa",
-      "url": "https://arxiv.org/abs/2612.40799v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-      "summary": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action m",
-      "url": "https://arxiv.org/abs/2612.40796v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Distribution-Aware Feature Response Explanations",
-      "summary": "Understanding the predictions of a machine learning model can be critical in areas where accountability and transparency are required. Many techniques aim to explain the predictions of black-box model",
-      "url": "https://arxiv.org/abs/2612.40779v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
-      "summary": "Plant diseases pose a serious threat to agricultural productivity, highlighting the necessity of accurate disease detection and easily accessible decision-support resources. This study presents PlantT",
-      "url": "https://arxiv.org/abs/2612.40773v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation",
-      "summary": "Multi-step LLM systems now research a market, generate product concepts, rank them and write the report with little supervision. Their builders add automated gates between steps, and a run in which ev",
-      "url": "https://arxiv.org/abs/2612.40769v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "A Tropical Linear Approximation Framework and the Tropical Inversion Problem",
-      "summary": "This paper presents a unified framework for several approximation problems involving data described by tropical mappings, viewed as vectors of tropical polynomials. At the center of the framework is t",
-      "url": "https://arxiv.org/abs/2612.40768v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
-      "summary": "Personal data is shared across organisations, borders, and increasingly, AI agents and models, under laws that differ by jurisdiction and sector but share a common foundation: a stated purpose, a lawf",
-      "url": "https://arxiv.org/abs/2612.40764v1",
       "tags": [],
       "source": "arXiv"
     }
