@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T04:30:44.571Z",
+  "updatedAt": "2026-12-30T08:35:29.614Z",
   "items": [
+    {
+      "date": "2026-12-30",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "summary": "via twitter.com",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 337
+    },
     {
       "date": "2026-12-30",
       "title": "ChatGPT is not your friend",
@@ -10,7 +21,120 @@
         "Hacker News"
       ],
       "source": "HN",
-      "score": 129
+      "score": 200
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi",
+      "url": "https://arxiv.org/abs/2612.47187v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not e",
+      "url": "https://arxiv.org/abs/2612.47176v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of t",
+      "url": "https://arxiv.org/abs/2612.47173v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the e",
+      "url": "https://arxiv.org/abs/2612.47170v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrain",
+      "url": "https://arxiv.org/abs/2612.47169v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Poisson Limits of Bernoulli Bandits",
+      "summary": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probabil",
+      "url": "https://arxiv.org/abs/2612.47167v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Ast",
+      "url": "https://arxiv.org/abs/2612.47164v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal lea",
+      "url": "https://arxiv.org/abs/2612.47157v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the w",
+      "url": "https://arxiv.org/abs/2612.47153v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
+      "summary": "Diffusion models denoise data across many noise levels. Which levels must be learned accurately, and how do errors at different levels affect generation? We answer both questions for discrete sequence",
+      "url": "https://arxiv.org/abs/2612.47148v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "summary": "via github.com",
+      "url": "https://github.com/simeronAI/marlin",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 512
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "summary": "via media.ccc.de",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 268
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "summary": "via github.com",
+      "url": "https://github.com/colombo-77/trapman",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 112
     },
     {
       "date": "2026-12-29",
@@ -94,28 +218,6 @@
     },
     {
       "date": "2026-12-29",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "via github.com",
-      "url": "https://github.com/simeronAI/marlin",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 478
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "summary": "via media.ccc.de",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 249
-    },
-    {
-      "date": "2026-12-29",
       "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
       "summary": "via melb.now",
       "url": "https://melb.now/",
@@ -124,17 +226,6 @@
       ],
       "source": "HN",
       "score": 99
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "summary": "via github.com",
-      "url": "https://github.com/colombo-77/trapman",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 83
     },
     {
       "date": "2026-12-29",
@@ -343,109 +434,6 @@
       "title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
       "summary": "Personal LLM agents operate in dynamic multi-session workflows where user preferences and needs evolve and agents must proactively address unstated requirements. Existing personal-agent harnesses stac",
       "url": "https://arxiv.org/abs/2612.42491v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "How Much Review Is Left for the Teacher? Checkable Rules for Small Offline Models That Adapt Reading and Math Materials",
-      "summary": "Agentic AI tools could help K-12 teachers adapt reading passages and math word problems for learners with dyslexia and dyscalculia. In low-resource schools, such a tool may have to run offline on a sh",
-      "url": "https://arxiv.org/abs/2612.42486v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
-      "summary": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or m",
-      "url": "https://arxiv.org/abs/2612.42483v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1230
-    },
-    {
-      "date": "2026-12-28",
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "summary": "via royalsociety.org",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 122
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "summary": "via epoch.ai",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 402
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 335
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "summary": "via events.ccc.de",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 263
-    },
-    {
-      "date": "2026-12-24",
-      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con",
-      "url": "https://arxiv.org/abs/2612.41455v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled",
-      "url": "https://arxiv.org/abs/2612.41454v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use conte",
-      "url": "https://arxiv.org/abs/2612.41450v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Strongly Language-Centric Causal World Models",
-      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a ",
-      "url": "https://arxiv.org/abs/2612.41447v1",
       "tags": [],
       "source": "arXiv"
     }
