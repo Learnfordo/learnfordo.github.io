@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-31T04:30:55.799Z",
+  "updatedAt": "2026-12-31T08:33:30.931Z",
   "items": [
+    {
+      "date": "2026-12-30",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory d",
+      "url": "https://arxiv.org/abs/2612.49157v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+      "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretra",
+      "url": "https://arxiv.org/abs/2612.49156v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Threat Protection Configuration for AI-Assisted Programming",
+      "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. ",
+      "url": "https://arxiv.org/abs/2612.49152v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+      "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stor",
+      "url": "https://arxiv.org/abs/2612.49149v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Steering and certified editing with nearest prototypes",
+      "summary": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called pro",
+      "url": "https://arxiv.org/abs/2612.49148v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+      "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, e",
+      "url": "https://arxiv.org/abs/2612.49145v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volume",
+      "url": "https://arxiv.org/abs/2612.49141v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
+      "summary": "Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12",
+      "url": "https://arxiv.org/abs/2612.49125v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+      "summary": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varep",
+      "url": "https://arxiv.org/abs/2612.49124v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "An Optimal Memory Lower Bound for Learning Parity with Noise",
+      "summary": "In the parity learning problem, an unknown vector $x\\in\\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $x$. In a seminal paper, Raz (FOCS 2016) proved that every learner",
+      "url": "https://arxiv.org/abs/2612.49123v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Ladybird is now available for Windows",
+      "summary": "via ladybird.org",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1115
+    },
+    {
+      "date": "2026-12-30",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "summary": "via www.jonathanlhuang.com",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 986
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "summary": "via github.com",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 537
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Oooops they did it again [video]",
+      "summary": "via streaming.media.ccc.de",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 93
+    },
+    {
+      "date": "2026-12-27",
+      "title": "A rare portrait of the newsroom on the night the Titanic sank",
+      "summary": "via www.nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 187
+    },
     {
       "date": "2026-12-31",
       "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
@@ -94,28 +229,6 @@
     },
     {
       "date": "2026-12-30",
-      "title": "Ladybird is now available for Windows",
-      "summary": "via ladybird.org",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1007
-    },
-    {
-      "date": "2026-12-30",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "via www.jonathanlhuang.com",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 852
-    },
-    {
-      "date": "2026-12-30",
       "title": "SpaceX used Anthropic AI to train Grok",
       "summary": "via www.nytimes.com",
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
@@ -124,17 +237,6 @@
       ],
       "source": "HN",
       "score": 480
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "summary": "via github.com",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 454
     },
     {
       "date": "2026-12-30",
@@ -332,108 +434,6 @@
       "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
       "summary": "Enterprise risk agents face correlated outages when nominally redundant suppliers share an unobserved upstream component. Most multi-period benchmarks summarize trajectories with a single terminal sco",
       "url": "https://arxiv.org/abs/2612.46406v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Evaluation of post hoc explanations: fusing fidelity, explainability and robustness",
-      "summary": "Post hoc explanation methods are usually compared on a single criterion that needs no ground truth, yet the method that looks best on one criterion is often not the best on another. We propose a multi",
-      "url": "https://arxiv.org/abs/2612.46405v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models",
-      "summary": "Intra-expert channel pruning reduces memory consumption and per-token computation in mixture-of-experts (MoE) language models while preserving the pretrained router and all experts. However, existing ",
-      "url": "https://arxiv.org/abs/2612.46404v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-      "summary": "via melb.now",
-      "url": "https://melb.now/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 99
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Removing a fraud prevention test from Claude",
-      "summary": "via support.claude.com",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 533
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
-      "summary": "Large language models (LLMs) are often less accurate on factual questions outside English. We examine whether inference-time reasoning narrows this gap using IndicQuest-v2, a parallel benchmark of 3,4",
-      "url": "https://arxiv.org/abs/2612.45210v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
-      "summary": "Agent frameworks let large language models (LLMs) write, select and execute code, so a probabilistic component performs work that regulated settings require to be reproducible and validated. Wepropose",
-      "url": "https://arxiv.org/abs/2612.45209v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Data-Computed Low-Order Predictors as Inductive Biases for Neural Network Training",
-      "summary": "Neural networks are known to learn low-complexity components of a target function preferentially during training. Motivated by this observation, we ask whether such components can instead be estimated",
-      "url": "https://arxiv.org/abs/2612.45204v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
-      "summary": "Security teams protecting Digital Public Infrastructure in resource-constrained regions, such as much of sub-Saharan Africa, face far more SIEM alerts than they can read, with few analysts and little ",
-      "url": "https://arxiv.org/abs/2612.45199v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG",
-      "summary": "Generative forecasters for rare events are often given extra structure, such as a topological description of the event, on the assumption that structure helps where data are scarce. We describe Tailra",
-      "url": "https://arxiv.org/abs/2612.45194v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents",
-      "summary": "Robot-use agents let general language models control robots through code and tool calls, without robot-specific training. Their success depends on both the model and the harness around it, yet it rema",
-      "url": "https://arxiv.org/abs/2612.45193v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Learn from Your Better Self: On-Policy Recovery for Sparse Language Models",
-      "summary": "Sparse attention reduces inference cost but can induce sparse reasoning drift, where early token deviations compound through autoregressive feedback, degrading reasoning and prolonging generation. We ",
-      "url": "https://arxiv.org/abs/2612.45180v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Pre-training, Learning Rate and Annotation Budget in Amodal Instance Segmentation: A Controlled Study on Apples and Broccoli",
-      "summary": "Amodal instance segmentation predicts the complete outline of an object, including the part hidden behind another, which fruit sizing needs and ordinary segmentation does not give. Obtaining it is usu",
-      "url": "https://arxiv.org/abs/2612.45179v1",
       "tags": [],
       "source": "arXiv"
     }
