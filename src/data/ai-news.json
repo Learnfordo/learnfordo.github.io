@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-30T08:35:29.614Z",
+  "updatedAt": "2026-12-31T04:30:55.799Z",
   "items": [
+    {
+      "date": "2026-12-31",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "summary": "via www.reddit.com",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 225
+    },
+    {
+      "date": "2026-12-30",
+      "title": "AI Agents Replacing Human Players: Application in Game Balancing",
+      "summary": "Testing a game's difficulty with human players is slow and must be repeated after each change. We investigate whether an artificial agent can stand in for a human player when balancing a game. We buil",
+      "url": "https://arxiv.org/abs/2612.48927v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
+      "summary": "Long-horizon LLM agents continually accumulate interaction history, but active context is finite: to continue operating, agents must decide what information to retain as context is compacted, before k",
+      "url": "https://arxiv.org/abs/2612.48925v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
+      "summary": "Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in roma",
+      "url": "https://arxiv.org/abs/2612.48917v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+      "summary": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in thi",
+      "url": "https://arxiv.org/abs/2612.48915v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "summary": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from eit",
+      "url": "https://arxiv.org/abs/2612.48898v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction",
+      "summary": "Structured reconstruction of born-digital scientific documents requires semantic judgment over reading order, tables, equations, and citations, even though most target content already resides in the s",
+      "url": "https://arxiv.org/abs/2612.48894v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction",
+      "summary": "High-fidelity, simulation-ready city-scale 3D mesh reconstruction from multi-view RGB images remains an open challenge due to the scale and geometric complexity of recovering fine-grained urban surfac",
+      "url": "https://arxiv.org/abs/2612.48892v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Optimistic Multiplicative Weights in Zero-Sum Games: Linear Convergence and Sharp Optimism Thresholds",
+      "summary": "Optimistic Multiplicative Weights Update (OMWU) is a fundamental algorithm for learning in two-player zero-sum games. Prior work established linear last-iterate convergence under uniqueness of the Nas",
+      "url": "https://arxiv.org/abs/2612.48891v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
+      "summary": "Self-supervised pretraining on unlabelled jets promises a single encoder for many collider tasks, trained without simulated labels. Joint-embedding predictive architectures (JEPAs) predict the represe",
+      "url": "https://arxiv.org/abs/2612.48890v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "What Must an Agent Remember to Undo Its Work?",
+      "summary": "An agent can execute every edit correctly and still lack the information to undo one. A formula and a fixed number can display the same value until an earlier change is reversed. For each edit, the ag",
+      "url": "https://arxiv.org/abs/2612.48887v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Ladybird is now available for Windows",
+      "summary": "via ladybird.org",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1007
+    },
+    {
+      "date": "2026-12-30",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "summary": "via www.jonathanlhuang.com",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 852
+    },
+    {
+      "date": "2026-12-30",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "summary": "via www.nytimes.com",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 480
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "summary": "via github.com",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 454
+    },
     {
       "date": "2026-12-30",
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
@@ -299,141 +434,6 @@
       "title": "Pre-training, Learning Rate and Annotation Budget in Amodal Instance Segmentation: A Controlled Study on Apples and Broccoli",
       "summary": "Amodal instance segmentation predicts the complete outline of an object, including the part hidden behind another, which fruit sizing needs and ordinary segmentation does not give. Obtaining it is usu",
       "url": "https://arxiv.org/abs/2612.45179v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Real Work Takes Time: Durable Event-Driven Continuation for AI Agents",
-      "summary": "An agent need not run continuously to keep a long-lived objective. We propose TriggerDSL, a restricted contract for future continuation conditions. A conventional control plane owns checkpoints, obser",
-      "url": "https://arxiv.org/abs/2612.45175v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Regime-Adaptive Tensor Methods under Gradient-Dependent Higher-Order Smoothness",
-      "summary": "We consider regularized tensor methods for minimizing a smooth function bounded below. We assume that the variation of the derivative of order $p$ along a segment is controlled by a coefficient that d",
-      "url": "https://arxiv.org/abs/2612.45170v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Time to DeClaude",
-      "summary": "via de-claude.net",
-      "url": "https://de-claude.net/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1657
-    },
-    {
-      "date": "2026-12-28",
-      "title": "US launches airstrikes on Cuba",
-      "summary": "via apnews.com",
-      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1047
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "via github.com",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 927
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "summary": "via lwn.net",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 788
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 1913
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Shape-Morphing Mechanisms with Freeform Plates",
-      "summary": "Shape-morphing mechanisms composed of rigid links and revolute joints can approximate shape changes through relative motion of the links. Existing shape-morphing mechanisms generally model each link a",
-      "url": "https://arxiv.org/abs/2612.42515v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "LLMs and Formal Grammar",
-      "summary": "Do large language models (LLMs) genuinely understand language, or are they merely stochastic parrots? We take the position that this is a false dichotomy. Externally, the token-generation process of a",
-      "url": "https://arxiv.org/abs/2612.42512v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation",
-      "summary": "Artisan-type manufacturing is flexible but depends on skilled operators, which limits its throughput and repeatability. Automating it with a robot raises two challenges: solving a complex inverse prob",
-      "url": "https://arxiv.org/abs/2612.42508v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Dynamic Perception Model (DPM): A Hybrid Physics and Deep Learning Approach for Interpretable Car-Following Modeling",
-      "summary": "Car-following (CF) models are the core of microscopic traffic simulation, which is used to evaluate traffic management and automated driving before deployment. On multi-lane freeways, drivers adjust t",
-      "url": "https://arxiv.org/abs/2612.42503v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Limits of peer review: Persistent misalignment with later scientific attention and methodological gaps",
-      "summary": "Peer review relies on a few experts judging a manuscript within weeks, yet how closely those early judgments align with later scientific attention and methodological scrutiny remains unclear. This stu",
-      "url": "https://arxiv.org/abs/2612.42500v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Beyond Answer Correctness: Executable Derivation Faithfulness for Urban Spatial Reasoning",
-      "summary": "Urban spatial reasoning typically relies on external tools to acquire spatial evidence and on multi-step derivations to reach final decisions. However, answer correctness does not imply derivation fai",
-      "url": "https://arxiv.org/abs/2612.42497v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Curvature-Aware Federated Edge Fine-Tuning: An Adaptive Sparse Framework with Fisher Information for Wireless Embodied Agents",
-      "summary": "Deploying large foundation models in embodied federated edge networks faces a dual bottleneck: the uplink volume of parameter-efficient fine-tuning exceeds the capacity of bandwidth-constrained wirele",
-      "url": "https://arxiv.org/abs/2612.42494v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
-      "summary": "Personal LLM agents operate in dynamic multi-session workflows where user preferences and needs evolve and agents must proactively address unstated requirements. Existing personal-agent harnesses stac",
-      "url": "https://arxiv.org/abs/2612.42491v1",
       "tags": [],
       "source": "arXiv"
     }
