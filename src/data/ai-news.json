@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2027-01-01T05:24:46.621Z",
+  "updatedAt": "2027-01-01T08:53:40.211Z",
   "items": [
+    {
+      "date": "2026-12-31",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whet",
+      "url": "https://arxiv.org/abs/2612.51184v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practic",
+      "url": "https://arxiv.org/abs/2612.51164v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+      "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-b",
+      "url": "https://arxiv.org/abs/2612.51148v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one subs",
+      "url": "https://arxiv.org/abs/2612.51130v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end ",
+      "url": "https://arxiv.org/abs/2612.51122v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same",
+      "url": "https://arxiv.org/abs/2612.51117v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for t",
+      "url": "https://arxiv.org/abs/2612.51114v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with b",
+      "url": "https://arxiv.org/abs/2612.51113v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "summary": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to ",
+      "url": "https://arxiv.org/abs/2612.51103v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+      "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expec",
+      "url": "https://arxiv.org/abs/2612.51096v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Claude Sift Beacon Evidence",
+      "summary": "via github.com",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 884
+    },
+    {
+      "date": "2026-12-31",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary": "via river.ai",
+      "url": "https://river.ai/river-1-base",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 828
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "summary": "OK, after recent events, I guess I&#x27;m going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 319
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "summary": "via www.science.org",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 188
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Nice Plaintext Formats",
+      "summary": "via aartaka.me",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 122
+    },
     {
       "date": "2026-12-31",
       "title": "Non-Identifiability of Volatility and Stochasticity: Implications for Exploration and Its Interpretation",
@@ -80,50 +215,6 @@
       "url": "https://arxiv.org/abs/2612.50919v1",
       "tags": [],
       "source": "arXiv"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Claude Sift Beacon Evidence",
-      "summary": "via github.com",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 777
-    },
-    {
-      "date": "2026-12-31",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "via river.ai",
-      "url": "https://river.ai/river-1-base",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 708
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Ask HN: Good alternatives to Claude?",
-      "summary": "OK, after recent events, I guess I&#x27;m going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 238
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "summary": "via www.science.org",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 160
     },
     {
       "date": "2026-12-31",
@@ -343,103 +434,6 @@
       "title": "Optimistic Multiplicative Weights in Zero-Sum Games: Linear Convergence and Sharp Optimism Thresholds",
       "summary": "Optimistic Multiplicative Weights Update (OMWU) is a fundamental algorithm for learning in two-player zero-sum games. Prior work established linear last-iterate convergence under uniqueness of the Nas",
       "url": "https://arxiv.org/abs/2612.48891v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
-      "summary": "Self-supervised pretraining on unlabelled jets promises a single encoder for many collider tasks, trained without simulated labels. Joint-embedding predictive architectures (JEPAs) predict the represe",
-      "url": "https://arxiv.org/abs/2612.48890v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "What Must an Agent Remember to Undo Its Work?",
-      "summary": "An agent can execute every edit correctly and still lack the information to undo one. A formula and a fixed number can display the same value until an earlier change is reversed. For each edit, the ag",
-      "url": "https://arxiv.org/abs/2612.48887v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "via www.nytimes.com",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 480
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "summary": "via twitter.com",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 337
-    },
-    {
-      "date": "2026-12-30",
-      "title": "ChatGPT is not your friend",
-      "summary": "via schwitzsplinters.blogspot.com",
-      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 200
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi",
-      "url": "https://arxiv.org/abs/2612.47187v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Toner: Improving Muon and AdamW with Input Geometry",
-      "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not e",
-      "url": "https://arxiv.org/abs/2612.47176v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
-      "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of t",
-      "url": "https://arxiv.org/abs/2612.47173v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the e",
-      "url": "https://arxiv.org/abs/2612.47170v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
-      "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrain",
-      "url": "https://arxiv.org/abs/2612.47169v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Poisson Limits of Bernoulli Bandits",
-      "summary": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probabil",
-      "url": "https://arxiv.org/abs/2612.47167v1",
       "tags": [],
       "source": "arXiv"
     }
