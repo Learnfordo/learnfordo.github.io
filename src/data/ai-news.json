@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-31T08:33:30.931Z",
+  "updatedAt": "2027-01-01T05:24:46.621Z",
   "items": [
+    {
+      "date": "2026-12-31",
+      "title": "Non-Identifiability of Volatility and Stochasticity: Implications for Exploration and Its Interpretation",
+      "summary": "In the classical stationary bandit model, where each arm's latent mean is fixed over time, the joint distribution of rewards uniquely determines their decomposition into latent means and zero-mean noi",
+      "url": "https://arxiv.org/abs/2612.50958v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "The Sample Complexity of Private PAC Learning",
+      "summary": "We propose stable radius a new combinatorial measure for hypothesis classes that exactly characterises the sample complexity of approximate differentially private PAC learning. This resolves an open q",
+      "url": "https://arxiv.org/abs/2612.50950v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+      "summary": "A score on an agent benchmark is only as good as the verifier that decides whether each task was solved. Recent audits find verifiers that fail correct work or pass incorrect work, but each audit uses",
+      "url": "https://arxiv.org/abs/2612.50941v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently",
+      "summary": "Rotary position embedding (RoPE) rotates bands of query and key embeddings at frequencies spanning several orders of magnitude. In this work, we ask whether all bands in RoPE are always necessary. For",
+      "url": "https://arxiv.org/abs/2612.50938v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Reversed Action Effects in Driving World Models",
+      "summary": "World models for driving are typically trained on logs of expert drivers, and are then used to estimate the outcome of other actions. We show that such a model can learn the effect of an action with t",
+      "url": "https://arxiv.org/abs/2612.50937v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Regular-to-Singular Transfer of Statistical Models: Which Statistics Should a Frozen Network Receive?",
+      "summary": "When a statistical model is refitted on new data, which few numbers should it export to update a frozen pretrained network without sharing raw observations? We formulate this problem, regular-to-singu",
+      "url": "https://arxiv.org/abs/2612.50934v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection",
+      "summary": "Unsupervised intrusion detectors for the Internet of Things (IoT) often use the recent traffic history of a device to evaluate a new flow. In an infected device, attack flows contaminate this history.",
+      "url": "https://arxiv.org/abs/2612.50930v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity",
+      "summary": "How far can early measurements predict reasoning accuracy? We evaluate 48,000 native thinking outputs from two Qwen checkpoints on MATH and GSM8K, with 500 questions per task and 3 seeds. With four sh",
+      "url": "https://arxiv.org/abs/2612.50924v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "CAWSA: Learning Robust Token-Probability Aggregation for Long-Form LLM Uncertainty",
+      "summary": "Robust uncertainty quantification (UQ) for long-form LLM generations remains challenging, as uncertainty signals are spread across many tokens. Unsupervised methods aggregating token probabilities are",
+      "url": "https://arxiv.org/abs/2612.50922v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Conic Programming for Transformer Certification",
+      "summary": "A transformer is certified when a quantity read from its output is provably bounded over all admissible perturbations of its inputs. Existing verifiers for transformers propagate bounds operation by o",
+      "url": "https://arxiv.org/abs/2612.50919v1",
+      "tags": [],
+      "source": "arXiv"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Claude Sift Beacon Evidence",
+      "summary": "via github.com",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 777
+    },
+    {
+      "date": "2026-12-31",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary": "via river.ai",
+      "url": "https://river.ai/river-1-base",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 708
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "summary": "OK, after recent events, I guess I&#x27;m going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 238
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "summary": "via www.science.org",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 160
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Humans will walk on the moon again before HS2 is finished",
+      "summary": "via keithbradnam.com",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 71
+    },
     {
       "date": "2026-12-30",
       "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
@@ -305,135 +440,6 @@
       "title": "Poisson Limits of Bernoulli Bandits",
       "summary": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probabil",
       "url": "https://arxiv.org/abs/2612.47167v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Ast",
-      "url": "https://arxiv.org/abs/2612.47164v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
-      "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal lea",
-      "url": "https://arxiv.org/abs/2612.47157v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Trojan Workers in Decentralized LLM Inference",
-      "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the w",
-      "url": "https://arxiv.org/abs/2612.47153v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
-      "summary": "Diffusion models denoise data across many noise levels. Which levels must be learned accurately, and how do errors at different levels affect generation? We answer both questions for discrete sequence",
-      "url": "https://arxiv.org/abs/2612.47148v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "via github.com",
-      "url": "https://github.com/simeronAI/marlin",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 512
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "summary": "via media.ccc.de",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 268
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "summary": "via github.com",
-      "url": "https://github.com/colombo-77/trapman",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 112
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher",
-      "summary": "We present a fully differentiable framework for obstacle shape optimization in fluid flow, integrating mesh generation, discrete system assembly, sparse linear solving, and drag evaluation into an end",
-      "url": "https://arxiv.org/abs/2612.46453v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps",
-      "summary": "Speculative decoding accelerates autoregressive LLM inference by using a lightweight drafter to propose tokens that the target verifies in parallel. Recent high-performance drafters improve proposal q",
-      "url": "https://arxiv.org/abs/2612.46444v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
-      "summary": "Animating crowds requires tools that allow designers to specify collective behavior quickly when given different scene layouts. Natural language is a promising control interface for this setting becau",
-      "url": "https://arxiv.org/abs/2612.46439v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Scaling General Architectures and Optimizers with Automatic Parameterization",
-      "summary": "How should the initialization, learning rate, and other hyperparameters of a neural network scale with its width, depth, context length, or batch size? Existing answers have each been derived for a sp",
-      "url": "https://arxiv.org/abs/2612.46437v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
-      "summary": "Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement. While prior work has identified diverse sycophancy subtypes and shown that user",
-      "url": "https://arxiv.org/abs/2612.46433v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
-      "summary": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoi",
-      "url": "https://arxiv.org/abs/2612.46430v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives",
-      "summary": "The non-dominated sorting genetic algorithm II (NSGA-II) is one of the most widely used multi-objective evolutionary algorithms (MOEAs). Recent theoretical studies have revealed its difficulties in co",
-      "url": "https://arxiv.org/abs/2612.46421v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
-      "summary": "Enterprise risk agents face correlated outages when nominally redundant suppliers share an unobserved upstream component. Most multi-period benchmarks summarize trajectories with a single terminal sco",
-      "url": "https://arxiv.org/abs/2612.46406v1",
       "tags": [],
       "source": "arXiv"
     }
