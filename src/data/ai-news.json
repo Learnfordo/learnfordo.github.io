@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2027-01-01T08:53:40.211Z",
+  "updatedAt": "2027-01-02T08:27:41.695Z",
   "items": [
+    {
+      "date": "2027-01-01",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "summary": "Last time I posted this, 11\nmonths ago: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46796779",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 535
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "summary": "If 2026 has taught us anything, it&#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they w",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 504
+    },
+    {
+      "date": "2027-01-01",
+      "title": "The frustrations of Show HN in the AI age",
+      "summary": "via timjansen.id",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 371
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "summary": "via www.lesswrong.com",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 299
+    },
     {
       "date": "2026-12-31",
       "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
@@ -83,6 +127,17 @@
     },
     {
       "date": "2026-12-31",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary": "via river.ai",
+      "url": "https://river.ai/river-1-base",
+      "tags": [
+        "Hacker News"
+      ],
+      "source": "HN",
+      "score": 1110
+    },
+    {
+      "date": "2026-12-31",
       "title": "Claude Sift Beacon Evidence",
       "summary": "via github.com",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
@@ -91,17 +146,6 @@
       ],
       "source": "HN",
       "score": 884
-    },
-    {
-      "date": "2026-12-31",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "via river.ai",
-      "url": "https://river.ai/river-1-base",
-      "tags": [
-        "Hacker News"
-      ],
-      "source": "HN",
-      "score": 828
     },
     {
       "date": "2026-12-31",
@@ -402,38 +446,6 @@
       "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
       "summary": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in thi",
       "url": "https://arxiv.org/abs/2612.48915v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
-      "summary": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from eit",
-      "url": "https://arxiv.org/abs/2612.48898v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction",
-      "summary": "Structured reconstruction of born-digital scientific documents requires semantic judgment over reading order, tables, equations, and citations, even though most target content already resides in the s",
-      "url": "https://arxiv.org/abs/2612.48894v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction",
-      "summary": "High-fidelity, simulation-ready city-scale 3D mesh reconstruction from multi-view RGB images remains an open challenge due to the scale and geometric complexity of recovering fine-grained urban surfac",
-      "url": "https://arxiv.org/abs/2612.48892v1",
-      "tags": [],
-      "source": "arXiv"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Optimistic Multiplicative Weights in Zero-Sum Games: Linear Convergence and Sharp Optimism Thresholds",
-      "summary": "Optimistic Multiplicative Weights Update (OMWU) is a fundamental algorithm for learning in two-player zero-sum games. Prior work established linear last-iterate convergence under uniqueness of the Nas",
-      "url": "https://arxiv.org/abs/2612.48891v1",
       "tags": [],
       "source": "arXiv"
     }
